@@ -1406,4 +1406,129 @@ endmodule
   \end{itemize}
 \end{frame}
 
+%% ============================================================
+%% Analog Constraints in @h.generator
+%% ============================================================
+\begin{frame}[fragile]
+  \frametitle{Comparator Constraints in \texttt{@h.generator}}
+  \small
+  \textbf{Style aligned with AlignHdl21/Fritchman thesis:}
+  \begin{lstlisting}[language=Python,basicstyle=\ttfamily\scriptsize]
+@h.generator
+def Comp(p: CompParams) -> h.Module:
+    mod = _build_comp_core(p)  # abbreviated comparator construction
+    pnr = ah.PnrInput(
+        module=mod,
+        constraints=[
+            ah.SymmetricBlocks(pairs=[("mdiff_p", "mdiff_n")]),
+            ah.RouteNdr(net="tail", width_mult=2, spacing_mult=2),
+        ],
+    )
+    pkg = h.elab(mod)
+    vlsir.netlist(pkg, fmt="verilog")  # emitted for OpenROAD ingest
+    return mod
+  \end{lstlisting}
+  \vspace{0.4em}
+  \begin{itemize}
+    \item Constraints are declared next to schematic generation.
+    \item Netlist export remains a compact handoff to the Hdl21 $\rightarrow$ VLSIR $\rightarrow$ OpenROAD flow.
+  \end{itemize}
+\end{frame}
+
+%% ============================================================
+%% ODB vs DEF in Hdl21->VLSIR->OpenROAD
+%% ============================================================
+\begin{frame}
+  \frametitle{ODB Direct vs DEF Import (Hdl21 $\rightarrow$ VLSIR $\rightarrow$ OpenROAD)}
+  \small
+  \begin{center}
+    \begin{tabular}{p{2.7cm}|p{4.2cm}|p{4.9cm}}
+      \hline
+      \textbf{Approach} & \textbf{Strengths} & \textbf{Tradeoffs} \\
+      \hline
+      Direct ODB generation &
+      Full OpenDB object control (groups, regions, NDR, blockages, pre-routes) &
+      Tighter OpenROAD/OpenDB coupling; harder portability; higher implementation burden in VLSIR bridge \\
+      \hline
+      DEF file generation + import &
+      Standard interchange, easier debug/diff, cleaner interoperability across tools &
+      DEF does not capture all analog constraints; extra sidecar commands are needed \\
+      \hline
+    \end{tabular}
+  \end{center}
+  \vspace{0.5em}
+\end{frame}
+
+%% ============================================================
+%% Analog Constraint Matrix
+%% ============================================================
+\begin{frame}
+  \frametitle{OpenROAD Analog Constraint Matrix}
+  \tiny
+  \begin{center}
+    \begin{tabular}{p{2.6cm}|p{1.2cm}|p{3.9cm}|p{4.0cm}}
+      \hline
+      \textbf{Constraint Idea} & \textbf{Status} & \textbf{OpenROAD Mechanism} & \textbf{Notes} \\
+      \hline
+      IO side / region / grouping &
+      Supported &
+      \texttt{set\_io\_pin\_constraint}, \texttt{exclude\_io\_pin\_region}, \texttt{place\_pin}, \texttt{place\_pins} &
+      Includes mirrored IO-pair support for boundary placement \\
+      \hline
+      Block boundary / utilization / aspect ratio &
+      Supported &
+      \texttt{initialize\_floorplan} &
+      Fixed die/core area and utilization/aspect-ratio modes \\
+      \hline
+      Fixed instance placement &
+      Supported &
+      \texttt{place\_inst} &
+      Exact location and orientation available \\
+      \hline
+      Device symmetry constraints &
+      Partial &
+      \texttt{optimize\_mirroring} (weak) &
+      No first-class pairwise analog symmetry intent \\
+      \hline
+      Net width/spacing overrides &
+      Supported &
+      \texttt{create\_ndr}, \texttt{assign\_ndr} &
+      Good fit for high-current or low-resistance nets \\
+      \hline
+      Shielded routing &
+      Missing &
+      ODB shield wire types exist &
+      No high-level GRT/DRT command for automatic shield routing \\
+      \hline
+      Route prioritization &
+      Partial &
+      \texttt{global\_route -critical\_nets\_percentage}, \texttt{set\_nets\_to\_route} &
+      Timing/subset prioritization exists; generic net-weight flow is limited \\
+      \hline
+      Differential pair / matched routing &
+      Missing &
+      N/A &
+      Requires external orchestration or post-processing \\
+      \hline
+    \end{tabular}
+  \end{center}
+\end{frame}
+
+%% ============================================================
+%% Outstanding Issues
+%% ============================================================
+\begin{frame}
+  \frametitle{Other Outstanding Issues}
+  \small
+  \begin{itemize}
+    \item No multi-cut via policy support in the global-router stage.
+    \item Power-grid generation is primarily ring/stripe oriented, which often doesn't work well for analog.
+    \item LEF abstract generation and checking soon? (\href{https://github.com/The-OpenROAD-Project/OpenROAD/issues/4872}{OpenROAD issue \#4872}).
+    \item Macros constrained to BEOL-only still appear to induce FEOL placement blockages (i.e. COVER type).
+    \item Guard-ring structure generation and multi-voltage-domain handling unsupported at block level.
+    \item Symmetry and differential-route intent would be to first-class OpenROAD constraints.
+    \item Constraint intent can fragment across DEF + Tcl/Python sidecars.
+  \end{itemize}
+\end{frame}
+
 \end{document}
