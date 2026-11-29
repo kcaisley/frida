@@ -10,9 +10,9 @@
   american,
   every node/.style={font=\scriptsize},
   wire/.style={line width=0.7pt},
-  netlabel/.style={font=\ttfamily\footnotesize},
-  sourcelabel/.style={font=\ttfamily\footnotesize, align=center},
-  blocklabel/.style={font=\sffamily\scriptsize, align=center},
+  netlabel/.style={font=\rmfamily\footnotesize},
+  sourcelabel/.style={font=\rmfamily\footnotesize, align=center},
+  blocklabel/.style={font=\rmfamily\scriptsize, align=center},
 ]
 \ctikzset{
   bipoles/length=0.95cm,
@@ -35,10 +35,10 @@
 \coordinate (vinp_bus) at (-2.45,1.20);
 \coordinate (vinn_bus) at (-2.45,-1.20);
 \draw[wire]
-  (vinp_top) to[V, l_=\texttt{vip(t)}] ++(0,-1.05) coordinate (vinp_gnd);
+  (vinp_top) to[V, l_=\textrm{vip(t)}] ++(0,-1.05) coordinate (vinp_gnd);
 \node[ground] at (vinp_gnd) {};
 \draw[wire]
-  (vinn_top) to[V, l_=\texttt{vin(t)}] ++(0,-1.05) coordinate (vinn_gnd);
+  (vinn_top) to[V, l_=\textrm{vin(t)}] ++(0,-1.05) coordinate (vinn_gnd);
 \node[ground] at (vinn_gnd) {};
 \draw[wire]
   (vinp_top) -- (vinp_bus) |- (cmp.+);
@@ -65,10 +65,10 @@
   (cmp.out +) -- (outp) node[netlabel, midway, above]{outp}
   (cmp.out -) -- (outn) node[netlabel, midway, above]{outn};
 \draw[wire]
-  (outp) to[C, l=\texttt{cload}] ++(0,-0.70) coordinate (outp_gnd);
+  (outp) to[C, l=\textrm{cload}] ++(0,-0.70) coordinate (outp_gnd);
 \node[ground] at (outp_gnd) {};
 \draw[wire]
-  (outn) -- (outn_load) to[C, l=\texttt{cload}] ++(0,-0.70) coordinate (outn_gnd);
+  (outn) -- (outn_load) to[C, l=\textrm{cload}] ++(0,-0.70) coordinate (outn_gnd);
 \node[ground] at (outn_gnd) {};
 
 \end{circuitikz}

@@ -8,9 +8,9 @@
   american,
   every node/.style={font=\scriptsize},
   wire/.style={line width=0.7pt},
-  netlabel/.style={font=\ttfamily\scriptsize},
-  blocklabel/.style={font=\sffamily\scriptsize, align=center},
-  note/.style={font=\sffamily\tiny, align=center, text=black!65},
+  netlabel/.style={font=\rmfamily\scriptsize},
+  blocklabel/.style={font=\rmfamily\scriptsize, align=center},
+  note/.style={font=\rmfamily\tiny, align=center, text=black!65},
 ]
 \ctikzset{
   bipoles/length=1.0cm,
@@ -25,22 +25,22 @@
 \coordinate (amp_sw) at (2.25,-1.25);
 \draw[fill=black!3, line width=0.8pt]
   (amp_nw) -- (amp_tip) -- (amp_sw) -- cycle;
-\node[font=\sffamily\small] at (2.78,0) {THS4541};
+\node[font=\rmfamily\small] at (2.78,0) {THS4541};
 
 \coordinate (inp)  at (2.25,0.58);
 \coordinate (inn)  at (2.25,-0.58);
 % Intersections of y=+/-0.58 with the two sloped output edges.
 \coordinate (outm) at (3.08,0.58);
 \coordinate (outp) at (3.08,-0.58);
-\node[font=\sffamily\tiny, right] at (inp) {$+$};
-\node[font=\sffamily\tiny, right] at (inn) {$-$};
-\node[font=\sffamily\tiny, left] at (outm) {$-$};
-\node[font=\sffamily\tiny, left] at (outp) {$+$};
+\node[font=\rmfamily\tiny, right] at (inp) {$+$};
+\node[font=\rmfamily\tiny, right] at (inn) {$-$};
+\node[font=\rmfamily\tiny, left] at (outm) {$-$};
+\node[font=\rmfamily\tiny, left] at (outp) {$+$};
 
 % 33250A single-ended sinusoidal source.  The 50-ohm output impedance is
 % included in the source annotation rather than drawn as a separate resistor.
 \coordinate (src_top) at (-4.35,0.58);
-\draw[wire] (src_top) to[sV, l_=\texttt{$v_{\mathrm{AWG}}(t)$}]
+\draw[wire] (src_top) to[sV, l_=\textrm{$v_{\mathrm{AWG}}(t)$}]
   ++(0,-1.15) coordinate (src_gnd);
 \node[ground] at (src_gnd) {};
 \node[blocklabel, align=center] at (-4.35,1.43)
@@ -81,7 +81,7 @@
 % External common-mode control, shown on the FDA's dedicated centre input.
 \draw[wire] (0.55,0) -- (2.25,0);
 \node[netlabel, fill=white, inner sep=1.5pt] at (1.35,0) {VOCM\_EXT};
-\node[font=\sffamily\tiny, below] at (1.35,-0.08) {$0.615\,\mathrm{V}$};
+\node[font=\rmfamily\tiny, below] at (1.35,-0.08) {$0.615\,\mathrm{V}$};
 
 % ADC-facing differential RC network from the PCB.
 \coordinate (vin_n_adc) at (6.45,0.58);
@@ -102,7 +102,7 @@
 \coordinate (adc_sw) at (8.10,-1.20);
 \draw[fill=black!5, line width=0.8pt]
   (adc_tip) -- (adc_nw) -- (adc_ne) -- (adc_se) -- (adc_sw) -- cycle;
-\node[font=\ttfamily\bfseries\small] at (8.85,0) {frida\_adc};
+\node[font=\rmfamily\bfseries\small] at (8.85,0) {frida\_adc};
 \draw[wire, -{Triangle[length=1.5mm,width=1.8mm]}]
   (10.35,0) -- (11.45,0) node[netlabel, right]{comp\_out};
 \node[note, below] at (10.88,-0.08) {20\,Mbaud};
