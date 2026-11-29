@@ -5,7 +5,7 @@ drawing's order is made exact for a layout: layer by layer from the bottom (each
 height, so a higher one always hides a lower one), and within a layer each box by its corner
 nearest the camera; the page's own order (boxes by their centres' distance) stacks long
 overlapping wires wrongly.
-Each cell is exported by the viewer's own export (``flow.web.export.export_layout``: the PDK's
+Each cell is exported by the layout export (``flow.layout.export.export_layout``: the PDK's
 generic layers, read at run time from the kit, nothing of it written here).
 
     uv run python docs/thesis/drawings/render_layout3d.py GDS PDK OUT_DIR name=CELL [name=CELL ...]
@@ -149,7 +149,7 @@ def crop(png: Path, pad: int = 12) -> None:
 def main() -> None:
     gds, pdk, out, *wanted = sys.argv[1:]
     sys.path.insert(0, os.getcwd())  # the checkout whose kits the export reads
-    from flow.web.export import export_layout
+    from flow.layout.export import export_layout
 
     layout = kdb.Layout()
     layout.read(gds)

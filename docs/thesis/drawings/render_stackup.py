@@ -37,7 +37,7 @@ STACKUPS = Path(os.environ.get("FRIDA_STACKUPS") or Path(check.TOOLS).parent / "
 FIGURES = HERE.parent / "figures"
 SITE = ("klayout==0.30.13", "pyyaml==6.0.3")  # Blender's own Python lacks them
 
-# the web viewer's palette (flow/web/static/js/layers.js): M1, M2, ... and the vias above each
+# the palette's layer colours (flow/visual/palette.py): M1, M2, ... and the vias above each
 METALS = ["#5E81AC", "#B48EAD", "#D08770", "#EBCB8B", "#8FBCBB", "#88C0D0", "#81A1C1", "#A3BE8C", "#BF616A"]
 FIXED = {
     "OD": {"color": "#A3BE8C", "roughness": 0.6},

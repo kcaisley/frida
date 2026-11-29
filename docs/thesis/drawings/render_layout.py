@@ -1,4 +1,4 @@
-"""A layout's cells rendered for the thesis, in the viewer's style (flow/web/static/js/layers.js:
+"""A layout's cells rendered for the thesis, in the palette's layer style (flow/visual/palette.py:
 Nord colours on the generic layer keys, each layer a translucent fill at the viewer's opacity
 under its outline, the front end under the metals) on a transparent background. Each cell is flattened onto the PDK's generic layers
 (``pdk.<pdk>.layout.tech.LAYERS``, read at run time from the kit, nothing of it written here),
