@@ -13,3 +13,4 @@ def test_an_artifacts_answer_files_are_named_by_their_query() -> None:
         == "api/wave/path_build_2Fsamp_2Fx_2Fresult.h5_record_0.json"
     )
     assert api_name("log", {"path": "build/a b.log"}) == "api/log/path_build_2Fa_b.log.txt"
+    assert api_name("report", {"path": "build/toy/one"}) == "api/report/path_build_2Ftoy_2Fone.html"

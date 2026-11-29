@@ -4,7 +4,7 @@ page asks for written beside it, to publish as a claude.ai artifact (``python -m
 
 The viewer's own files (``static/``), its data under ``data/`` (the catalog holding the block and the
 run alone, the run's table, each instance's files) and the server's answers under ``api/`` (each
-instance's waveform records, figures and step logs, a file each, named by its query: ``apiUrl`` in
+instance's waveform records, figures, step logs and report, a file each, named by its query: ``apiUrl`` in
 ``static/js/store.js``). The page sets ``window.FRIDA_SNAPSHOT``, which opens it on the run and
 instances given; a layout's GDS is not offered (no download from an artifact).
 """
@@ -19,13 +19,13 @@ from typing import Any
 from urllib.parse import urlencode
 
 from flow.web.export import DATA_DIR
-from flow.web.server import BUILD_DIR, STATIC_DIR, figure_body, log_body, wave_body
+from flow.web.server import BUILD_DIR, STATIC_DIR, figure_body, log_body, report_body, wave_body
 
 OUT_DIR = BUILD_DIR / "review" / "artifact"
 
 
 # each answer's file type (``API_TYPES`` in ``store.js``)
-API_TYPES = {"wave": "json", "log": "txt", "figure": "svg"}
+API_TYPES = {"wave": "json", "log": "txt", "figure": "svg", "report": "html"}
 
 
 def api_name(kind: str, params: dict[str, Any]) -> str:
@@ -102,11 +102,19 @@ def snapshot(block: str, run: str, ids: list[str], out: Path | None = None) -> P
                 put(api_name("wave", {"path": wave["path"], "record": record}), wave_body(wave["path"], record))
         for figure in _paths(instance, "figure"):
             put(api_name("figure", {"path": figure}), figure_body(figure))
-        for log in _paths(instance, "log_file"):
+        logs = _paths(instance, "log_file")
+        for log in logs:
             try:
                 put(api_name("log", {"path": log}), log_body(log))
             except (OSError, ValueError):
                 continue
+        if logs:
+            # its report, by its folder as the page's bar names it (two above a step's log)
+            folder = str(Path(logs[0]).parents[1])
+            try:
+                put(api_name("report", {"path": folder}), report_body(folder))
+            except (OSError, ValueError):
+                pass
     return out / "index.html"
 
 

@@ -16,7 +16,7 @@
 
 import { h, icon, toast } from "./icons.js";
 import { Layout } from "./regions.js";
-import { emit, on, recall, setBar, store } from "./store.js";
+import { apiUrl, emit, on, recall, setBar, store } from "./store.js";
 import { clearFilters, marks, ScatterPanel, setBlock, setMarks, setRuns, setSearches, SweepTablePanel, sweepStatus } from "./sweep.js";
 
 const app = {
@@ -235,6 +235,8 @@ function instanceBar({ name, pdk, run, finished, folder }) {
     return [
         h("span.bar-info", {}, info.flatMap((item, index) => (index ? [h("span.bar-dot", {}, "·"), item] : [item]))),
         folder ? h("button.bar-btn.bar-path", { title: `Copy the instance's folder: ${folder}`, onclick: copy }, h("span", { html: icon("copy", 13) }), h("span.mono", {}, folder)) : null,
+        // its report (flow.report: one page of its steps, tables and figures, no script), opened beside the page
+        folder ? h("a.bar-btn", { href: apiUrl("report", { path: folder }), target: "_blank", rel: "noopener", title: "Open the instance's report: its steps, tables and figures on one page" }, h("span", { html: icon("open", 13) }), "Report") : null,
     ].filter(Boolean);
 }
 
