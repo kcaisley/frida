@@ -222,11 +222,13 @@ export class Layout3DPanel {
         this.controls.addEventListener("start", () => this.animate(true));
         this.controls.addEventListener("end", () => this.animate(false));
         // three's lights in physical units (since r155): an intensity of pi lights as 1 did before
-        this.scene.add(new THREE.HemisphereLight(0xeceff4, 0x2e3440, 1.1 * Math.PI));
+        // the sky's, the ground's and the fill light's colours GNOME's palette's (a light grey, a dark
+        // one and its palest blue)
+        this.scene.add(new THREE.HemisphereLight(0xf6f5f4, 0x3d3846, 1.1 * Math.PI));
         const sun = new THREE.DirectionalLight(0xffffff, 1.6 * Math.PI);
         sun.position.set(0.6, -1, 1.4);
         this.scene.add(sun);
-        const fill = new THREE.DirectionalLight(0x88c0d0, 0.5 * Math.PI);
+        const fill = new THREE.DirectionalLight(0x99c1f1, 0.5 * Math.PI);
         fill.position.set(-1, 0.8, 0.6);
         this.scene.add(fill);
         this.applyTheme();

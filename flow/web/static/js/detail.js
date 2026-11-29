@@ -14,7 +14,7 @@
 // store, as they read any other. The single instance's name, PDK, run and folder are the page's
 // bar's (app.js: info), its head its pipeline alone.
 //
-// Compared, a row's left is a column per design under its colour (blue, orange, ...: COLORS, the
+// Compared, a row's left is a column per design under its colour (blue, red, ...: COLORS, the
 // values that differ tinted) and its right one design's at a time (the head's Show), but for the
 // analyses: there every design's curves overlay, a design a colour under one key (a design clicked
 // in it hides or shows its curves), its several curves a dash each, its maps side by side, a
@@ -393,7 +393,7 @@ class PlotsPanel {
         // a histogram (one bin a code) its outline, steps centred on the bins, so compared ones overlay
         const dense = entries.some(({ detail }) => detail.x.length > 100);
         const histogram = Boolean(first.histogram);
-        // a design a colour (the first blue, the second orange: COLORS; compared, the key over the
+        // a design a colour (the first blue, the second red: COLORS; compared, the key over the
         // plots names them) and, where it has several series, a series a dash; its pre-layout curves
         // dotted beside its post-layout ones (solid); the dashes and dots keyed under the plot in
         // the spine's grey
@@ -1095,14 +1095,14 @@ const pexNets = (outputs) => outputs.schematic_nets || outputs.nets || null;
 
 // the extraction's capacitance by net, the largest total first: each net's wiring capacitance (to
 // everything else), its devices' own where measured and their sum, a stacked bar of the two
-// (orange the devices', blue the wiring's)
+// (red the devices', blue the wiring's)
 function netsTable(nets, device) {
     const theme = currentTheme();
-    const [blue, orange] = [tone(COLORS[0], theme), tone(COLORS[1], theme)];
+    const [blue, red] = [tone(COLORS[0], theme), tone(COLORS[1], theme)];
     const own = (net) => (device && typeof device[net] === "number" ? device[net] : 0);
     nets = [...nets].sort((a, b) => b[1] + own(b[0]) - (a[1] + own(a[0])));
     const largest = Math.max(...nets.map(([net, wiring]) => wiring + own(net)));
-    const key = h("span.bar-key", {}, h("span.swatch", { style: { background: blue } }), "wiring", ...(device ? [h("span.swatch", { style: { background: orange } }), "device"] : []));
+    const key = h("span.bar-key", {}, h("span.swatch", { style: { background: blue } }), "wiring", ...(device ? [h("span.swatch", { style: { background: red } }), "device"] : []));
     const head = h("tr", {}, h("th.corner", {}, "net"), h("th.inst", {}, "total"), h("th.inst.bar-head", {}, key));
     // a segment of the bar with its value on it where it has the room
     const segment = (value, color, what) =>
@@ -1114,7 +1114,7 @@ function netsTable(nets, device) {
             {},
             h("th.label", { title: net }, h("div.lab", {}, h("span.name.mono", {}, net))),
             h("td", {}, `${femto(wiring + (measured ? device[net] : 0))} fF`),
-            h("td.bar-cell", {}, h("span.bars", {}, segment(wiring, blue, "wiring"), measured ? segment(device[net], orange, "device") : null)),
+            h("td.bar-cell", {}, h("span.bars", {}, segment(wiring, blue, "wiring"), measured ? segment(device[net], red, "device") : null)),
         );
     });
     return h("table.tgrid.narrow.facts.flat.nets", {}, h("thead", {}, head), h("tbody", {}, rows));

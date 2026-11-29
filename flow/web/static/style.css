@@ -1,10 +1,11 @@
 /* FRIDA viewer: an application shell after OpenROAD's web viewer (docked GoldenLayout panels,
- * status bar), in the desktop's theme: Zed's One Dark or One Light, curves in the Nord palette.
+ * status bar), in the desktop's theme: Zed's One Dark or One Light, curves in GNOME's palette
+ * (frida_core.palette).
  *
  * Colors live in two layers, as OpenROAD's: the scales (--surface-*, --line-*, --ink-*,
  * --accent-*, --sem-*) are the palette and each theme defines the whole set; the role names
  * after them (--bg-*, --fg-*, --border*) are what the rules use. Plots are drawn as the Matplotlib
- * figures in flow/analysis/plots.py (Nord curves): on white in the light theme, on the panels' color
+ * figures in flow/analysis/plots.py (the palette's curves): on white in the light theme, on the panels' color
  * in the dark one. */
 
 :root {
@@ -26,27 +27,9 @@
     --fs-14: 14px;
     --fs-16: 16px;
 
-    /* Nord */
-    --nord0: #2e3440;
-    --nord1: #3b4252;
-    --nord2: #434c5e;
-    --nord3: #4c566a;
-    --nord4: #d8dee9;
-    --nord5: #e5e9f0;
-    --nord6: #eceff4;
-    --nord7: #8fbcbb;
-    --nord8: #88c0d0;
-    --nord9: #81a1c1;
-    --nord10: #5e81ac;
-    --nord11: #bf616a;
-    --nord12: #d08770;
-    --nord13: #ebcb8b;
-    --nord14: #a3be8c;
-    --nord15: #b48ead;
-
     --paper: #ffffff;
     --paper-ink: #000000;
-    --paper-spine: #4c566a;
+    --paper-spine: #5e5c64;
 }
 
 html[data-theme="dark"] {
@@ -3566,7 +3549,7 @@ table.tgrid.devices td.match.failed {
     color: var(--sem-error);
 }
 
-/* the nets' bars: the wiring's (blue) and the devices' (orange) one after the other */
+/* the nets' bars: the wiring's (blue) and the devices' (red) one after the other */
 table.tgrid.nets .bars {
     display: flex;
     width: 100%;

@@ -1,10 +1,12 @@
 // Application state: the catalog, the loaded block and its results, the selection of PDKs and
 // cases (their product is the series every panel shows), and a small event bus.
 
-// flow/analysis/plots.py CURVE_COLORS, in order
+// the curves' colours in order, as a light page takes them (frida_core.palette.curves: blue, red,
+// green, orange, purple, brown, yellow, grey; a ninth curve the first again); paper.js's tone()
+// gives each one's shade on the dark page
 export const COLORS = [
-    "#5E81AC", "#D08770", "#A3BE8C", "#B48EAD", "#EBCB8B",
-    "#BF616A", "#88C0D0", "#8FBCBB", "#81A1C1", "#4C566A",
+    "#3584E4", "#E01B24", "#2EC27E", "#FF7800",
+    "#9141AC", "#986A44", "#E5A50A", "#5E5C64",
 ];
 export const DASHES = ["solid", "dash", "dot", "dashdot", "longdash", "longdashdot"];
 export const SYMBOLS = ["circle", "square", "diamond", "triangle-up", "triangle-down", "x"];

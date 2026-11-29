@@ -5,6 +5,7 @@
 // a click places the cursor, shift-click a second marker for the time between them.
 
 import { h, icon, select, sizeMeter, titled } from "./icons.js";
+import { currentTheme, tone } from "./paper.js";
 import { apiUrl, COLORS, fetchData, focusSeries, on, series, setFocus, state, status } from "./store.js";
 import { bytes, fieldInfo, formatValue, scaledUnit, siExponent } from "./units.js";
 
@@ -108,7 +109,11 @@ export class TracesPanel {
             on("block", () => this.refresh()),
             on("selection", () => this.refresh()),
             on("focus", () => this.refresh()),
-            on("theme", () => this.draw()),
+            // the rows' colours are the theme's shades: the names' too
+            on("theme", () => {
+                this.buildNames();
+                this.draw();
+            }),
             on("command", (command) => command === "fit" && this.main.offsetParent !== null && this.fit()),
         ];
         this.resizeObserver = new ResizeObserver(() => this.draw());
@@ -231,7 +236,7 @@ export class TracesPanel {
         this.names.replaceChildren();
         this.valueCells = [];
         this.shownTraces().forEach((trace, index) => {
-            const color = COLORS[index % COLORS.length];
+            const color = tone(COLORS[index % COLORS.length], currentTheme());
             const value = h("span.value.mono", {}, "");
             this.valueCells.push(value);
             const [low, high] = trace.range;
@@ -330,7 +335,7 @@ export class TracesPanel {
         const last = Math.min(times.length - 1, lowerBound(times, t1) + 1);
         traces.forEach((trace, row) => {
             const top = row * ROW;
-            const color = COLORS[row % COLORS.length];
+            const color = tone(COLORS[row % COLORS.length], currentTheme());
             ctx.strokeStyle = grid;
             ctx.beginPath();
             ctx.moveTo(0, top + ROW - 0.5);

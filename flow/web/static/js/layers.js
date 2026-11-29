@@ -1,12 +1,29 @@
 // Layer styles on the generic layer keys every PDK's layout/tech.py maps (OD, PO, CO, M<n>,
-// V<n>, NW, PP, NP, BND, M<n>.PIN): Nord colours, translucent fills with a screen-fixed hatch,
-// the front end under the metals. Also the Layers panel, shared by the 2-D and 3-D views.
+// V<n>, NW, PP, NP, BND, M<n>.PIN): GNOME's palette as frida_core.palette.layer gives it (the
+// wells brown, the implants orange and blue, the active area green, the gate red, the contact
+// grey, the metals a cycle of seven hues, a via the hue of the metal it rises to, the boundary the
+// page's ink), translucent fills with a screen-fixed hatch, the front end under the metals. Also
+// the Layers panel, shared by the 2-D and 3-D views.
 
 import { h, icon } from "./icons.js";
+import { currentTheme } from "./paper.js";
 import { emit, on, recall, state, store } from "./store.js";
 
-// M1, M2, ... and the vias above each
-const METALS = ["#5E81AC", "#B48EAD", "#D08770", "#EBCB8B", "#8FBCBB", "#88C0D0", "#81A1C1", "#A3BE8C", "#BF616A"];
+// a hue's filling shade on a light page and on a dark one (frida_core.palette.fill: its middle
+// shade, its second; the greys the other way round); quiet: a layer no role names
+const HUES = {
+    blue: ["#3584E4", "#62A0EA"],
+    green: ["#33D17A", "#57E389"],
+    yellow: ["#F6D32D", "#F8E45C"],
+    orange: ["#FF7800", "#FFA348"],
+    red: ["#E01B24", "#ED333B"],
+    purple: ["#9141AC", "#C061CB"],
+    brown: ["#986A44", "#B5835A"],
+    grey: ["#5E5C64", "#DEDDDA"],
+    quiet: ["#C0BFBC", "#77767B"],
+};
+// M1, M2, ... in a cycle; a via takes the hue of the metal above it
+const METALS = ["blue", "purple", "orange", "yellow", "brown", "green", "red"];
 
 export function layerStyle(key) {
     if (key.endsWith(".PIN")) {
@@ -26,17 +43,17 @@ export function layerStyle(key) {
         return { color: METALS[n % METALS.length], alpha: 0.75, hatch: "x", outline: true, order: 11 + 2 * n, visible: true, group: "via", z: [below[1], above[0]] };
     }
     const fixed = {
-        DNW: { color: "#81A1C1", alpha: 0.04, hatch: null, outline: true, dash: [6, 4], order: 0, visible: false, group: "well", z: [-0.12, -0.08] },
-        NW: { color: "#8FBCBB", alpha: 0.07, hatch: null, outline: true, dash: [6, 4], order: 1, visible: true, group: "well", z: [-0.06, 0] },
-        PP: { color: "#D08770", alpha: 0, hatch: null, outline: true, dash: [3, 3], order: 2, visible: false, group: "implant", z: null },
-        NP: { color: "#88C0D0", alpha: 0, hatch: null, outline: true, dash: [3, 3], order: 2.1, visible: false, group: "implant", z: null },
-        OD: { color: "#A3BE8C", alpha: 0.35, hatch: ".", outline: true, order: 4, visible: true, group: "fe", z: [0, 0.06] },
-        PO: { color: "#BF616A", alpha: 0.45, hatch: "/", outline: true, order: 5, visible: true, group: "fe", z: [0.06, 0.14] },
-        CO: { color: "ink", alpha: 0.85, hatch: null, outline: true, order: 6, visible: true, group: "via", z: [0.06, 0.3] },
+        DNW: { color: "brown", alpha: 0.04, hatch: null, outline: true, dash: [6, 4], order: 0, visible: false, group: "well", z: [-0.12, -0.08] },
+        NW: { color: "brown", alpha: 0.07, hatch: null, outline: true, dash: [6, 4], order: 1, visible: true, group: "well", z: [-0.06, 0] },
+        PP: { color: "orange", alpha: 0, hatch: null, outline: true, dash: [3, 3], order: 2, visible: false, group: "implant", z: null },
+        NP: { color: "blue", alpha: 0, hatch: null, outline: true, dash: [3, 3], order: 2.1, visible: false, group: "implant", z: null },
+        OD: { color: "green", alpha: 0.35, hatch: ".", outline: true, order: 4, visible: true, group: "fe", z: [0, 0.06] },
+        PO: { color: "red", alpha: 0.45, hatch: "/", outline: true, order: 5, visible: true, group: "fe", z: [0.06, 0.14] },
+        CO: { color: "grey", alpha: 0.85, hatch: null, outline: true, order: 6, visible: true, group: "via", z: [0.06, 0.3] },
         BND: { color: "ink", alpha: 0, hatch: null, outline: true, dash: [5, 4], order: 99, visible: true, group: "boundary", z: null },
     };
     if (fixed[key]) return fixed[key];
-    return { color: "#8F9BB0", alpha: 0, hatch: null, outline: true, dash: [2, 3], order: 3, visible: false, group: "other", z: null };
+    return { color: "quiet", alpha: 0, hatch: null, outline: true, dash: [2, 3], order: 3, visible: false, group: "other", z: null };
 }
 
 // metal n's bottom and top (µm, nominal: an even stack, not the PDK's)
@@ -45,9 +62,10 @@ function metalZ(n) {
     return [bottom, bottom + 0.14];
 }
 
+// a style's colour on the page as it is now: its hue's shade for the theme, the ink the page's
 export function layerColor(style) {
-    if (style.color !== "ink") return style.color;
-    return getComputedStyle(document.documentElement).getPropertyValue("--layout-ink").trim() || "#d8dee9";
+    if (style.color !== "ink") return HUES[style.color][currentTheme() === "dark" ? 1 : 0];
+    return getComputedStyle(document.documentElement).getPropertyValue("--layout-ink").trim() || "#F6F5F4";
 }
 
 export function rgba(hex, alpha) {

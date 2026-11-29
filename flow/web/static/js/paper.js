@@ -46,8 +46,10 @@ const FONTS = {
     screen: { family: 'Inter, "Segoe UI", "Helvetica Neue", Arial, "Liberation Sans", "DejaVu Sans", sans-serif', tick: 13, axis: 14, title: 15, legend: 12.5 },
     paper: { family: "CMU Serif, Computer Modern Roman, Latin Modern Roman, DejaVu Serif, serif", tick: 10 * PT, axis: 10 * PT, title: 12 * PT, legend: 8.33 * PT },
 };
+// the light paper's greys are GNOME's palette's (frida_core.palette): the spine its guide grey, the
+// grid, the legend's and the hover's backgrounds its light ones
 export const PAPERS = {
-    light: { paper: "#fafafa", ink: "#000", spine: "#4C566A", major: "#D8DEE9", minor: "#E5E9F0", legend: "rgba(236, 239, 244, 0.9)", hover: "#ECEFF4" },
+    light: { paper: "#fafafa", ink: "#000", spine: "#5E5C64", major: "#DEDDDA", minor: "rgba(222, 221, 218, 0.5)", legend: "rgba(246, 245, 244, 0.9)", hover: "#F6F5F4" },
     dark: { paper: "#2F343E", ink: "#DCE0E5", spine: "#A9AFBC", major: "rgba(220, 224, 229, 0.13)", minor: "rgba(220, 224, 229, 0.06)", legend: "rgba(59, 65, 77, 0.92)", hover: "#3B414D" },
 };
 // on screen the panels' colour, a saved figure on white
@@ -57,9 +59,21 @@ export function currentTheme() {
     return document.documentElement.dataset.theme === "light" ? "light" : "dark";
 }
 
-// NORD_DARK, the last curve colour, would vanish on the dark paper
+// each curve colour (store.js COLORS, a light page's) as the dark page takes it: its hue's lighter
+// shade (frida_core.palette.curves on a dark page), the grey a light one: it would vanish there
+const DARK_TONES = {
+    "#3584E4": "#62A0EA",
+    "#E01B24": "#ED333B",
+    "#2EC27E": "#57E389",
+    "#FF7800": "#FFA348",
+    "#9141AC": "#C061CB",
+    "#986A44": "#B5835A",
+    "#E5A50A": "#F8E45C",
+    "#5E5C64": "#DEDDDA",
+};
+
 export function tone(color, theme) {
-    return theme === "dark" && color.toUpperCase() === "#4C566A" ? "#D8DEE9" : color;
+    return (theme === "dark" && DARK_TONES[color.toUpperCase()]) || color;
 }
 
 export function paperAxis(title, log, colors, fonts) {
