@@ -11,7 +11,7 @@ The chapters (CHAPTERS, in order) are pandoc Markdown with pandoc-crossref's lab
 numbers sections, figures, tables and equations (thesis.yaml configures it), and citeproc the
 citations. pandoc and pandoc-crossref are the versions pinned in pyproject.toml, fetched on first
 use by tools/check.py. figures.py draws each plot for both editions first (an SVG and a PDF, from
-one description in the core's notation; ``FRIDA_DATA`` names the checkout whose run records it
+one description in the plot folder's notation; ``FRIDA_DATA`` names the checkout whose run records it
 reads), and each Inkscape drawing in drawings/ goes into the page as SVG and into the PDF through
 rsvg-convert (or Inkscape).
 """
@@ -255,9 +255,9 @@ def web_image(path: Path, embed: bool) -> str:
 
 def plot_css() -> str:
     """The plots' colours and rules, which the page states once for all of them (thesis.lua puts
-    each plot's SVG into it without its own): the core's palette as CSS properties that follow the
+    each plot's SVG into it without its own): the plot folder's palette as CSS properties that follow the
     page's light or dark scheme, and its SVG renderer's rules."""
-    from frida_core import palette, svg
+    from flow.plot import palette, svg
 
     return f"{palette.css()}\n{svg.css()}"
 

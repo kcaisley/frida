@@ -13,8 +13,8 @@ from matplotlib.lines import Line2D
 from matplotlib.ticker import FuncFormatter, LogLocator, NullFormatter
 
 from flow.analysis.plots import PLOT_STYLE, save_figure, style_ticks
-from frida_core import palette
-from frida_core.palette import Scheme
+from flow.plot import palette
+from flow.plot.palette import Scheme
 
 ROOT = Path(__file__).resolve().parents[1]
 ELEMENTARY_CHARGE_C = 1.602176634e-19

@@ -95,7 +95,7 @@ Inputs:
 
 - `slides/*.tex`
 
-Each Beamer deck begins with `\input{style.tex}`. The shared file sets the 16:9 layout, Latin Modern fonts, the palette's colors (Adwaita, as `frida_core.palette` gives them for print), footer, source-note command (`\slidesource{...}`), listing style, and image fallback helpers. Decks with sections can enable the mini-frame progress bar with `\slideprogressnavigation`. Keep each deck's title, date, subject-specific packages, and figure commands in its own file. The `beams.tex` and `detectors.tex` article documents keep their separate preambles.
+Each Beamer deck begins with `\input{style.tex}`. The shared file sets the 16:9 layout, Latin Modern fonts, the palette's colors (Adwaita, as `flow.plot.palette` gives them for print), footer, source-note command (`\slidesource{...}`), listing style, and image fallback helpers. Decks with sections can enable the mini-frame progress bar with `\slideprogressnavigation`. Keep each deck's title, date, subject-specific packages, and figure commands in its own file. The `beams.tex` and `detectors.tex` article documents keep their separate preambles.
 
 Flow:
 

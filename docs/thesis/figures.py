@@ -1,11 +1,11 @@
 """The thesis's figures, each written as ``figures/<name>.pdf`` for the printed thesis and as
 ``figures/<name>.svg`` for the web edition (no script: the ``thesis.lua`` filter puts it into the
-page for a ``::: {#fig:... plot="<name>"}`` div), all in the one look (``frida_core.style``: a box
+page for a ``::: {#fig:... plot="<name>"}`` div), all in the one look (``flow.plot.style``: a box
 frame, ticks inward on four sides, no grid, frameless legends, the palette's colours, in print the
 thesis's Latin Modern).
 
-Most are described in the core's notation (``frida_core.plot``: a ``Plot``, or a ``Figure`` of
-panels) and drawn by its two renderers (``frida_core.mpl``: a column's size; ``frida_core.svg``:
+Most are described in the plot folder's notation (``flow.plot``: a ``Plot``, or a ``Figure`` of
+panels) and drawn by its two renderers (``flow.plot.mpl``: a column's size; ``flow.plot.svg``:
 the page's colours and font). Eight say more than the notation states yet: kinds told apart by
 marker and by colour at once, each in a legend of its own, axes held to limits and ticks of their
 own, notes set off from their points. These keep the thesis's own model (``_Drawing``: panels of
@@ -39,7 +39,7 @@ from enum import Enum
 from pathlib import Path
 
 os.environ.setdefault("MPLBACKEND", "Agg")
-sys.path.insert(0, str(Path(__file__).resolve().parents[2]))  # this checkout's flow, frida_core and phys
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))  # this checkout's flow and phys
 
 import matplotlib
 import matplotlib.pyplot as plt
@@ -48,10 +48,9 @@ from matplotlib.axes import Axes
 from matplotlib.lines import Line2D
 from matplotlib.ticker import FixedLocator, NullFormatter
 
-from flow import comp
-from frida_core import mpl, palette, plot, style, svg
-from frida_core.palette import Scheme
-from frida_core.plot import Figure, Note, Plot, Points
+from flow import comp, plot
+from flow.plot import Figure, Note, Plot, Points, mpl, palette, style, svg
+from flow.plot.palette import Scheme
 from phys import adc_survey, model
 
 HERE = Path(__file__).resolve().parent
@@ -258,7 +257,7 @@ def _draw_panel(ax: Axes, panel: _Panel) -> None:
 
 def _page_colours() -> dict[str, str]:
     """What each of the palette's light colours becomes in a drawing's SVG, by its hex as
-    matplotlib writes it: the page's own property for it (``frida_core.palette.css``, which follows
+    matplotlib writes it: the page's own property for it (``flow.plot.palette.css``, which follows
     the page's light or dark scheme), with the colour itself where a page has none; the ink the
     text's colour there, the paper the page's canvas."""
     light = Scheme.LIGHT
@@ -297,7 +296,7 @@ def _page_svg(text: str, name: str) -> str:
 
 def _write(drawing: _Drawing) -> None:
     """A drawing written as ``figures/<name>.pdf`` and ``figures/<name>.svg``: drawn once by
-    matplotlib in the core's look, the text block (5.9 in) wide and as high as it asks; the SVG
+    matplotlib in the plot style's look, the text block (5.9 in) wide and as high as it asks; the SVG
     with its text as text and no background of its own (``_page_svg``)."""
     with matplotlib.rc_context({**style.rc(), "svg.fonttype": "none", "svg.hashsalt": drawing.name}):
         fig, axes = plt.subplots(

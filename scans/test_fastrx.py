@@ -59,7 +59,7 @@ from flow.analysis.io import (
     write_measurement,
 )
 from flow.analysis.types import MeasAdc, MeasInfo
-from flow.plot import render
+from flow.plot.block import render
 from flow.scans import scan_adc, scan_adc_noctl
 from flow.scans.board import load_board_map
 from flow.scans.fastrx import convert_fastrx_words_to_adc, program_comp_delay, select_fastrx_capture_settings

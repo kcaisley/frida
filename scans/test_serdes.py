@@ -56,7 +56,7 @@ from flow.analysis import calc
 from flow.analysis.io import write_analysis
 from flow.analysis.plots import plot_waveforms
 from flow.pipeline import MeasInfo
-from flow.plot import render
+from flow.plot.block import render
 from flow.scans.plldrp import (
     calculate_pll_frequency,
     select_pll_configuration,
