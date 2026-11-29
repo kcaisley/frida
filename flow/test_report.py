@@ -15,6 +15,7 @@ from flow import report, steps
 from flow.steps import Step
 from flow.web import server
 from flow.web.test_story import NETLIST, _mark
+from frida_core.code import Language
 from frida_core.plot import Plot
 from frida_core.report import Status
 
@@ -85,7 +86,11 @@ def test_a_report_tells_each_step_as_a_row(tmp_path: Path) -> None:
     # the netlist's statistics, then its facts; a small netlist's schematic and text beside them
     assert rows["netlist"].tables[0].columns == ["netlist", "value"]
     assert {"netlist": "MOS nmos_x", "value": 2} in rows["netlist"].tables[0].rows
-    assert any(type(made).__name__ == "Code" for made in rows["netlist"].shown)
+    listing = next(made for made in rows["netlist"].shown if type(made).__name__ == "Code")
+    assert listing.language is Language.SPICE and rows["drc"].tables[0].link == "rule"
+    # its schematic under the row across the page, drawn in place in the page's colours
+    assert [made.name for made in rows["netlist"].wide] == ["schematic"]
+    assert 'class="schematic"' in rows["netlist"].wide[0].page and "font-family" not in rows["netlist"].wide[0].page
     # DRC's rules: the violated one, the waived one, the rest as one row
     assert rows["drc"].tables[0].rows == [
         {"rule": "M1.a", "violations": 2, "pass": False},
@@ -111,7 +116,9 @@ def test_the_report_step_writes_a_page_and_markdown(tmp_path: Path) -> None:
     page = (tmp_path / "report/report.html").read_text()
     assert "<script" not in page and "font-family" not in page
     assert page.count('<div class="row">') == 9 and '<h2 id="drc">drc</h2>' in page
-    assert '<td class="fail">False</td>' in page and '<td class="held">waived</td>' in page
+    # a report's tables hold no verdict column (its summary tells how a step ended): a violated
+    # rule's row is coloured, a waived one's held
+    assert "<th>pass</th>" not in page and '<tr class="fail">' in page and '<tr class="held">' in page
     text = (tmp_path / "report/report.md").read_text()
     assert "| [presim](#presim) | warnings | 2 runs | 9.0 s |" in text
     assert "![Delay over load](presim-delay.svg)" in text and (tmp_path / "report/presim-delay.svg").exists()
@@ -168,6 +175,9 @@ def test_a_layout_is_drawn_by_its_kits_layers(tmp_path: Path, monkeypatch) -> No
     assert made.file.startswith("<svg") and "Metal 1" in made.page
     marks = report._marks(geometry, {"M1.a": {"count": 1, "boxes": [[0.2, -0.3, 0.6, 0.7]]}}, {"M1.a": 1})
     assert marks is not None and "M1.a" in marks.page and "waived" in marks.page
+    # the rule's row of DRC's table picks its markers: both carry the rule's name
+    assert marks.keys == ("M1.a",) and 'class="mark mark-M1-a"' in marks.page
+    assert ".row:has(.pick-M1-a:is(:hover, :focus)) .mark-M1-a .halo" in marks.page
     assert report._marks(geometry, {}, {}) is None
 
     def no_kit(name: str):

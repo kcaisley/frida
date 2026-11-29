@@ -12,9 +12,10 @@ log counts, outputs, DRC's rules and LVS's devices), from the same records (each
 
 from __future__ import annotations
 
-import base64
+import html
 import json
 import logging
+import re
 from importlib import import_module
 from pathlib import Path
 from typing import Any
@@ -23,7 +24,9 @@ from flow import steps
 from flow.steps import Step
 from flow.web import export
 from frida_core import layout as drawing
+from frida_core import pick
 from frida_core import report as page
+from frida_core.code import Language
 from frida_core.plot import Figure, Plot, read
 from frida_core.report import Status
 from frida_core.table import Table
@@ -159,7 +162,8 @@ def _drc(view: dict[str, Any]) -> list[Table]:
     others = len(set(view.get("checked") or {}) - set(violated) - set(waived))
     if others:
         rows.append({"rule": f"other {others} rules" if rows else f"{others} rules", "violations": 0, "pass": True})
-    return [Table(["rule", "violations", "pass"], rows)] if rows else []
+    # a rule's row picks its markers on the layout beside the table
+    return [Table(["rule", "violations", "pass"], rows, link="rule")] if rows else []
 
 
 def _lvs(view: dict[str, Any]) -> list[Table]:
@@ -222,9 +226,48 @@ def _figures(details: list[dict[str, Any]]) -> list[Plot | Figure]:
     return [read(detail) for detail in details if not detail.get("figure")]
 
 
+def _on_page(schematic: str) -> tuple[str, tuple[str, ...]]:
+    """A schematic's SVG as a page holds it, and the keys of its parts (its devices and nets, which
+    a netlist's lines pick: ``frida_core.pick``): its own style sheet scoped to it and in the
+    page's colours (its ink the page's, no white behind it, no font named), a part under the
+    pointer or picked in the listing's red while the others fade."""
+    keys = tuple(dict.fromkeys(html.unescape(key) for key in re.findall(r'data-key="([^"]*)"', schematic)))
+    rules = []
+    for selector, body in re.findall(
+        r"([^{}]+)\{([^{}]*)\}", "".join(re.findall(r"<style[^>]*>(.*?)</style>", schematic, re.DOTALL))
+    ):
+        selector = selector.strip()
+        body = (
+            body.replace("#000", "currentColor")
+            .replace("white", "Canvas")
+            .replace("font: 10px serif", "font-size: 10px")
+        )
+        rules.append(f"{'.schematic' if selector == 'svg' else '.schematic ' + selector} {{{body}}}")
+    rules += [
+        ".schematic { color: var(--ink); }",
+        ".schematic .sch { transition: opacity .15s; } .schematic .sch:hover { color: var(--s2); }",
+        # a picked part in the marks' red at a width the page's scale keeps, a device's cell tinted
+        pick.rules(
+            (pick.name(key) for key in keys),
+            "sch",
+            " { color: var(--s2); }\n path { stroke-width: 2.2; vector-effect: non-scaling-stroke; }\n"
+            " > rect { fill: color-mix(in srgb, var(--s2) 14%, transparent); stroke: var(--s2); stroke-width: 1.2; vector-effect: non-scaling-stroke; }",
+            faded=0.3,
+        ),
+    ]
+    body = re.sub(r"<style[^>]*>.*?</style>", "", schematic, flags=re.DOTALL)
+    body = re.sub(r'<rect width="100%" height="100%" fill="white" stroke="none"/>', "", body, count=1)
+    body = body.replace('fill="#000"', 'fill="currentColor"').replace('stroke="#000"', 'stroke="currentColor"')
+    body = re.sub(r'\sfont-family="[^"]*"', "", body)  # the page's own font
+    body = body.replace("<svg ", '<svg class="schematic" role="img" aria-label="transistor schematic" ', 1)
+    opening = body.index(">") + 1
+    return body[:opening] + "<style>" + "\n".join(rules) + "</style>" + body[opening:], keys
+
+
 def _schematic(netlist: Path, out: Path) -> page.Drawing | None:
-    """The netlist's transistor schematic (``flow.util.netlist2image``), as an image on a page (a
-    drawing for a white page: it keeps one) and its SVG file; none where it does not draw."""
+    """The netlist's transistor schematic (``flow.util.netlist2image``): on a page drawn in place in
+    the page's colours, its devices and nets named for the netlist's lines to pick, and its SVG
+    file as it is for Markdown; none where it does not draw."""
     from flow.util.netlist2image import render
 
     try:
@@ -233,10 +276,8 @@ def _schematic(netlist: Path, out: Path) -> page.Drawing | None:
         log.warning("no schematic of %s: %s", netlist.name, error)
         return None
     text = out.read_text()
-    source = "data:image/svg+xml;base64," + base64.b64encode(text.encode()).decode()
-    return page.Drawing(
-        "schematic", "transistor schematic", f'<img class="paper" alt="transistor schematic" src="{source}">', text
-    )
+    shown, keys = _on_page(text)
+    return page.Drawing("schematic", "transistor schematic", shown, text, keys)
 
 
 def _geometry(gds: Path, pdk: str) -> drawing.Geometry | None:
@@ -278,18 +319,20 @@ def _layout(geometry: drawing.Geometry, name: str) -> page.Drawing:
 def _marks(
     geometry: drawing.Geometry, markers: dict[str, dict[str, Any]], waived: dict[str, Any]
 ) -> page.Drawing | None:
-    """DRC's markers on the faded layout: each rule's boxes (µm), a waived rule's said so."""
+    """DRC's markers on the faded layout: each rule's boxes (µm), the rule named at its first (the
+    table beside names them all, and its row picks them), a waived rule's said so."""
     marks = [
         drawing.Mark(
-            rule,
+            rule if index == 0 else "",
             [
                 (x * geometry.micron, y * geometry.micron)
                 for x, y in ((box[0], box[1]), (box[0], box[3]), (box[2], box[3]), (box[2], box[1]))
             ],
-            "waived" if rule in waived else "",
+            "waived" if rule in waived and index == 0 else "",
+            (rule,),
         )
         for rule, found in markers.items()
-        for box in found.get("boxes", [])[:200]
+        for index, box in enumerate(found.get("boxes", [])[:200])
     ]
     if not marks:
         return None
@@ -298,6 +341,7 @@ def _marks(
         "DRC markers on the layout",
         drawing.top(geometry, marks=marks, faded=True, standalone=False),
         drawing.top(geometry, marks=marks, faded=True),
+        tuple(markers),
     )
 
 
@@ -316,16 +360,17 @@ def report(folder: Path, record: dict[str, Any], out: Path, *, root: Path = expo
     rows: list[page.Step] = []
     for view in views:
         step = Step[view["step"].upper()]
-        tables, made = _facts(step, view), []
+        tables, made, wide = _facts(step, view), [], []
         match step:
             case Step.NETLIST:
                 tables = _netlist(view) + tables
                 netlist = next(iter(sorted((folder / "netlist").glob("*.cdl"))), None)
                 leaves = sum(((view.get("netlist") or {}).get("leaves") or {}).values())
-                if netlist is not None and 0 < leaves <= 80:
-                    made += [found for found in [_schematic(netlist, out / "schematic.svg")] if found]
+                # the netlist's text beside its tables, its schematic under both across the page
                 if netlist is not None and len(netlist.read_text().splitlines()) <= 60:
-                    made.append(page.Code(netlist.read_text()))
+                    made.append(page.Code(netlist.read_text(), Language.SPICE))
+                if netlist is not None and 0 < leaves <= 80:
+                    wide += [found for found in [_schematic(netlist, out / "schematic.svg")] if found]
             case Step.PRESIM:
                 made += _figures(record.get("prelayout_details" if post else "details") or [])
             case Step.POSTSIM:
@@ -347,7 +392,7 @@ def report(folder: Path, record: dict[str, Any], out: Path, *, root: Path = expo
                 tables = tables + _nets(view, device)
             case Step.RESULTS:
                 tables = _metrics(record) + tables
-        rows.append(page.Step(str(step), _status(view), _result(step, view), view.get("seconds"), tables, made))
+        rows.append(page.Step(str(step), _status(view), _result(step, view), view.get("seconds"), tables, made, wide))
     conditions = [record["pdk"], record.get("label") or record["name"], "post-layout" if post else "pre-layout"]
     layers = tuple(_shown_keys(geometry)) if geometry is not None else ()
     return page.Report(f"{record['block']} {record['name']}", " · ".join(conditions), rows, layers)
