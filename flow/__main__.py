@@ -14,6 +14,7 @@ which signoff a kit takes), never a flag here. An instance's steps are one chain
 
     netlist -> sim -> layout -> drc -> lvs -> pex -> postsim -> record -> table
                sim -> circuit                                 record -> figures
+                                                              record -> report
 
 The record runs after postsim and takes its measurements where it simulated the extraction (the
 post-layout metrics, the pre-layout ones beside them as ``prelayout``, ``evidence`` saying which),
@@ -29,7 +30,9 @@ extraction and records, ``--to lvs`` lays out and signs off without extraction,
 --to results`` analyses again what ``presim`` kept. ``circuit`` adds the circuit simulator's runs of a
 block whose full characterization is behavioral (the ADC's Spectre runs) and records again; it
 runs on a ``@single`` alone. ``figures`` draws a record's figures (the lab's captures are drawn by
-``flow.scans``, not here). ``layout`` runs the block's own
+``flow.scans``, not here). ``report`` writes the instance's report (``flow.report``: each step a row, its
+tables beside what it made, as ``report/report.html``, one page that needs nothing else, and
+``report/report.md``). ``layout`` runs the block's own
 ``lay_out`` where it has a ``layout.py`` (with the signoff it plans, FRIDA-1's Calibre:
 ``flow.layout.signoff.write_plan``), else ALIGN through the shared step (its netlists and
 constraints too: the netlist step's edge to it only orders them); ``drc``, ``lvs`` and ``pex``
@@ -58,7 +61,7 @@ always, beside the run, ``status.txt`` (the dashboard as plain text, every two s
 
 A run is ``build/<block>/<run>/<stamp>/``, dated, each design in ``<pdk>/<name>/`` there (a
 single's by its name, a grid's by its digest), a folder a step: ``netlist/``, ``presim/<run>/``,
-``circuit/<run>/``, ``results/``, ``figures/``, ``layout/``, ``drc/``, ``lvs/``, ``pex/``,
+``circuit/<run>/``, ``results/``, ``figures/``, ``report/``, ``layout/``, ``drc/``, ``lvs/``, ``pex/``,
 ``postsim/<run>/``; its record, ``instance.json``, beside them, which the viewer's table
 reads (the run's older dated folders kept, for the viewer to show). A run from the netlist (the default)
 is a new one; ``--from`` a later step works in the run's latest folder, which must exist, and resumes
@@ -492,7 +495,19 @@ def usage() -> None:
     arrow = Text(" → ", style=DIM)
     chain = ("netlist", "presim", "layout", "drc", "lvs", "pex", "postsim", "results", "table")
     console.print(indented(arrow.join(Text(step, style=RUN) for step in chain)))
-    optional = Text.assemble(("presim", RUN), arrow, ("circuit", RUN), ",  ", ("results", RUN), arrow, ("figures", RUN))
+    optional = Text.assemble(
+        ("presim", RUN),
+        arrow,
+        ("circuit", RUN),
+        ",  ",
+        ("results", RUN),
+        arrow,
+        ("figures", RUN),
+        ",  ",
+        ("results", RUN),
+        arrow,
+        ("report", RUN),
+    )
     console.print(indented(optional + Text("  (by --to only)", style=DIM)))
     console.print()
     needs = rows()

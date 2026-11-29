@@ -402,7 +402,7 @@ def steps_view(folder: Path, record: dict[str, Any], *, root: Path = ROOT) -> li
     failed: list[Step] = []
     out = []
     for step in Step:
-        if step in (Step.FIGURES, Step.TABLE) or (step is Step.CIRCUIT and step not in ended):
+        if step in (Step.FIGURES, Step.REPORT, Step.TABLE) or (step is Step.CIRCUIT and step not in ended):
             continue
         entry = ended.get(step)
         view: dict[str, Any] = {"step": str(step)}

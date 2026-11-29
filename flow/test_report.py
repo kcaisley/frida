@@ -1,0 +1,121 @@
+"""An instance's report (``flow.report``): from its steps' records alone, each step a row with its
+tables and what it made, in the one format (``frida_core.report``): a page that needs nothing else
+and Markdown beside it."""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+from flow import report, steps
+from flow.steps import Step
+from flow.web.test_story import NETLIST, _mark
+from frida_core.plot import Plot
+from frida_core.report import Status
+
+
+def an_instance(folder: Path) -> dict:
+    """A made-up instance that ran every step: its netlist, a simulation before and after layout
+    (each with one figure), a layout with no kit to draw it by, DRC with a violated and a waived
+    rule, LVS, an extraction; its record."""
+    delay = Plot(
+        "delay", "Delay over load", "Load (F)", "Delay (s)", [1e-15, 2e-15, 4e-15], {"rise": [1e-10, 1.4e-10, 2e-10]}
+    )
+    _mark(folder, "netlist", 1000.0, 0.5, metrics={"devices": 5.0})
+    (folder / "netlist" / "toy.cdl").write_text(NETLIST)
+    spectre = {"spectre": {"WARNING": 3, "WAIVED": 1}}
+    _mark(
+        folder,
+        "presim",
+        1010.0,
+        9.0,
+        runs=["a", "b"],
+        device_f={"OUT": 2e-15},
+        stats=[{"section": "Simulation", "label": "Runs", "value": 2, "unit": "#"}],
+    )
+    presim = json.loads((folder / "presim/step.json").read_text())
+    (folder / "presim/step.json").write_text(json.dumps({**presim, "log": spectre}))
+    _mark(folder, "layout", 1020.0, 30.0, gds="missing.gds", cell_um=[3.5, 2.0])
+    _mark(folder, "drc", 1021.0, 1.2, violations=2, checker="gdscheck", top="TOP")
+    (folder / "drc/drc_violations.json").write_text(json.dumps({"violations": {"M1.a": 2}, "waived": {"LU.b": 1}}))
+    (folder / "drc/gdscheck.core.log").write_text(
+        "[M1.a] Checking min_width >= 0.10 µm\n[M2.a] Checking min_width >= 0.10 µm\n[LU.b] Checking tie\n"
+    )
+    _mark(folder, "lvs", 1022.0, 3.0, lvs_correct=True, lvs_checker="KLayout")
+    _mark(
+        folder,
+        "pex",
+        1023.0,
+        5.0,
+        extractor="KLayout-PEX",
+        nets={"OUT": 1e-15},
+        schematic_nets={"OUT": 1e-15, "mid": 4e-16},
+    )
+    _mark(folder, "postsim", 1030.0, 9.0, runs=["a", "b"], unmapped_share=0.0)
+    _mark(folder, "results", 1031.0, 0.5, evidence="postlayout", rejected=None)
+    record = {
+        "block": "toy",
+        "name": "one",
+        "pdk": "nokit",
+        "label": "one",
+        "evidence": "postlayout",
+        "metrics": {"delay_s": 2.1e-10},
+        "prelayout": {"delay_s": 1.9e-10},
+        "details": [delay.to_json()],
+        "prelayout_details": [delay.to_json()],
+        "rejected": None,
+    }
+    (folder / "instance.json").write_text(json.dumps(record))
+    return record
+
+
+def test_a_report_tells_each_step_as_a_row(tmp_path: Path) -> None:
+    record = an_instance(tmp_path)
+    document = report.report(tmp_path, record, tmp_path / "report", root=tmp_path)
+    rows = {row.name: row for row in document.steps}
+    assert list(rows) == ["netlist", "presim", "layout", "drc", "lvs", "pex", "postsim", "results"]
+    assert document.title == "toy one" and document.line == "nokit · one · post-layout"
+    # a step's status from its state and its log; its result what it found
+    assert rows["presim"].status is Status.WARNINGS and rows["netlist"].status is Status.OK
+    assert rows["presim"].result == "2 runs" and rows["layout"].result == "3.5 x 2 um"
+    assert rows["drc"].result.startswith("2 violations") and rows["lvs"].result == "match (KLayout)"
+    # the netlist's statistics, then its facts; a small netlist's schematic and text beside them
+    assert rows["netlist"].tables[0].columns == ["netlist", "value"]
+    assert {"netlist": "MOS nmos_x", "value": 2} in rows["netlist"].tables[0].rows
+    assert any(type(made).__name__ == "Code" for made in rows["netlist"].shown)
+    # DRC's rules: the violated one, the waived one, the rest as one row
+    assert rows["drc"].tables[0].rows == [
+        {"rule": "M1.a", "violations": 2, "pass": False},
+        {"rule": "LU.b", "violations": 1, "pass": "waived"},
+        {"rule": "other 1 rules", "violations": 0, "pass": True},
+    ]
+    assert rows["lvs"].tables[0].rows == [{"check": "netlists", "count": "match", "pass": True}]
+    # an extraction's largest nets, their devices' capacitance beside the wiring's
+    assert rows["pex"].tables[-1].rows[0] == {"net": "OUT", "wiring (fF)": 1.0, "devices (fF)": 2.0}
+    # each simulation's figures: the record's before layout, and after
+    assert [made.name for made in rows["presim"].shown] == ["delay"] == [made.name for made in rows["postsim"].shown]
+    assert rows["results"].tables[0].rows == [{"metric": "delay_s", "pre-layout": 1.9e-10, "post-layout": 2.1e-10}]
+    # a layout no kit is installed for is not drawn
+    assert rows["layout"].shown == [] and document.layers == ()
+
+
+def test_the_report_step_writes_a_page_and_markdown(tmp_path: Path) -> None:
+    an_instance(tmp_path)
+    assert Step.REPORT.needs == (Step.RESULTS,) and Step.REPORT not in Step.TABLE.ancestors
+    job = steps.Job("toy", "nokit", "one", "one", None, tmp_path, (Step.REPORT,), "one")
+    made = steps._page(job)
+    assert made == {"report": "report/report.md", "page": "report/report.html"}
+    page = (tmp_path / "report/report.html").read_text()
+    assert "<script" not in page and "font-family" not in page
+    assert page.count('<div class="row">') == 9 and '<h2 id="drc">drc</h2>' in page
+    assert '<td class="fail">False</td>' in page and '<td class="held">waived</td>' in page
+    text = (tmp_path / "report/report.md").read_text()
+    assert "| [presim](#presim) | warnings | 2 runs | 9.0 s |" in text
+    assert "![Delay over load](presim-delay.svg)" in text and (tmp_path / "report/presim-delay.svg").exists()
+    # the story leaves the report's own step out, as it does the figures' and the table's
+    assert "report" not in {
+        row.name
+        for row in report.report(
+            tmp_path, json.loads((tmp_path / "instance.json").read_text()), tmp_path / "report", root=tmp_path
+        ).steps
+    }

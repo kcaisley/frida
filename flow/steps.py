@@ -22,7 +22,8 @@ class Step(Enum):
     """One tool's step over an instance (``TABLE``: over a run), in an order that puts each after
     the steps it needs (``needs``) and those whose outputs it takes where they exist (``after``);
     its folder in an instance's directory is its name. An instance's chain is linear: netlist,
-    sim, layout, drc, lvs, pex, postsim, record (the run's table after: the viewer's)."""
+    sim, layout, drc, lvs, pex, postsim, record (the run's table after: the viewer's); its figures
+    and its report are drawn from the record."""
 
     NETLIST = auto()
     PRESIM = auto()
@@ -34,6 +35,7 @@ class Step(Enum):
     POSTSIM = auto()
     RESULTS = auto()
     FIGURES = auto()
+    REPORT = auto()
     TABLE = auto()
 
     def __str__(self) -> str:
@@ -51,7 +53,7 @@ class Step(Enum):
                 return (Step.PRESIM,)
             case Step.RESULTS:
                 return (Step.NETLIST, Step.PRESIM)
-            case Step.FIGURES | Step.TABLE:
+            case Step.FIGURES | Step.REPORT | Step.TABLE:
                 return (Step.RESULTS,)
             case Step.DRC:
                 return (Step.LAYOUT,)
@@ -435,6 +437,16 @@ def _figures(job: Job) -> dict:
     return {"figures": [str(path.relative_to(job.out)) for path in paths]}
 
 
+def _page(job: Job) -> dict:
+    """The instance's report (``flow.report``: its steps' tables and what they made, in the one
+    format every flow writes) into ``report/``: ``report.md`` with its figures' files, and
+    ``report.html``, a page that needs nothing else."""
+    from flow import report
+
+    text, page = report.write(job.out)
+    return {"report": str(text.relative_to(job.out)), "page": str(page.relative_to(job.out))}
+
+
 def _layout(job: Job) -> dict:
     """The instance laid out into ``layout/``: by its block's own ``lay_out`` where it has a
     ``layout.py`` (``flow.layout.step.lay_out_own``: the ADC's block assembly, or a FRIDA-1
@@ -594,6 +606,7 @@ def _body(step: Step):
         Step.CIRCUIT: _circuit,
         Step.RESULTS: _results,
         Step.FIGURES: _figures,
+        Step.REPORT: _page,
         Step.LAYOUT: _layout,
         Step.DRC: _drc,
         Step.LVS: _lvs,
@@ -654,7 +667,7 @@ def _join_layout(job: Job) -> None:
     runner.write_results(path, record)
 
 
-def _brief(step: Step, outputs: dict) -> str:
+def brief(step: Step, outputs: dict) -> str:
     """What a step found, for its outcome: a simulation's runs, a layout's size, DRC's violations,
     LVS's verdict, an extraction's nets, a back-annotation's capacitance."""
     if outputs.get("skipped"):
@@ -760,7 +773,7 @@ def run_steps(job: Job, events: Any = None) -> list[Outcome]:
         if done(job.out, step):  # its result, seconds and counts as it made them before
             before = _outputs(job.out, step)
             try:
-                found = _brief(step, _made(before))
+                found = brief(step, _made(before))
             except (KeyError, TypeError):  # a step.json from before a key it now states
                 found = ""
             report(step, "done", seconds=before.get("seconds"), found=found, counts=before.get("log"))
@@ -801,7 +814,7 @@ def run_steps(job: Job, events: Any = None) -> list[Outcome]:
         _mark(job.out, step, started, log=counts, **outputs, **({"tool": used} if used else {}))
         if laid:
             _join_layout(job)
-        report(step, "ok", seconds=time.time() - started, found=_brief(step, outputs), counts=counts)
+        report(step, "ok", seconds=time.time() - started, found=brief(step, outputs), counts=counts)
         judge(step)
     return outcomes
 
