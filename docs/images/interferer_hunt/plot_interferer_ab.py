@@ -28,7 +28,7 @@ import numpy as np
 from flow import adc
 from flow.analysis import calc
 from flow.analysis.io import read_measurement, read_measurement_param, write_analysis
-from flow.analysis.plots import PLOT_STYLE, save_figure, style_grid
+from flow.analysis.plots import PLOT_STYLE, save_figure, style_ticks
 from flow.plot import render
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -105,7 +105,7 @@ with mpl.rc_context(PLOT_STYLE):
         ax.set_title(f"{rate / 1e6:g} MSPS")
         ax.set_ylabel("ASD (LSB/√Hz)")
         ax.legend(loc="upper right", fontsize=8)
-        style_grid(ax)
+        style_ticks(ax)
     axes[-1].set_xlabel("Frequency, 0 to Nyquist (MHz)")
     fig.suptitle("ADC00 code noise spectra, comp11110000_logic10000111 – amplifier supply A/B")
     save_figure(fig, OUT_DIR / "code_spectra_ab")

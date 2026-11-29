@@ -21,7 +21,7 @@ import numpy as np
 from flow.adc import Recipe
 from flow.analysis import calc
 from flow.analysis.io import read_measurement
-from flow.analysis.plots import PLOT_STYLE, save_figure, style_grid
+from flow.analysis.plots import PLOT_STYLE, save_figure, style_ticks
 
 ROOT = Path(__file__).resolve().parents[3]
 # Figures go to the original result directory; the PDFs beside this script are copies.
@@ -75,7 +75,7 @@ with mpl.rc_context(PLOT_STYLE):
         f"ADC{key[0]:02d} code spectrum, {rate / 1e6:g} MSPS, {key[1].removeprefix('symbol160_init4_samp20_')}"
     )
     ax.legend(loc="upper right", fontsize=9)
-    style_grid(ax)
+    style_ticks(ax)
     save_figure(fig, OUT_DIR / "best_code_spectrum")
 print(f"best: run {run}, {path.relative_to(ROOT)}, std {std:.3f} LSB, {rate / 1e6:g} MSPS, ADC{key[0]:02d}")
 print(f"sequence: {key[1]}")
