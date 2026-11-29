@@ -7,6 +7,7 @@ from __future__ import annotations
 import json
 import os
 from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
 
@@ -145,3 +146,34 @@ def test_the_viewer_serves_an_instances_report(tmp_path: Path, monkeypatch) -> N
     for path in ("build/toy/one", "build/../", "build/toy/one/20260101_000000/nokit/one/report"):
         with pytest.raises(ValueError):
             server.report_body(path)
+
+
+def test_a_layout_is_drawn_by_its_kits_layers(tmp_path: Path, monkeypatch) -> None:
+    """A layout's drawings from its GDS by its kit's generic layers: from above and, small, as
+    solids from four sides; DRC's boxes (µm) marked on it; a layer the kit does not draw left out."""
+    from klayout import db
+
+    layout = db.Layout()
+    layout.dbu = 0.001
+    cell = layout.create_cell("TOP")
+    cell.shapes(layout.layer(1, 0)).insert(db.Box(0, 0, 1000, 400))
+    cell.shapes(layout.layer(8, 0)).insert(db.Box(200, -300, 600, 700))
+    cell.shapes(layout.layer(77, 0)).insert(db.Box(0, 0, 50, 50))  # no generic layer of the kit's
+    gds = tmp_path / "top.gds"
+    layout.write(str(gds))
+    kit = SimpleNamespace(LAYERS={"OD": (1, 0), "M1": (8, 0), "NP": None})
+    monkeypatch.setattr(report, "import_module", lambda name: kit)
+    geometry = report._geometry(gds, "toy")
+    assert geometry is not None and set(geometry.layers) == {"OD", "M1"} and geometry.micron == 1000
+    made = report._layout(geometry, "layout")
+    assert made.page.count("<svg") >= 5 and 'type="radio"' in made.page  # the top view and four sides
+    assert made.file.startswith("<svg") and "Metal 1" in made.page
+    marks = report._marks(geometry, {"M1.a": {"count": 1, "boxes": [[0.2, -0.3, 0.6, 0.7]]}}, {"M1.a": 1})
+    assert marks is not None and "M1.a" in marks.page and "waived" in marks.page
+    assert report._marks(geometry, {}, {}) is None
+
+    def no_kit(name: str):
+        raise ImportError(name)
+
+    monkeypatch.setattr(report, "import_module", no_kit)
+    assert report._geometry(gds, "toy") is None  # a kit that is not installed: not drawn
