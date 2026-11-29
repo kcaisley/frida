@@ -326,16 +326,29 @@ def shared_y_axis(plots: Sequence[Plot]) -> Axis:
     ]
     more = [v for plot in plots for v in (*(m.at for m in plot.y_markers), *(plot.y_range or ()))]
     edges = [v for plot in plots if plot.heatmap for v in plot.heatmap.y]
-    return _resolved(
-        first.y_label,
-        shown,
-        more,
-        log=first.y_log,
-        kind=ticks_of(first.y_ticks, first.y_labels),
-        names=first.y_labels,
-        edges=edges or None,
-        most=8,
-    )
+
+    def resolved(most: int) -> Axis:
+        return _resolved(
+            first.y_label,
+            shown,
+            more,
+            log=first.y_log,
+            kind=ticks_of(first.y_ticks, first.y_labels),
+            names=first.y_labels,
+            edges=edges or None,
+            most=most,
+        )
+
+    axis = resolved(8)
+    if all(plot.equal for plot in plots) and not first.y_log and first.y_labels is None:
+        # x and y at one scale (a board's map): y's ticks as far apart as x's, so a flat frame holds
+        # the few it has room for, not eight in a strip
+        x = shared_x_axis(plots)
+        if not x.log and len(x.ticks) >= 2 and x.ticks[1] > x.ticks[0]:
+            fitting = int((axis.high - axis.low) / (x.ticks[1] - x.ticks[0])) + 1
+            if fitting < 8:
+                axis = resolved(max(2, fitting))
+    return axis
 
 
 def x_axis(plot: Plot) -> Axis:

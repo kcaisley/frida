@@ -297,16 +297,33 @@ def draw(spec: Plot | Figure, scheme: Scheme = Scheme.LIGHT) -> Drawn:
         columns = max(1, spec.columns)
         rows = math.ceil(len(spec.panels) / columns)
         width, height = style.figure_inches()
+        x = axes.shared_x_axis(spec.panels) if spec.share_x else None
+        y = axes.shared_y_axis(spec.panels) if spec.share_y else None
+        size = (width * (1 if columns == 1 else 0.75 * columns), height * (1 if rows == 1 else 0.6 * rows))
+        ratios = None
+        if all(panel.equal for panel in spec.panels):
+            # rows of plots at one scale for x and y (a flat board's layers): each as high as its
+            # frame needs across about 0.7 of a panel's width, not a row's share of the figure
+            across = 0.7 * size[0] / columns
+            needs = []
+            for row in range(rows):
+                members = spec.panels[row * columns : (row + 1) * columns]
+                spans = [
+                    ((y or axes.y_axis(p)).high - (y or axes.y_axis(p)).low)
+                    / ((x or axes.x_axis(p)).high - (x or axes.x_axis(p)).low)
+                    for p in members
+                ]
+                needs.append(min(0.6 * height, max(spans) * across) + 0.45)
+            size, ratios = (size[0], sum(needs) + (0.3 if spec.title else 0.0)), needs
         fig, grid = plt.subplots(
             rows,
             columns,
             squeeze=False,
             sharex=spec.share_x,
             sharey=spec.share_y,
-            figsize=(width * (1 if columns == 1 else 0.75 * columns), height * (1 if rows == 1 else 0.6 * rows)),
+            figsize=size,
+            gridspec_kw={"height_ratios": ratios} if ratios else None,
         )
-        x = axes.shared_x_axis(spec.panels) if spec.share_x else None
-        y = axes.shared_y_axis(spec.panels) if spec.share_y else None
         for index, ax in enumerate(grid.flat):
             if index >= len(spec.panels):
                 ax.set_visible(False)

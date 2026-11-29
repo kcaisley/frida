@@ -350,6 +350,16 @@ def test_a_map_takes_the_form_of_its_outlines_and_runs_smooth_inside_them(tmp_pa
     assert pdf.stat().st_size > 1000
     again = read(spec.to_json())
     assert isinstance(again, Plot) and again.heatmap is not None and len(again.heatmap.outline) == 2
+    # its layers as a figure's panels: each row as high as its flat frame needs, not a row's 300;
+    # y ticked as far apart as x, a few on a strip, not eight
+    layers = Figure(name="layers", title="", panels=[spec, spec], share_x=True)
+    assert float(parsed(svg.svg(layers)).get("viewBox").split()[3]) < 400
+    assert (
+        len(axes.y_axis(spec).ticks)
+        <= 3
+        < len(axes.y_axis(Plot("p", "", "x", "y", [0.0, 1.0], {"a": [0.0, 1.0]})).ticks)
+    )
+    assert mpl.render(layers, tmp_path / "layers")[0].stat().st_size > 1000
 
 
 def test_a_figure_stacks_its_panels_and_labels_a_shared_axis_once(tmp_path: Path) -> None:

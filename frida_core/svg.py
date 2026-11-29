@@ -200,13 +200,16 @@ def _bar(scale: Scale, left: float, top: float, bottom: float, name: str) -> str
         f'<rect x="{_number(left)}" y="{_number(top)}" width="14" height="{_number(bottom - top)}" fill="url(#{name})"/>',
         f'<rect class="frame" x="{_number(left)}" y="{_number(top)}" width="14" height="{_number(bottom - top)}"/>',
     ]
-    marks, widest = [], 1
+    marks, widest, last = [], 1, math.inf
     for tick, label in zip(scale.ticks, scale.labels, strict=True):
         share = scale.at(tick / scale.factor)
         if not 0 <= share <= 1:
             continue
         at = bottom - share * (bottom - top)
         marks.append(f"M{_number(left + 14)} {_number(at)}h-4")
+        if last - at < 14:  # a short bar (a flat map's): every tick marked, a label only where it has room
+            continue
+        last = at
         out.append(f'<text x="{_number(left + 19)}" y="{_number(at + 5)}">{_label(label)}</text>')
         widest = max(widest, len(label.replace("^{", "").replace("}", "")))
     out.append(f'<g class="ticks"><path d="{"".join(marks)}"/></g>')
@@ -602,17 +605,25 @@ def svg(spec: Plot | Figure, *, standalone: bool = True, ident: str | None = Non
             members = range(row * columns, min((row + 1) * columns, len(spec.panels)))
             top, bottom = max(margins[i][1] for i in members), max(margins[i][3] for i in members)
             frame = 300.0 if rows > 1 or columns > 1 else 374.0
-            for i in members:
+
+            def framed(i: int, frame: float, top: float = top) -> _Box:
                 column = i % columns
                 x, y = resolved[i]
                 own_left = left if first_column[i] or not spec.share_y else 14.0
                 box = _Box(
                     column * cell + own_left, tops[-1] + top, (column + 1) * cell - right, tops[-1] + top + frame, x, y
                 )
+                return _fitted(box, spec.panels[i])
+
+            if all(spec.panels[i].equal for i in members):
+                # a row of plots at one scale for x and y (a flat board's layers): as high as its
+                # tallest frame needs, not a row's full height with empty bands over and under it
+                frame = max(40.0, max(box.bottom - box.top for box in (framed(i, frame) for i in members)))
+            for i in members:
                 parts.append(
                     _panel(
                         spec.panels[i],
-                        _fitted(box, spec.panels[i]),
+                        framed(i, frame),
                         f"{ident}-{i}",
                         x_labels=last_row[i] or not spec.share_x,
                         y_labels=first_column[i] or not spec.share_y,
