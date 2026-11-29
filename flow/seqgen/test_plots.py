@@ -7,15 +7,15 @@ from __future__ import annotations
 from dataclasses import replace
 from pathlib import Path
 
-import matplotlib.pyplot as plt
 import numpy as np
 import pytest
 
 import flow.analysis.plots as analysis_plots
 from flow.adc.test_analysis import adc_measurement
-from flow.pipeline import Plot
 from flow.plot import render
 from flow.scans.test_serdes import SERDES_EYE_PATTERN
+from flow.test_plot import core_sized
+from frida_core.plot import Plot
 
 from . import plots
 from .analysis import analyze_scope_bits, analyze_symbol_eye, analyze_word
@@ -23,10 +23,10 @@ from .test_analysis import serializer_capture, word_pattern
 
 
 def canvas(figure: Plot, tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
-    """``figure`` renders on the analysis plots' canvas (4800 x 2700 at their resolution)."""
+    """``figure`` renders in the core's size."""
     monkeypatch.setattr(analysis_plots, "PLOT_PNGS", True)
     png = next(path for path in render(figure, tmp_path / figure.name) if path.suffix == ".png")
-    assert plt.imread(png).shape[:2] == (2700, 4800)
+    assert core_sized(png)
 
 
 @pytest.mark.parametrize("rate_hz", (320e6, 960e6, 1600e6))

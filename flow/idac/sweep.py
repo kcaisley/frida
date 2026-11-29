@@ -23,7 +23,8 @@ import hdl21 as h
 import numpy as np
 from hdl21.primitives import MosType
 
-from flow.pipeline import Plot, Results
+from flow.pipeline import Results
+from frida_core.plot import Plot
 
 from .sim import IREF_SWEEP_A, NOMINAL_IREF_A, IdacTbParams, _run_idac_sim
 from .subckt import CASES, Idac, IdacParams, Switch, is_valid_idac_params, write_netlist

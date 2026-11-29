@@ -20,7 +20,8 @@ from pathlib import Path
 import hdl21 as h
 import numpy as np
 
-from flow.pipeline import Plot, Results
+from flow.pipeline import Results
+from frida_core.plot import Plot
 
 from .sim import IREF_SWEEP_A, NOMINAL_IREF_A, BiasTbParams, _run_bias_sim, bias_signal_names
 from .subckt import CASES, Bias, BiasParams, is_valid_bias_params, write_netlist

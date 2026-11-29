@@ -235,8 +235,14 @@ class Figure:
 
     @classmethod
     def from_json(cls, spec: Mapping[str, Any]) -> Figure:
-        given = dict(spec)
-        return cls(**{**given, "panels": [Plot.from_json(panel) for panel in given["panels"]]})
+        return cls(
+            name=spec["name"],
+            title=spec["title"],
+            panels=[Plot.from_json(panel) for panel in spec["panels"]],
+            columns=spec.get("columns", 1),
+            share_x=spec.get("share_x", False),
+            share_y=spec.get("share_y", False),
+        )
 
 
 def read(spec: Mapping[str, Any]) -> Plot | Figure:

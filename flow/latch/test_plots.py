@@ -9,7 +9,7 @@ from pathlib import Path
 import numpy as np
 
 from flow import plot as figures
-from flow.pipeline import Band, Marker, Plot
+from frida_core.plot import Band, Marker, Plot
 
 from . import plots, runs
 from .analysis import analyze_constraint, analyze_sr, analyze_timing, analyze_upset

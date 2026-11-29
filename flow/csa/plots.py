@@ -1,4 +1,4 @@
-"""The charge-sensitive amplifier's figures as ``Plot`` specs (``flow.pipeline.Plot``), each from
+"""The charge-sensitive amplifier's figures as ``Plot`` specs (``frida_core.plot.Plot``), each from
 analysis results alone: its response to each charge (a figure a charge), its amplitude, gain and
 time over threshold over the charge, its output noise density, and its gain, peaking time, ENC and
 power over the supply (the record's plots). The viewer draws a record's from its JSON,
@@ -8,7 +8,8 @@ from __future__ import annotations
 
 import numpy as np
 
-from flow.pipeline import Plot, plot
+from flow.pipeline import plot
+from frida_core.plot import Plot
 
 from .params import CHARGES_C, PULSE_STEP_S
 from .types import AnalysisNoise, AnalysisPulse, AnalysisSupply

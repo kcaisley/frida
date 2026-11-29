@@ -16,7 +16,8 @@ from hdl21.primitives import MosType
 from scipy.constants import Boltzmann, elementary_charge
 from scipy.special import lambertw
 
-from flow.pipeline import Meas, MeasInfo, Plot, Sweep, SweepKind
+from flow.pipeline import Meas, MeasInfo, Sweep, SweepKind
+from frida_core.plot import Plot
 
 from . import runs
 from .analysis import analyze_noise, analyze_pulse, analyze_supply, metrics

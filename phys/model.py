@@ -12,14 +12,9 @@ from matplotlib import pyplot as plt
 from matplotlib.lines import Line2D
 from matplotlib.ticker import FuncFormatter, LogLocator, NullFormatter
 
-from flow.analysis.plots import (
-    CURVE_COLORS,
-    PLOT_STYLE,
-    SPINE_COLOR,
-    TEXT_COLOR,
-    save_figure,
-    style_grid,
-)
+from flow.analysis.plots import PLOT_STYLE, save_figure, style_ticks
+from frida_core import palette
+from frida_core.palette import Scheme
 
 ROOT = Path(__file__).resolve().parents[1]
 ELEMENTARY_CHARGE_C = 1.602176634e-19
@@ -174,7 +169,7 @@ def plot_hit_rate_vs_fluence(*, output_path: Path) -> tuple[Path, ...]:
     fluences_mm2_s = np.logspace(6, 11, 400)
     fluences_m2_s = fluences_mm2_s * 1e6
     pitches_m = [100e-6, 75e-6, 50e-6, 30e-6, 15e-6, 10e-6]
-    colors = CURVE_COLORS[: len(pitches_m)]
+    colors = palette.curves(Scheme.LIGHT)[: len(pitches_m)]
 
     fig, ax = plt.subplots()
     for pitch_m, color in zip(pitches_m, colors, strict=True):
@@ -187,7 +182,7 @@ def plot_hit_rate_vs_fluence(*, output_path: Path) -> tuple[Path, ...]:
         )
 
     # ---- beam-source markers along bottom axis ----
-    photon_color, electron_color = CURVE_COLORS[3], CURVE_COLORS[5]
+    photon_color, electron_color = palette.curves(Scheme.LIGHT)[3], palette.curves(Scheme.LIGHT)[5]
     _photon = photon_sources
     _electron = electron_sources
     _xax = ax.get_xaxis_transform()
@@ -265,15 +260,15 @@ def plot_hit_rate_vs_fluence(*, output_path: Path) -> tuple[Path, ...]:
     bottom2.xaxis.set_minor_formatter(NullFormatter())
     bottom2.spines["bottom"].set_position(("outward", 38))
     bottom2.xaxis.set_major_formatter(FuncFormatter(style_current_density_axis_text))
-    bottom2.tick_params(colors=TEXT_COLOR)
-    bottom2.spines["bottom"].set_color(SPINE_COLOR)
-    bottom2.xaxis.label.set_color(TEXT_COLOR)
+    bottom2.tick_params(colors=palette.ink(Scheme.LIGHT))
+    bottom2.spines["bottom"].set_color(palette.guide(Scheme.LIGHT))
+    bottom2.xaxis.label.set_color(palette.ink(Scheme.LIGHT))
     bottom2.set_xlabel("Equivalent beam current density")
 
     ax.set_xlabel("Incident particle fluence (cps/mm²)")
     ax.set_ylabel("Resulting hit rate per pixel (cps)")
     ax.set_title("Per-pixel hit rate vs fluence")
-    style_grid(ax)
+    style_ticks(ax)
 
     _ph, _pl = ax.get_legend_handles_labels()
     ax.legend(
@@ -296,7 +291,7 @@ def plot_max_counting_rate_vs_window(*, output_path: Path) -> tuple[Path, ...]:
     # ---- Left: integrating frame-time curves (5 µs – 100 µs) ----
     frame_windows = np.linspace(5e-6, 100e-6, 200)
     enobs = [12, 10, 8, 6, 4]
-    colors = CURVE_COLORS[: len(enobs)]
+    colors = palette.curves(Scheme.LIGHT)[: len(enobs)]
 
     for enob, color in zip(enobs, colors, strict=True):
         rates = [max_counting_rate_per_pixel_per_second(enob, w) for w in frame_windows]
@@ -312,7 +307,7 @@ def plot_max_counting_rate_vs_window(*, output_path: Path) -> tuple[Path, ...]:
     ax_int.set_xlabel("Frame time")
     ax_int.set_ylabel("Max hit counting rate per pixel (cps)")
     ax_int.set_title("Integrating (frame-based)")
-    style_grid(ax_int)
+    style_ticks(ax_int)
     ax_int.legend(title="ADC bit depth")
 
     # ---- Right: discriminating dead-time curve (10 ns – 400 ns) ----
@@ -320,7 +315,7 @@ def plot_max_counting_rate_vs_window(*, output_path: Path) -> tuple[Path, ...]:
     dead_s = dead_ns * 1e-9
     loss_rates = [max_rate(w) for w in dead_s]
 
-    ax_disc.plot(dead_ns, loss_rates, "--", color=CURVE_COLORS[0], label="10% pile-up limit")
+    ax_disc.plot(dead_ns, loss_rates, "--", color=palette.curves(Scheme.LIGHT)[0], label="10% pile-up limit")
 
     # Discriminating detector markers
     _discrim = counting_chips
@@ -335,7 +330,7 @@ def plot_max_counting_rate_vs_window(*, output_path: Path) -> tuple[Path, ...]:
             td_ns,
             r,
             "o",
-            color=CURVE_COLORS[1],
+            color=palette.curves(Scheme.LIGHT)[1],
             markeredgecolor="white",
             markeredgewidth=0.5,
             zorder=5,
@@ -344,7 +339,7 @@ def plot_max_counting_rate_vs_window(*, output_path: Path) -> tuple[Path, ...]:
         ax_disc.annotate(
             n,
             (td_ns, r),
-            color=TEXT_COLOR,
+            color=palette.ink(Scheme.LIGHT),
             textcoords="offset points",
             xytext=text_offset,
             horizontalalignment=horizontal_alignment,
@@ -357,7 +352,7 @@ def plot_max_counting_rate_vs_window(*, output_path: Path) -> tuple[Path, ...]:
     ax_disc.yaxis.set_major_locator(LogLocator(base=10.0, subs=(1.0,), numticks=100))
     ax_disc.yaxis.set_minor_locator(LogLocator(base=10.0, subs=tuple(range(2, 10))))
     ax_disc.yaxis.set_minor_formatter(NullFormatter())
-    style_grid(ax_disc)
+    style_ticks(ax_disc)
     ax_disc.legend()
 
     fig.suptitle("Max pixel count rate: integrating vs discriminating detectors")

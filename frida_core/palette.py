@@ -129,6 +129,11 @@ def guide(scheme: Scheme) -> str:
     return fill(Hue.DARK, scheme)
 
 
+def curves(scheme: Scheme) -> tuple[str, ...]:
+    """The curves' colours in order, one to each of ``series_hues``."""
+    return tuple(series(index, scheme) for index in range(len(series_hues())))
+
+
 def density() -> tuple[str, ...]:
     """A map's colours from its least value to its greatest (an eye's density, a capacitance, a
     current): blue through purple, red and orange to yellow, the same on a light and a dark page (a

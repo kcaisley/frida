@@ -12,7 +12,8 @@ from typing import Any
 import numpy as np
 import pytest
 
-from flow.pipeline import Meas, MeasInfo, Plot
+from flow.pipeline import Meas, MeasInfo
+from frida_core.plot import Plot
 
 from . import runs
 from .analysis import analyze_constraint, analyze_sr, analyze_timing, analyze_upset, metrics

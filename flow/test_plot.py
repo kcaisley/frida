@@ -18,10 +18,13 @@ from matplotlib.figure import Figure
 
 import flow.analysis.plots as analysis_plots
 import flow.plot
-from flow.analysis.plots import DENSITY_COLOR_MAP, SPINE_COLOR
-from flow.pipeline import Band, Heatmap, Marker, Plot
-from flow.plot import figures, render, scaled
+from flow.plot import figures, render
 from flow.sweep.runner import write_results
+from frida_core import palette
+from frida_core.axes import scaled
+from frida_core.mpl import density_map
+from frida_core.palette import Scheme
+from frida_core.plot import Band, Heatmap, Marker, Plot
 
 
 def drawn(plot: Plot, monkeypatch: pytest.MonkeyPatch) -> Figure:
@@ -31,6 +34,13 @@ def drawn(plot: Plot, monkeypatch: pytest.MonkeyPatch) -> Figure:
     render(plot, Path("unsaved"))
     plt.close(kept[0])
     return kept[0]
+
+
+def core_sized(png: Path) -> bool:
+    """Whether a rendered spec's PNG is the core's figure (``frida_core.style``: a column's 3.3 in
+    by 2.5 in at 600 dpi, cropped to what it draws, a colour bar or a second axis a little more)."""
+    height, width = plt.imread(png).shape[:2]
+    return 1200 < width <= 3.5 * 600 and 900 < height <= 2.8 * 600
 
 
 def a_map(**overlays) -> Plot:
@@ -97,7 +107,7 @@ def test_a_map_under_its_markers_and_bands(monkeypatch: pytest.MonkeyPatch) -> N
     # the map on its cells' edges, the x axis prefixed from them (ns), by decade: the empty cell and
     # the one at 0 left out
     (mesh,) = ax.collections
-    assert isinstance(mesh.norm, LogNorm) and mesh.cmap.name == DENSITY_COLOR_MAP.name
+    assert isinstance(mesh.norm, LogNorm) and mesh.cmap.name == density_map().name
     assert np.ma.getmaskarray(mesh.get_array()).tolist() == [[False, False, True], [False, True, False]]
     assert ax.get_xlabel() == "Time (ns)" and bar.get_ylabel() == "Conversions"
     assert ax.get_xlim() == pytest.approx((0.0, 3.0)) and ax.get_ylim() == pytest.approx((9.5, 11.5))
@@ -105,7 +115,7 @@ def test_a_map_under_its_markers_and_bands(monkeypatch: pytest.MonkeyPatch) -> N
     # out; the band shaded behind the curves; each labelled
     lines = [([float(x) for x in line.get_xdata()], [float(y) for y in line.get_ydata()]) for line in ax.lines]
     assert lines == [(pytest.approx([1.5, 1.5]), [0, 1]), ([0, 1], pytest.approx([10.0, 10.0]))]
-    assert all(line.get_color() == SPINE_COLOR and line.get_linestyle() == "--" for line in ax.lines)
+    assert all(line.get_color() == palette.guide(Scheme.LIGHT) and line.get_linestyle() == "--" for line in ax.lines)
     (band,) = ax.patches
     assert (band.get_x(), band.get_width()) == pytest.approx((2.0, 0.5)) and band.get_zorder() < mesh.get_zorder()
     assert sorted(text.get_text() for text in ax.texts) == ["Input", "Sampling", "Settling"]
@@ -178,6 +188,7 @@ def test_a_spec_reads_back_from_its_json() -> None:
     # without y categories, markers, bands or a map: its JSON is its fields as they were, none of theirs
     bare = Plot("noise", "Noise", "Input (V)", "Noise (V)", [0.1, 0.2], {"Noise": [1e-4, 2e-4]})
     overlays = {"y_range", "y_labels", "x_markers", "y_markers", "x_bands", "heatmap"}
+    overlays |= {"dashed", "points", "shapes", "notes", "x2", "equal"}
     assert set(bare.to_json()) == {field.name for field in fields(Plot)} - overlays
     assert Plot.from_json(json.loads(json.dumps(bare.to_json()))) == bare
     full = Plot(
@@ -278,7 +289,7 @@ def test_a_records_map_draws_from_its_json(tmp_path: Path, monkeypatch: pytest.M
 
 
 def test_the_viewer_maps_in_the_renderers_colours() -> None:
-    """paper.js's DENSITY (the viewer's colorscale) is the renderer's DENSITY_COLOR_MAP: each stop
+    """paper.js's DENSITY (the viewer's colorscale) is the renderer's density_map(): each stop
     its colour, and the colour map linear between them (within two levels of 255)."""
     paper = Path(__file__).parent / "web/static/js/paper.js"
     found = re.search(r"export const DENSITY = (\[.*?\]);", paper.read_text(), re.DOTALL)
@@ -289,7 +300,7 @@ def test_the_viewer_maps_in_the_renderers_colours() -> None:
     assert positions[0] == 0 and positions[-1] == 1
     for position in np.linspace(0, 1, 101):
         between = [np.interp(position, positions, colours[:, channel]) for channel in range(3)]
-        assert np.abs(np.array(DENSITY_COLOR_MAP(position)[:3]) - between).max() < 2 / 255
+        assert np.abs(np.array(density_map()(position)[:3]) - between).max() < 2 / 255
 
 
 def test_an_axis_spans_every_listed_x_a_failed_points_among_them(monkeypatch: pytest.MonkeyPatch) -> None:

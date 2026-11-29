@@ -1,18 +1,18 @@
 """The CDAC's lab figures: each stage's capacitance from its switching curves
 (``analyze_cap_mismatch``), one curve a quantity, so compared converters overlay as instances; drawn
-on the analysis plots' canvas."""
+in the core's size."""
 
 from dataclasses import replace
 from pathlib import Path
 
-import matplotlib.pyplot as plt
 import numpy as np
 import pytest
 
 import flow.analysis.plots as analysis_plots
 from flow import capdac
-from flow.pipeline import Plot
 from flow.plot import render
+from flow.test_plot import core_sized
+from frida_core.plot import Plot
 
 FIGURES = (
     capdac.plot_fraction_stage,
@@ -44,10 +44,10 @@ def cap_mismatch(index: int = 0) -> capdac.AnalysisCapMismatch:
 
 
 def canvas(figure: Plot, path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
-    """``figure`` renders on the analysis plots' canvas (4800 x 2700 at their resolution)."""
+    """``figure`` renders in the core's size."""
     monkeypatch.setattr(analysis_plots, "PLOT_PNGS", True)
     png = next(drawn for drawn in render(figure, path) if drawn.suffix == ".png")
-    assert plt.imread(png).shape[:2] == (2700, 4800)
+    assert core_sized(png)
 
 
 def test_each_stages_capacitance_is_a_curve_by_stage(tmp_path: Path, monkeypatch) -> None:

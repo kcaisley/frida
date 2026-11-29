@@ -9,7 +9,7 @@ import numpy as np
 import pytest
 
 from flow import plot as figures
-from flow.pipeline import Plot
+from frida_core.plot import Plot
 
 from . import plots
 from .analysis import analyze_noise, analyze_pulse, analyze_supply

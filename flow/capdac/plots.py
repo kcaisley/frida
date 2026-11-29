@@ -1,4 +1,4 @@
-"""The capacitive DAC's figures as ``Plot`` specs (``flow.pipeline.Plot``), each from analysis
+"""The capacitive DAC's figures as ``Plot`` specs (``frida_core.plot.Plot``), each from analysis
 results alone: a characterization's settling and the behavioral model's step by stage (the record's
 plots, which ``flow.capdac.model`` reads back), the plates' Monte Carlo: the 95th percentile of the
 converter's INL, of what no calibration recovers and of the DAC's INL over Pelgrom's coefficient,
@@ -12,7 +12,8 @@ from collections.abc import Sequence
 
 import numpy as np
 
-from flow.pipeline import Plot, plot
+from flow.pipeline import plot
+from frida_core.plot import Plot
 
 from .types import AnalysisCapMismatch, AnalysisMismatch, AnalysisSettling
 

@@ -1,4 +1,4 @@
-"""The follower's figures as ``Plot`` specs (``flow.pipeline.Plot``), each from analysis results
+"""The follower's figures as ``Plot`` specs (``frida_core.plot.Plot``), each from analysis results
 alone: a characterization's condition sweeps over the input level and over the supply, and its
 responses over frequency at one input level (the record's plots). The viewer draws a record's from
 its JSON, ``flow.plot.render`` any with matplotlib (the CLI's figures step)."""
@@ -10,7 +10,8 @@ import math
 import numpy as np
 from hdl21.primitives import MosType
 
-from flow.pipeline import Band, Plot, plot
+from flow.pipeline import plot
+from frida_core.plot import Band, Plot
 
 from .types import AnalysisCharacteristic, AnalysisImpedance, AnalysisTransfer
 

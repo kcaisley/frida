@@ -22,7 +22,8 @@ from pathlib import Path
 import hdl21 as h
 import numpy as np
 
-from flow.pipeline import Plot, Results
+from flow.pipeline import Results
+from frida_core.plot import Plot
 
 from .sim import (
     CLOCK_PERIOD_SWEEP_S,

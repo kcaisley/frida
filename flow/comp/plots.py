@@ -1,4 +1,4 @@
-"""The comparator's figures as ``Plot`` specs (``flow.pipeline.Plot``), each from analysis results
+"""The comparator's figures as ``Plot`` specs (``frida_core.plot.Plot``), each from analysis results
 alone, every quantity in its SI unit: a characterization's condition sweeps (the record's plots),
 the lab captures' S-curves, offset and noise (its noise and offset over the common mode the
 record's own specs, so a campaign and a characterization overlay as instances), and the comparator
@@ -13,7 +13,8 @@ from collections.abc import Sequence
 
 import numpy as np
 
-from flow.pipeline import Band, Heatmap, Marker, Plot, plot
+from flow.pipeline import plot
+from frida_core.plot import Band, Heatmap, Marker, Plot
 
 from .params import SMALL_V, SUPPLY_SWEEP, Validity
 from .types import (

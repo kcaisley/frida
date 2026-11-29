@@ -9,36 +9,31 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pytest
 from matplotlib import colors as mcolors
-from matplotlib.ticker import FixedLocator
+from matplotlib.ticker import AutoMinorLocator, FixedLocator
 
 import flow.analysis.plots as analysis_plots
 from flow import adc
 from flow.adc.plots import plot_power_rate
 from flow.adc.test_analysis import adc_measurement
-from flow.analysis.plots import (
-    CURVE_COLORS,
-    DENSITY_COLOR_MAP,
-    GRID_MAJOR_COLOR,
-    LEGEND_FACE_COLOR,
-    NORD_BLUE,
-    NORD_ORANGE,
-    NORD_YELLOW,
-    PLOT_STYLE,
-    SPECTRUM_COLOR_MAP,
-    SPINE_COLOR,
-    TEXT_COLOR,
-    plot_waveforms,
-    style_grid,
-)
+from flow.analysis.plots import PLOT_STYLE, plot_waveforms, style_ticks
 from flow.plot import render
+from frida_core import palette
+from frida_core.mpl import density_map
+from frida_core.palette import Hue, Scheme, printed
 
 
-def assert_plot_formats(paths: tuple[Path, ...]) -> None:
+def assert_plot_formats(paths: tuple[Path, ...], *, lab: bool = True) -> None:
+    """Every format written; a lab figure on its page (9.6 in by 5.4 in at 500 dpi), a spec's in
+    the core's size, cropped to what it draws."""
     assert tuple(path.suffix for path in paths) == (".png", ".svg", ".pdf")
     for path in paths:
         assert path.is_file()
         assert path.stat().st_size > 0
-    assert plt.imread(paths[0]).shape[:2] == (2700, 4800)
+    if lab:
+        assert plt.imread(paths[0]).shape[:2] == (2700, 4800)
+    else:
+        height, width = plt.imread(paths[0]).shape[:2]
+        assert 1500 < width <= 3.5 * 600 and 1000 < height <= 2.7 * 600
 
 
 def read_svg(paths: tuple[Path, ...]) -> str:
@@ -54,67 +49,52 @@ def enable_all_plot_formats(monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setattr(analysis_plots, "PLOT_SVGS", True)
 
 
-def test_shared_plot_style_uses_computer_modern_and_nord() -> None:
-    """Keep typography, palette, axes, grids, and legends consistent."""
+def test_the_lab_figures_take_the_cores_look_on_their_own_page() -> None:
+    """The core's frame, ticks, palette and frameless legend, at the lab figures' size and 10 pt."""
 
     with mpl.rc_context(PLOT_STYLE):
-        assert plt.rcParams["mathtext.fontset"] == "cm"
-        assert plt.rcParams["font.family"] == ["serif"]
+        assert plt.rcParams["font.family"][0] == "Latin Modern Roman"  # the document's serif, registered
+        assert "DejaVu Serif" in plt.rcParams["font.family"]  # a later face for a glyph it lacks
         assert plt.rcParams["font.size"] == 10.0
-        assert plt.rcParams["axes.prop_cycle"].by_key()["color"] == list(CURVE_COLORS)
+        assert plt.rcParams["axes.prop_cycle"].by_key()["color"] == list(palette.curves(Scheme.LIGHT))
+        assert palette.curves(Scheme.LIGHT)[0] == printed(Hue.BLUE) == palette.series(0, Scheme.LIGHT)
         assert plt.rcParams["figure.figsize"] == [9.6, 5.4]
         assert plt.rcParams["figure.constrained_layout.use"] is True
         assert plt.rcParams["savefig.dpi"] == 500
         assert plt.rcParams["axes.titlesize"] == 12.0
-        assert plt.rcParams["figure.titlesize"] == 12.0
         assert plt.rcParams["axes.labelsize"] == 10.0
-        assert plt.rcParams["xtick.labelsize"] == 10.0
-        assert plt.rcParams["ytick.labelsize"] == 10.0
-        assert plt.rcParams["xtick.major.size"] == plt.rcParams["ytick.major.size"] == 2.5
+        assert plt.rcParams["xtick.labelsize"] == plt.rcParams["ytick.labelsize"] == 10.0
+        assert plt.rcParams["xtick.major.size"] == plt.rcParams["ytick.major.size"] == 3.0
         assert plt.rcParams["xtick.minor.size"] == plt.rcParams["ytick.minor.size"] == 1.5
+        assert plt.rcParams["xtick.direction"] == plt.rcParams["ytick.direction"] == "in"
+        assert plt.rcParams["xtick.top"] is True and plt.rcParams["ytick.right"] is True
         assert plt.rcParams["legend.fontsize"] == 10.0
-        assert plt.rcParams["legend.title_fontsize"] == 10.0
-        assert plt.rcParams["legend.linewidth"] == 0.8
+        assert plt.rcParams["legend.frameon"] is False
         assert plt.rcParams["lines.linewidth"] == 1.0
         assert plt.rcParams["lines.markersize"] == 4.0
-        assert plt.rcParams["text.color"] == "black"
-        assert plt.rcParams["axes.labelcolor"] == TEXT_COLOR
-        assert plt.rcParams["axes.edgecolor"] == SPINE_COLOR
+        assert plt.rcParams["axes.linewidth"] == 0.5
         assert plt.rcParams["axes.grid"] is False
-        assert plt.rcParams["xtick.color"] == TEXT_COLOR
-        assert plt.rcParams["ytick.color"] == TEXT_COLOR
-        assert mcolors.to_hex(SPECTRUM_COLOR_MAP(0.0)) == NORD_BLUE.lower()
-        assert mcolors.to_hex(SPECTRUM_COLOR_MAP(0.5)) == NORD_ORANGE.lower()
-        assert mcolors.to_hex(SPECTRUM_COLOR_MAP(1.0)) == NORD_YELLOW.lower()
-        assert mcolors.to_hex(DENSITY_COLOR_MAP(0.0)) == mcolors.to_hex(SPECTRUM_COLOR_MAP(0.2))
-        assert mcolors.to_hex(DENSITY_COLOR_MAP(0.0)) != NORD_BLUE.lower()
+        ink = palette.ink(Scheme.LIGHT)
+        assert plt.rcParams["text.color"] == plt.rcParams["axes.labelcolor"] == plt.rcParams["axes.edgecolor"] == ink
+        assert plt.rcParams["xtick.color"] == plt.rcParams["ytick.color"] == ink
+        assert mcolors.to_hex(density_map()(0.0)) == palette.density()[0].lower()
+        assert mcolors.to_hex(density_map()(1.0)) == palette.density()[-1].lower()
 
         fig, ax = plt.subplots()
         ax.plot((0, 1), (0, 1), label="trace")
-        scatter = ax.scatter((0.5,), (0.5,))
-        assert np.array_equal(scatter.get_sizes(), np.asarray([16.0]))
         quarter_ticks = np.arange(0.0, 1.01, 0.25)
         ax.set_xticks(quarter_ticks, minor=True)
-        style_grid(ax)
+        style_ticks(ax)
         ax.legend()
-        colorbar = fig.colorbar(mpl.cm.ScalarMappable(), ax=ax)
-        colorbar.set_label("Scale")
         fig.canvas.draw()
-        assert ax.spines["left"].get_edgecolor() == mcolors.to_rgba(SPINE_COLOR)
-        assert ax.xaxis.label.get_color() == TEXT_COLOR
-        assert ax.get_xticklabels()[0].get_color() == TEXT_COLOR
-        assert colorbar.outline.get_edgecolor() == mcolors.to_rgba(SPINE_COLOR)
-        assert colorbar.ax.get_yticklabels()[0].get_color() == TEXT_COLOR
-        assert colorbar.ax.yaxis.label.get_color() == TEXT_COLOR
-        assert ax.get_xgridlines()[0].get_color() == GRID_MAJOR_COLOR
-        assert isinstance(ax.xaxis.get_minor_locator(), FixedLocator)
+        assert ax.spines["left"].get_edgecolor() == mcolors.to_rgba(ink)
+        assert ax.xaxis.label.get_color() == ink
+        assert not ax.get_xgridlines()[0].get_visible()  # no grid
+        assert isinstance(ax.xaxis.get_minor_locator(), FixedLocator)  # a set minor spacing is kept
         assert np.array_equal(ax.get_xticks(minor=True), quarter_ticks[1:-1])
-        assert ax.get_axisbelow() is True
-        assert ax.lines[0].get_alpha() in (None, 1.0)
+        assert isinstance(ax.yaxis.get_minor_locator(), AutoMinorLocator)  # none set: ticks between
         legend = ax.get_legend()
-        assert legend is not None
-        assert legend.get_frame().get_facecolor()[:3] == mcolors.to_rgb(LEGEND_FACE_COLOR)
-        assert legend.get_frame().get_linewidth() == 0.8
+        assert legend is not None and legend.get_frame_on() is False
         plt.close(fig)
 
 
@@ -179,5 +159,5 @@ def test_power_rate_of_each_adc(tmp_path: Path) -> None:
         figure = plot_power_rate([adc.analyze_power(measurement)])
         assert figure.x == [measurement.sample_rate_hz] and figure.series == {"Total": [74.4e-6]}
         power_paths = render(figure, tmp_path / f"power_adc{measurement.param.observed_adc:02d}")
-        assert_plot_formats(power_paths)
+        assert_plot_formats(power_paths, lab=False)
         assert "Supply power over the conversion rate" in read_svg(power_paths)

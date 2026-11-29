@@ -59,7 +59,8 @@ from typing import Any
 
 from flow import capdac, comp, samp
 from flow.analysis.types import MeasAdc
-from flow.pipeline import Level, Meas, Pdk, Plot, Results, grid, single, values, widen
+from flow.pipeline import Level, Meas, Pdk, Results, grid, single, values, widen
+from frida_core.plot import Plot
 
 from .analysis import (
     analyze_calibration2,

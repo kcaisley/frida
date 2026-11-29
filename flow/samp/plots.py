@@ -1,4 +1,4 @@
-"""The sampler's figures as ``Plot`` specs (``flow.pipeline.Plot``), each from analysis results alone:
+"""The sampler's figures as ``Plot`` specs (``frida_core.plot.Plot``), each from analysis results alone:
 a characterization's condition sweeps, over the input level and over the supply (the record's
 plots). The viewer draws a record's from its JSON, ``flow.plot.render`` any with matplotlib
 (the CLI's figures step)."""
@@ -7,7 +7,8 @@ from __future__ import annotations
 
 import numpy as np
 
-from flow.pipeline import Plot, plot
+from flow.pipeline import plot
+from frida_core.plot import Plot
 
 from .types import AnalysisBoost, AnalysisHold, AnalysisTrack
 

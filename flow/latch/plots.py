@@ -1,4 +1,4 @@
-"""The latch's figures as ``Plot`` specs (``flow.pipeline.Plot``), each from analysis results alone:
+"""The latch's figures as ``Plot`` specs (``frida_core.plot.Plot``), each from analysis results alone:
 a characterization's condition sweeps, over the supply, the data offset, the clock frequency and a
 strike's charge (the record's plots), with setup, hold, f_max and the critical charge marked where
 the figure shows them, a share of edges or strikes on an axis from 0 to 1. The viewer draws a
@@ -10,7 +10,8 @@ import math
 
 import numpy as np
 
-from flow.pipeline import Band, Marker, Plot, plot
+from flow.pipeline import plot
+from frida_core.plot import Band, Marker, Plot
 
 from .params import UPSET_NODE, Style
 from .types import AnalysisConstraint, AnalysisSr, AnalysisTiming, AnalysisUpset

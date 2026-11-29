@@ -2,8 +2,9 @@
 block's spec draws yet (the scope's traces, spectra and histograms, the ADC's mismatch
 nonlinearity; the comparator's are its specs, ``flow.comp.plots``, the serializer's eyes and the
 scope's decode against FastRX's the sequencer's, ``flow.seqgen.plots``, the CDAC's capacitance
-from its switching curves its own, ``flow.capdac.plots``), and the plot style the specs are drawn in
-(``flow.plot.render``: PLOT_STYLE, the colours, ``style_grid``, ``save_figure``)."""
+from its switching curves its own, ``flow.capdac.plots``), in the core's one look
+(``frida_core.style``: PLOT_STYLE, its frame and palette at the lab figures' page size; ``style_ticks``,
+``save_figure``)."""
 
 from __future__ import annotations
 
@@ -16,8 +17,6 @@ os.environ.setdefault("MPLBACKEND", "Agg")
 import matplotlib as mpl
 import matplotlib.pyplot as plt
 import numpy as np
-from cycler import cycler
-from matplotlib.colors import LinearSegmentedColormap
 from matplotlib.offsetbox import AnchoredOffsetbox, TextArea, VPacker
 from matplotlib.ticker import AutoMinorLocator, NullLocator, StrMethodFormatter
 
@@ -26,6 +25,8 @@ from flow.analysis.types import (
     AnalysisScope,
     Wave,
 )
+from frida_core import palette, style
+from frida_core.palette import Scheme
 
 PLOT_PNGS = False
 PLOT_SVGS = False
@@ -33,112 +34,40 @@ PLOT_PDFS = True
 PNG_DPI = 500
 INFO_BOX_FONT_SIZE = 7.0
 
-# Nord presentation colors. The ordering gives all plots a stable semantic
-# sequence instead of inheriting Matplotlib's version-dependent default cycle.
-PLOT_FACE_COLOR = "white"
-TEXT_COLOR = "black"
-SPINE_COLOR = "#4C566A"
-LEGEND_FACE_COLOR = "#ECEFF4"
-GRID_MAJOR_COLOR = "#D8DEE9"
-GRID_MINOR_COLOR = "#E5E9F0"
-NORD_BLUE = "#5E81AC"
-NORD_RED = "#BF616A"
-NORD_GREEN = "#A3BE8C"
-NORD_ORANGE = "#D08770"
-NORD_PURPLE = "#B48EAD"
-NORD_CYAN = "#88C0D0"
-NORD_YELLOW = "#EBCB8B"
-NORD_TEAL = "#8FBCBB"
-NORD_LIGHT_BLUE = "#81A1C1"
-NORD_DARK = "#4C566A"
 # The scope's amplitude-spectral-density plots share this range in nV/√Hz (the
 # ADC's input-referred code spectra are its spec, flow.adc.plots, on their own data).
 SPECTRAL_DENSITY_LIMITS_NV = (1.0, 1.0e5)
 # The per-decade RMS panels below them share this range in µV.
 DECADE_RMS_LIMITS_UV = (0.1, 1.0e4)
 
-CURVE_COLORS = (
-    NORD_BLUE,
-    NORD_ORANGE,
-    NORD_GREEN,
-    NORD_PURPLE,
-    NORD_YELLOW,
-    NORD_RED,
-    NORD_CYAN,
-    NORD_TEAL,
-    NORD_LIGHT_BLUE,
-    NORD_DARK,
-)
-SPECTRUM_COLOR_MAP = LinearSegmentedColormap.from_list(
-    "nord_blue_orange_yellow",
-    (NORD_BLUE, NORD_ORANGE, NORD_YELLOW),
-)
-DENSITY_COLOR_MAP = LinearSegmentedColormap.from_list(
-    "nord_purple_orange_yellow",
-    SPECTRUM_COLOR_MAP(np.linspace(0.2, 1.0, 256)),
-)
+# a document's own serif for every figure's text (the thesis's Latin Modern, which LaTeX sets the
+# schematics and the text around them in), where the repository's fonts are there
+style.register_fonts(Path(__file__).resolve().parents[2] / "docs" / "thesis" / "fonts")
+
+# the core's look (frida_core.style: a box frame, ticks inward on four sides, no grid, a frameless
+# legend, the palette's curves) on the lab figures' page: several panels wide, at 10 pt
 PLOT_STYLE = mpl.RcParams(
     {
-        "text.usetex": False,
-        "mathtext.fontset": "cm",
-        "font.family": "serif",
-        "font.serif": ["Computer Modern Roman", "DejaVu Serif"],
-        "font.size": 10.0,
+        **style.rc(),
         "figure.figsize": (9.6, 5.4),
-        "figure.constrained_layout.use": True,
+        "font.size": 10.0,
         "axes.titlesize": 12.0,
-        "axes.titlecolor": TEXT_COLOR,
-        "axes.titleweight": "normal",
         "axes.labelsize": 10.0,
-        "axes.labelcolor": TEXT_COLOR,
-        "axes.edgecolor": SPINE_COLOR,
-        "axes.linewidth": 0.8,
-        "axes.facecolor": PLOT_FACE_COLOR,
-        "axes.grid": False,
-        "axes.prop_cycle": cycler(color=CURVE_COLORS),
-        "xtick.color": TEXT_COLOR,
-        "xtick.direction": "in",
         "xtick.labelsize": 10.0,
-        "xtick.major.size": 2.5,
-        "xtick.minor.size": 1.5,
-        "xtick.top": True,
-        "ytick.color": TEXT_COLOR,
-        "ytick.direction": "in",
         "ytick.labelsize": 10.0,
-        "ytick.major.size": 2.5,
-        "ytick.minor.size": 1.5,
-        "ytick.right": True,
-        "text.color": TEXT_COLOR,
-        "figure.facecolor": PLOT_FACE_COLOR,
-        "figure.titlesize": 12.0,
-        "figure.titleweight": "normal",
-        "savefig.facecolor": PLOT_FACE_COLOR,
-        "savefig.dpi": PNG_DPI,
-        "savefig.bbox": None,
-        "legend.loc": "best",
-        "legend.frameon": True,
-        "legend.fancybox": True,
-        "legend.facecolor": LEGEND_FACE_COLOR,
-        "legend.edgecolor": SPINE_COLOR,
-        "legend.framealpha": 0.9,
-        "legend.labelcolor": TEXT_COLOR,
-        "legend.linewidth": 0.8,
-        "legend.borderpad": 0.4,
-        "legend.borderaxespad": 0.5,
         "legend.fontsize": 10.0,
         "legend.title_fontsize": 10.0,
-        "lines.linewidth": 1.0,
+        "figure.titlesize": 12.0,
         "lines.markersize": 4.0,
-        "pdf.fonttype": 42,
-        "ps.fonttype": 42,
+        "savefig.dpi": PNG_DPI,
+        "savefig.bbox": None,
     }
 )
 
 
-def style_grid(ax: plt.Axes) -> None:
-    """Apply the shared light grid."""
+def style_ticks(ax: plt.Axes) -> None:
+    """Unlabelled ticks between an axis's labelled ones, where it has none set (the look has no grid)."""
 
-    # rcParams cannot give major and minor grid lines different appearances.
     # Retain explicitly selected minor-tick intervals, such as the 0.25 MSPS
     # measurement spacing. ``minorticks_on`` would replace them with an
     # AutoMinorLocator and produce misleading 0.20 MSPS tick marks.
@@ -146,21 +75,6 @@ def style_grid(ax: plt.Axes) -> None:
         ax.xaxis.set_minor_locator(AutoMinorLocator())
     if isinstance(ax.yaxis.get_minor_locator(), NullLocator):
         ax.yaxis.set_minor_locator(AutoMinorLocator())
-    ax.set_axisbelow(True)
-    ax.grid(
-        True,
-        which="major",
-        color=GRID_MAJOR_COLOR,
-        alpha=0.95,
-        linewidth=0.8,
-    )
-    ax.grid(
-        True,
-        which="minor",
-        color=GRID_MINOR_COLOR,
-        alpha=1.0,
-        linewidth=0.5,
-    )
 
 
 def style_info_box(
@@ -170,7 +84,7 @@ def style_info_box(
     location: str = "upper right",
     line_colors: Sequence[str] | None = None,
 ) -> None:
-    """Add measurement setup using the same spacing and frame as a legend."""
+    """Add measurement setup using the same spacing as a legend, frameless as it is."""
 
     # Legend rcParams do not apply automatically to anchored offset boxes.
     if not lines:
@@ -192,15 +106,10 @@ def style_info_box(
     box = AnchoredOffsetbox(
         loc=location,
         child=child,
-        frameon=True,
+        frameon=False,
         pad=mpl.rcParams["legend.borderpad"],
         borderpad=mpl.rcParams["legend.borderaxespad"],
     )
-    box.patch.set_boxstyle(f"round,pad={mpl.rcParams['legend.borderpad']}")
-    box.patch.set_facecolor(mpl.rcParams["legend.facecolor"])
-    box.patch.set_edgecolor(mpl.rcParams["legend.edgecolor"])
-    box.patch.set_alpha(mpl.rcParams["legend.framealpha"])
-    box.patch.set_linewidth(mpl.rcParams["legend.linewidth"])
     ax.add_artist(box)
 
 
@@ -281,20 +190,20 @@ def plot_adc_mismatch_nonlinearity(
 
     fig, axes = plt.subplots(3, 1, sharex=True)
     percent = np.asarray(coefficients, dtype=np.float64) * 100
-    for (label, stats), color in zip(decodings.items(), CURVE_COLORS, strict=False):
+    for (label, stats), color in zip(decodings.items(), palette.curves(Scheme.LIGHT), strict=False):
         for ax, key in zip(axes, ("dnl", "inl", "missing"), strict=True):
             values = np.asarray(stats[key], dtype=np.float64)
             low, median, high = np.percentile(values, (5, 50, 95), axis=1)
             ax.fill_between(percent, low, high, color=color, alpha=0.2, linewidth=0)
             ax.plot(percent, median, "o-", color=color, label=label)
-    axes[0].axhline(0.5, color=SPINE_COLOR, linestyle="--", linewidth=0.8)
+    axes[0].axhline(0.5, color=palette.guide(Scheme.LIGHT), linestyle="--", linewidth=0.8)
     axes[0].set_ylabel("Max |DNL| (LSB)")
     axes[1].set_ylabel("Max |INL| (LSB)")
     axes[2].set_ylabel("Missing codes")
     axes[2].set_xscale("log")
     axes[2].set_xlabel(r"Pelgrom coefficient $A_C$ (%$\cdot\sqrt{\mathrm{fF}}$)")
     for ax in axes:
-        style_grid(ax)
+        style_ticks(ax)
     axes[0].legend()
     fig.suptitle("ADC nonlinearity over capacitor mismatch (median, 5-95 % of draws)")
     return save_figure(fig, output_path)
@@ -334,7 +243,7 @@ def plot_waveforms(
         ax.plot(time_s * scale, values[record])
         # Horizontal labels stay readable for long net names and expressions.
         ax.set_ylabel(f"{label} ({signal_unit})", rotation=0, ha="right", va="center")
-        style_grid(ax)
+        style_ticks(ax)
     axes[-1].set_xlabel(f"Time ({unit})")
     style_info_box(axes[0], tuple(setup_lines))
     fig.suptitle(title)
@@ -400,7 +309,7 @@ def plot_spectrum(
                 ha=side,
                 va="top",
                 fontsize=mpl.rcParams["legend.fontsize"],
-                bbox={"boxstyle": "round,pad=0.2", "facecolor": LEGEND_FACE_COLOR, "edgecolor": capture_colors[index]},
+                bbox={"boxstyle": "round,pad=0.2", "facecolor": "white", "edgecolor": capture_colors[index]},
             )
     # Below: each trace's RMS in every decade up to the acquisition bandwidth,
     # drawn as a step across the band in the trace's color.
@@ -423,11 +332,11 @@ def plot_spectrum(
         line_colors=(mpl.rcParams["text.color"], *(color for color, _scope, _name in decade_rows)),
     )
     ax_decade.set_xlabel("Frequency (Hz)")
-    style_grid(ax_decade)
+    style_ticks(ax_decade)
     ax.set_ylabel("Amplitude spectral density (nV/√Hz)")
     ax.set_ylim(*SPECTRAL_DENSITY_LIMITS_NV)
     ax.legend()
-    style_grid(ax)
+    style_ticks(ax)
     fig.suptitle(title)
     return save_figure(fig, output_path)
 
@@ -472,6 +381,6 @@ def plot_histogram(
     ax.set_xlabel("Deviation from mean (µV)")
     ax.set_ylabel("Density (µV⁻¹)")
     ax.legend(loc="upper left")
-    style_grid(ax)
+    style_ticks(ax)
     fig.suptitle(title)
     return save_figure(fig, output_path)

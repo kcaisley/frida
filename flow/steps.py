@@ -416,11 +416,11 @@ def _circuit(job: Job) -> dict:
 
 
 def _figures(job: Job) -> dict:
-    """Each of the record's figures (its details, ``flow.pipeline.Plot`` specs) drawn by matplotlib
+    """Each of the record's figures (its details, ``frida_core.plot.Plot`` specs) drawn by matplotlib
     (``flow.plot.render``) into ``figures/<evidence>/``, the record's evidence (``prelayout``,
     ``postlayout``); a post-layout record's pre-layout figures beside them, in ``figures/prelayout/``."""
-    from flow.pipeline import Plot
     from flow.plot import render
+    from frida_core.plot import Plot
 
     record = json.loads((job.out / "instance.json").read_text())
     drawn = {record["evidence"]: record.get("details", [])}

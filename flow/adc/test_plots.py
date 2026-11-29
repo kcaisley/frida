@@ -9,7 +9,6 @@ from dataclasses import replace
 from pathlib import Path
 from typing import Literal
 
-import matplotlib.pyplot as plt
 import numpy as np
 import pytest
 
@@ -54,7 +53,8 @@ from flow.adc.types import (
 )
 from flow.analysis.types import MeasAdc
 from flow.plot import render
-from flow.test_plot import drawn
+from flow.test_plot import core_sized, drawn
+from frida_core.plot import Band
 
 # the viewer's details of a characterization, in its order (every record's, the ladder's and the
 # reference driver's where the record has them)
@@ -172,7 +172,7 @@ def test_each_decoding_a_lab_study_compares_is_drawn_by_its_weights(
 ) -> None:
     """A lab study draws each decoding of one ramp on the record's figures: the design weights', the
     extracted array's and each calibration's, each a figure of its own named by its weights (the
-    code density as the code widths over the ideal), on the analysis plots' canvas."""
+    code density as the code widths over the ideal), in the core's size."""
     measurement = adc_ramp_measurement()
     decoded = [
         analyze_ramp(measurement, calibration=calibration_of(measurement, AnalysisCalibration, method))
@@ -190,7 +190,7 @@ def test_each_decoding_a_lab_study_compares_is_drawn_by_its_weights(
     for function in (plots.plot_code_density, plots.plot_inl_calibrated, plots.plot_dnl_calibrated):
         paths = render(function(decoded[1]), tmp_path / function.__name__)
         assert [path.suffix for path in paths] == [".png", ".svg", ".pdf"]
-        assert plt.imread(paths[0]).shape[:2] == (2700, 4800)
+        assert core_sized(paths[0])
         assert function(decoded[1]).y_label.split(" (")[0] in paths[1].read_text()
 
 
@@ -206,7 +206,7 @@ def test_the_weight_figure_names_its_weights_and_shades_those_not_measured() -> 
     figure = plots.plot_calibration_weights(replace(extracted, measured_weight_mask=mask))
     assert figure.title == "Weight error of the extracted array" and list(figure.series) == ["Extracted weights"]
     assert figure.x == [float(decision) for decision in range(last + 1)] and figure.x_ticks == "step"
-    assert figure.x_bands == [pipeline.Band(last - 0.5, last + 0.5, "Not measured")]
+    assert figure.x_bands == [Band(last - 0.5, last + 0.5, "Not measured")]
     # the first two decisions' weights off the design's, one up and one down
     (error,) = figure.series.values()
     assert error[0] > 0 > error[1]
@@ -247,15 +247,15 @@ def test_the_decision_paths_hold_each_estimate_and_keep_a_rare_branch(
 ) -> None:
     """A path is a conversion's running estimates as they are, held from one decision to the next
     (drawn as steps: no estimate made up between decisions); a branch one conversion in three takes,
-    64 codes off, stays among the last decisions' paths and the codes they end on; drawn on the
-    analysis plots' canvas."""
+    64 codes off, stays among the last decisions' paths and the codes they end on; drawn in the
+    core's size."""
     paths = analyze_decision_paths(adc_measurement([100, 101, 102]))
     estimates = {tuple(float(f"{y:.6g}") for y in row) for row in np.asarray(paths.estimate_dout, dtype=np.float64)}
     whole = plots.plot_trajectory(paths)
     assert {tuple(path["y"]) for path in whole.paths} == estimates
     monkeypatch.setattr(analysis_plots, "PLOT_PNGS", True)
     (png, _pdf) = render(whole, tmp_path / "trajectory")
-    assert plt.imread(png).shape[:2] == (2700, 4800)
+    assert core_sized(png)
     # drawn (saving nothing from here on) as steps held through each decision
     assert all(line.get_drawstyle() == "steps-post" for line in drawn(whole, monkeypatch).axes[0].lines)
     branched = paths.estimate_dout.copy()
@@ -283,7 +283,7 @@ def test_a_code_spectrum_is_input_referred_with_its_floor_and_lines(
     """A fixed-input capture's code spectrum in V/√Hz through its LSB, on log axes: an interferer
     folded to its alias (8.15 MHz at 2, 6 and 10 MS/s: 150 kHz, 2.15 MHz, 1.85 MHz) shaded among
     its lines, the white floor marked and the variance's split in the title; a stuck capture has
-    neither; drawn by both renderers' rules on the analysis plots' canvas."""
+    neither; drawn by both renderers' rules in the core's size."""
     for rate_hz, alias_hz in ((2.0e6, 150e3), (6.0e6, 2.15e6), (10.0e6, 1.85e6)):
         capture = adc_measurement(tone_codes(rate_hz, tone_hz=8.15e6, count=16_384), sample_rate_hz=rate_hz)
         spectrum = analyze_code_spectrum(capture)
@@ -303,7 +303,7 @@ def test_a_code_spectrum_is_input_referred_with_its_floor_and_lines(
         )
     monkeypatch.setattr(analysis_plots, "PLOT_PNGS", True)
     (png, _pdf) = render(figure, tmp_path / "noise_spectrum")
-    assert plt.imread(png).shape[:2] == (2700, 4800)
+    assert core_sized(png)
     stuck = plots.plot_noise_spectrum(
         analyze_code_spectrum(adc_measurement(np.full(16_384, 2_000), sample_rate_hz=2.0e6))
     )
@@ -318,7 +318,7 @@ def test_a_sine_sweep_draws_its_enob_and_spectra_at_its_own_rate(
 ) -> None:
     """Two sines at 100 kS/s, 1 and 8 kHz (a lab study's sweep, not the record's 10 MS/s): the ENOB
     over the input frequency and the spectra name their own rate; every ENOB is referred to full
-    scale; drawn on the analysis plots' canvas."""
+    scale; drawn in the core's size."""
     dynamics = []
     for index, frequency_hz in enumerate((1_000.0, 8_000.0)):
         time_s = np.arange(4_096) / 100_000.0
@@ -343,7 +343,7 @@ def test_a_sine_sweep_draws_its_enob_and_spectra_at_its_own_rate(
     monkeypatch.setattr(analysis_plots, "PLOT_PNGS", True)
     for figure in (fin, low):
         (png, _pdf) = render(figure, tmp_path / figure.name)
-        assert plt.imread(png).shape[:2] == (2700, 4800)
+        assert core_sized(png)
 
 
 def test_the_energy_figures_draw_every_rail_and_the_dacs_over_the_input() -> None:
@@ -431,12 +431,12 @@ def test_dc_steps_draw_their_transfer_and_noise_over_the_input(tmp_path: Path, m
     monkeypatch.setattr(analysis_plots, "PLOT_PNGS", True)
     for figure in (transfer, noise):
         (png, _pdf) = render(figure, tmp_path / figure.name)
-        assert plt.imread(png).shape[:2] == (2700, 4800)
+        assert core_sized(png)
 
 
 def test_a_ramps_transfer_is_drawn_by_its_weights(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
     """A ramp's reconstructed transfer, each decoding a figure named by its weights, its codes ticked
-    as codes; drawn on the analysis plots' canvas."""
+    as codes; drawn in the core's size."""
     measurement = adc_ramp_measurement()
     design = analyze_ramp(measurement)
     calibrated = analyze_ramp(
@@ -449,7 +449,7 @@ def test_a_ramps_transfer_is_drawn_by_its_weights(tmp_path: Path, monkeypatch: p
     assert list(plots.plot_ramp_transfer(calibrated).series) == ["Calibration 1"]
     monkeypatch.setattr(analysis_plots, "PLOT_PNGS", True)
     (png, _pdf) = render(figure, tmp_path / "ramp_transfer")
-    assert plt.imread(png).shape[:2] == (2700, 4800)
+    assert core_sized(png)
 
 
 def test_the_sequence_maps_name_each_sequence_by_its_decision_word(
@@ -457,7 +457,7 @@ def test_the_sequence_maps_name_each_sequence_by_its_decision_word(
 ) -> None:
     """The operating conditions over sequence and rate as three maps, a column a sequence named by its
     COMP and LOGIC decision word (as the catalogue names it) and a row a symbol rate; the ENOB empty
-    where the codes are not plausible; drawn on the analysis plots' canvas."""
+    where the codes are not plausible; drawn in the core's size."""
     conditions = adc_conditions(3, {(1, 1): [1000] * 100})
     sequences = analyze_sequence_map([conditions])
     words = [
@@ -480,7 +480,7 @@ def test_the_sequence_maps_name_each_sequence_by_its_decision_word(
     assert plausible is not None and plausible.z == [[1.0, 1.0, 1.0, 1.0], [1.0, 0.0, 1.0, 1.0]]
     monkeypatch.setattr(analysis_plots, "PLOT_PNGS", True)
     (png, _pdf) = render(plots.plot_sequence_enob(sequences), tmp_path / "sequence_enob")
-    assert plt.imread(png).shape[:2] == (2700, 4800)
+    assert core_sized(png)
 
 
 def test_sequences_sharing_a_decision_word_are_numbered() -> None:
@@ -497,7 +497,7 @@ def test_sequences_sharing_a_decision_word_are_numbered() -> None:
 def test_a_fixed_inputs_noise_and_enob_over_the_rate(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
     """One sequence's fixed-input captures over the rate: their noise referred to the input (a large
     spread kept, a constant code none) and its noise-equivalent ENOB, named by the sequence where
-    the captures share one; drawn on the analysis plots' canvas."""
+    the captures share one; drawn in the core's size."""
     noises = [
         analyze_noise(adc_measurement(codes, sample_rate_hz=rate))
         for codes, rate in (([100, 101, 99, 100], 1.0e6), ([0, 100], 2.0e6), ([100] * 4, 3.0e6))
@@ -518,14 +518,14 @@ def test_a_fixed_inputs_noise_and_enob_over_the_rate(tmp_path: Path, monkeypatch
     monkeypatch.setattr(analysis_plots, "PLOT_PNGS", True)
     for figure in (noise, enob):
         (png, _pdf) = render(figure, tmp_path / figure.name)
-        assert plt.imread(png).shape[:2] == (2700, 4800)
+        assert core_sized(png)
 
 
 def test_the_codes_over_the_rate_are_each_captures_shares(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
     """A fixed input's codes over the rate: a column a capture, reaching halfway to its neighbours,
     each code's share of its conversions, by decade, two empty codes either side of the codes any
     capture reaches, a rare far one kept; the mean code over it; each ADC on its own codes; drawn on
-    the analysis plots' canvas."""
+    the core's size."""
     noises = [
         analyze_noise(adc_measurement([100, 100, 101, 101, 101, 102], sample_rate_hz=rate))
         for rate in (1.0e6, 2.0e6, 3.0e6)
@@ -550,7 +550,7 @@ def test_the_codes_over_the_rate_are_each_captures_shares(tmp_path: Path, monkey
         plots.plot_codes_rate(list(reversed(noises)))
     monkeypatch.setattr(analysis_plots, "PLOT_PNGS", True)
     (png, _pdf) = render(codes, tmp_path / "codes_rate")
-    assert plt.imread(png).shape[:2] == (2700, 4800)
+    assert core_sized(png)
 
 
 def test_the_interferer_search_marks_its_frequency_and_each_rates_line(
@@ -558,7 +558,7 @@ def test_the_interferer_search_marks_its_frequency_and_each_rates_line(
 ) -> None:
     """An interferer at 8.15 MHz folded at 2, 6 and 10 MS/s, a stuck capture left out: each candidate's
     score, thinned to 2000 points that keep its peak in its place, the best candidate marked; the
-    strongest line at each rate; drawn on the analysis plots' canvas."""
+    strongest line at each rate; drawn in the core's size."""
     measurements = [
         adc_measurement(tone_codes(rate, tone_hz=8.15e6, count=16_384, seed=index), sample_rate_hz=rate, observed_adc=2)
         for index, rate in enumerate((2.0e6, 6.0e6, 10.0e6))
@@ -579,13 +579,13 @@ def test_the_interferer_search_marks_its_frequency_and_each_rates_line(
     monkeypatch.setattr(analysis_plots, "PLOT_PNGS", True)
     for drawn_figure in (figure, lines):
         (png, _pdf) = render(drawn_figure, tmp_path / drawn_figure.name)
-        assert plt.imread(png).shape[:2] == (2700, 4800)
+        assert core_sized(png)
 
 
 def test_the_held_voltage_is_a_histogram_of_25_uv_bins(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
     """The held differential voltage about its mean: bins 25 µV wide on its multiples, their shares
     summing to one, an empty bin either side; another design's offset makes no difference; its
-    spread and count named; drawn on the analysis plots' canvas."""
+    spread and count named; drawn in the core's size."""
     sampling = analyze_sampling_noise(adc_sampling_measurement())
     figure = plots.plot_sampling_noise(sampling)
     assert figure.histogram and figure.x_label == "VDAC_P − VDAC_N about its mean (V)"
@@ -597,7 +597,7 @@ def test_the_held_voltage_is_a_histogram_of_25_uv_bins(tmp_path: Path, monkeypat
     assert (offset.x, offset.series) == (figure.x, figure.series)
     monkeypatch.setattr(analysis_plots, "PLOT_PNGS", True)
     (png, _pdf) = render(figure, tmp_path / "sampling_noise")
-    assert plt.imread(png).shape[:2] == (2700, 4800)
+    assert core_sized(png)
 
 
 def test_the_cdac_settles_at_its_first_middle_and_last_stage(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
@@ -623,7 +623,7 @@ def test_the_cdac_settles_at_its_first_middle_and_last_stage(tmp_path: Path, mon
         assert [marker.at for marker in figure.y_markers] == [1e-3]
     monkeypatch.setattr(analysis_plots, "PLOT_PNGS", True)
     (png, _pdf) = render(figures[0], tmp_path / "cdac_settling_first")
-    assert plt.imread(png).shape[:2] == (2700, 4800)
+    assert core_sized(png)
 
 
 def _spice_power_measurement() -> MeasAdc:
@@ -660,8 +660,8 @@ def _spice_power_measurement() -> MeasAdc:
 def test_a_simulated_conversions_rail_power_and_its_sequencer(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
     """One simulated conversion: the supply power over the rate; each rail's instantaneous power from
     INIT's rise, a figure each, its static and active averages marked and the sampling phase shaded;
-    the capture's programmed sequencer outputs as a map, INIT on top, a cell a symbol; drawn on the
-    analysis plots' canvas."""
+    the capture's programmed sequencer outputs as a map, INIT on top, a cell a symbol; drawn in the
+    core's size."""
     measurement = _spice_power_measurement()
     power = analyze_power(measurement)
     assert plots.plot_power_rate([power]).series == {"Total": [float(f"{power.total_power_w:.6g}")]}
@@ -690,7 +690,7 @@ def test_a_simulated_conversions_rail_power_and_its_sequencer(tmp_path: Path, mo
     monkeypatch.setattr(analysis_plots, "PLOT_PNGS", True)
     for figure in (figures[0], diagram):
         (png, _pdf) = render(figure, tmp_path / figure.name)
-        assert plt.imread(png).shape[:2] == (2700, 4800)
+        assert core_sized(png)
 
 
 # ---- the lab studies as ``python -m flow.plot adc <run>``: a campaign's captures,

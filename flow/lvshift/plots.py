@@ -9,8 +9,9 @@ import matplotlib as mpl
 import matplotlib.pyplot as plt
 import numpy as np
 
-from flow.analysis.plots import NORD_BLUE, NORD_DARK, NORD_GREEN, NORD_RED, PLOT_STYLE, save_figure, style_grid
+from flow.analysis.plots import PLOT_STYLE, save_figure, style_ticks
 from flow.lvshift.analysis import AnalysisLvshiftSwitching, MeasLvShift
+from frida_core.palette import Hue, printed
 
 
 @mpl.rc_context(PLOT_STYLE)
@@ -31,26 +32,33 @@ def plot_lvshift_vddl(
     for index, (switching, label) in enumerate(zip(switchings, labels, strict=True)):
         ax = axes.flat[index]
         ax.semilogy(
-            switching.vddl_v, switching.rise_delay_s * 1e12, "o-", color=NORD_BLUE, markersize=3, label="Rising"
+            switching.vddl_v, switching.rise_delay_s * 1e12, "o-", color=printed(Hue.BLUE), markersize=3, label="Rising"
         )
         ax.semilogy(
-            switching.vddl_v, switching.fall_delay_s * 1e12, "^--", color=NORD_BLUE, markersize=3, label="Falling"
+            switching.vddl_v,
+            switching.fall_delay_s * 1e12,
+            "^--",
+            color=printed(Hue.BLUE),
+            markersize=3,
+            label="Falling",
         )
-        ax.tick_params(axis="y", colors=NORD_BLUE)
+        ax.tick_params(axis="y", colors=printed(Hue.BLUE))
         energy_ax = ax.twinx()
-        energy_ax.plot(switching.vddl_v, switching.energy_per_cycle_j * 1e15, "s-", color=NORD_RED, markersize=3)
+        energy_ax.plot(
+            switching.vddl_v, switching.energy_per_cycle_j * 1e15, "s-", color=printed(Hue.RED), markersize=3
+        )
         energy_ax.set_ylim(0.0, energy_limit_fj)
-        energy_ax.tick_params(axis="y", colors=NORD_RED)
+        energy_ax.tick_params(axis="y", colors=printed(Hue.RED))
         if index % columns == columns - 1 or index == len(switchings) - 1:
-            energy_ax.set_ylabel("Energy per input period (fJ)", color=NORD_RED)
+            energy_ax.set_ylabel("Energy per input period (fJ)", color=printed(Hue.RED))
         working = switching.vddl_v[switching.switched_fraction == 1.0]
         ax.set_title(f"{label}\nswitches from {np.min(working):g} V" if len(working) else label)
-        style_grid(ax)
+        style_ticks(ax)
     for ax in axes.flat[len(switchings) :]:
         ax.set_visible(False)
     axes.flat[0].legend(loc="upper right")
     fig.supxlabel("Input supply vddl (V)")
-    fig.supylabel("Delay (ps)", color=NORD_BLUE)
+    fig.supylabel("Delay (ps)", color=printed(Hue.BLUE))
     fig.suptitle(f"Level shifter delay and energy versus input supply, {switchings[0].vdd_v[0]:g} V out")
     return save_figure(fig, output_path)
 
@@ -74,22 +82,31 @@ def plot_lvshift_vdd(
     fig, axes = plt.subplots(rows, columns, sharex=True, sharey=True, squeeze=False)
     for index, (switching, label) in enumerate(zip(switchings, labels, strict=True)):
         ax = axes.flat[index]
-        ax.plot(switching.vdd_v, switching.rise_delay_s * 1e12, "o-", color=NORD_BLUE, markersize=3, label="Rising")
-        ax.plot(switching.vdd_v, switching.fall_delay_s * 1e12, "^--", color=NORD_BLUE, markersize=3, label="Falling")
+        ax.plot(
+            switching.vdd_v, switching.rise_delay_s * 1e12, "o-", color=printed(Hue.BLUE), markersize=3, label="Rising"
+        )
+        ax.plot(
+            switching.vdd_v,
+            switching.fall_delay_s * 1e12,
+            "^--",
+            color=printed(Hue.BLUE),
+            markersize=3,
+            label="Falling",
+        )
         ax.set_ylim(0.0, delay_limit_ps)
-        ax.tick_params(axis="y", colors=NORD_BLUE)
+        ax.tick_params(axis="y", colors=printed(Hue.BLUE))
         idle_ax = ax.twinx()
-        idle_ax.plot(switching.vdd_v, switching.static_current_a * 1e9, "s-", color=NORD_RED, markersize=3)
-        idle_ax.tick_params(axis="y", colors=NORD_RED)
+        idle_ax.plot(switching.vdd_v, switching.static_current_a * 1e9, "s-", color=printed(Hue.RED), markersize=3)
+        idle_ax.tick_params(axis="y", colors=printed(Hue.RED))
         if index % columns == columns - 1 or index == len(switchings) - 1:
-            idle_ax.set_ylabel("Idle vdd current (nA)", color=NORD_RED)
+            idle_ax.set_ylabel("Idle vdd current (nA)", color=printed(Hue.RED))
         ax.set_title(label)
-        style_grid(ax)
+        style_ticks(ax)
     for ax in axes.flat[len(switchings) :]:
         ax.set_visible(False)
     axes.flat[0].legend(loc="lower left")
     fig.supxlabel("Output supply vdd (V)")
-    fig.supylabel("Delay (ps)", color=NORD_BLUE)
+    fig.supylabel("Delay (ps)", color=printed(Hue.BLUE))
     fig.suptitle(f"Level shifter delay and idle current versus output supply, {switchings[0].vddl_v[0]:g} V in")
     return save_figure(fig, output_path)
 
@@ -112,14 +129,19 @@ def plot_lvshift_waveforms(
         if wave is None:
             raise ValueError("waveform comparison requires waveform records")
         time_ns = wave.time_s * 1e9
-        names = [("inp", NORD_GREEN), ("rst", NORD_DARK), ("outp", NORD_BLUE), ("outn", NORD_RED)]
+        names = [
+            ("inp", printed(Hue.GREEN)),
+            ("rst", printed(Hue.DARK)),
+            ("outp", printed(Hue.BLUE)),
+            ("outn", printed(Hue.RED)),
+        ]
         if measurement.dut.buffers:
-            names.append(("bufp", NORD_BLUE))
+            names.append(("bufp", printed(Hue.BLUE)))
         for name, color in names:
             ax.plot(time_ns, wave.v[name][0], color=color, label=name, linestyle=":" if name == "bufp" else "-")
         ax.set_title(f"{label} at vddl {float(measurement.param.vddl):g} V")
         ax.legend(loc="center right", fontsize="small", ncols=len(names))
-        style_grid(ax)
+        style_ticks(ax)
     fig.supxlabel("Time (ns)")
     fig.supylabel("Voltage (V)")
     fig.suptitle("Level shifter waveforms")

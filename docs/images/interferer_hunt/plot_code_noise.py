@@ -17,7 +17,7 @@ import numpy as np
 from flow.adc import Recipe
 from flow.analysis import calc
 from flow.analysis.io import read_measurement
-from flow.analysis.plots import PLOT_STYLE, save_figure, style_grid
+from flow.analysis.plots import PLOT_STYLE, save_figure, style_ticks
 
 ROOT = Path(__file__).resolve().parents[3]
 # Figures go to the original result directory; the PDFs beside this script are copies.
@@ -211,7 +211,7 @@ with mpl.rc_context(PLOT_STYLE):
     ax_cum.set_title("(c) Variances add: total² = interference² + broadband²")
     ax_cum.legend(loc="lower right", bbox_to_anchor=(1.0, 0.15))
     for ax in (ax_time, ax_asd, ax_cum):
-        style_grid(ax)
+        style_ticks(ax)
     fig.suptitle(f"Splitting the code variance – ADC00, {rate / 1e6:g} MSPS, 4of8 sequence, {run0}")
     save_figure(fig, OUT_DIR / "1_variance_split")
 
@@ -235,7 +235,7 @@ with mpl.rc_context(PLOT_STYLE):
             ax.set_xlim(0, rate / 2e6)
             ax.set_title(f"{rate / 1e6:g} MSPS – {run}")
             ax.legend(loc="upper right", fontsize=8)
-            style_grid(ax)
+            style_ticks(ax)
             if row == len(rates) - 1:
                 ax.set_xlabel("Frequency, 0 to Nyquist (MHz)")
             if column == 0:
@@ -275,7 +275,7 @@ with mpl.rc_context(PLOT_STYLE):
     )
     ax_score.legend(loc="upper right")
     for ax in (ax_fold, ax_score):
-        style_grid(ax)
+        style_ticks(ax)
     fig.suptitle("Locating the interferer from its aliases")
     save_figure(fig, OUT_DIR / "3_alias_search")
 print(f"Figures in {OUT_DIR}")

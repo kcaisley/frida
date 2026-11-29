@@ -16,7 +16,8 @@ from flow import adc
 from flow.adc.params import Recipe
 from flow.adc.test_analysis import adc_measurement, adc_timing_measurement
 from flow.analysis.types import MeasAdc
-from flow.pipeline import Meas, MeasInfo, Plot, Wave
+from flow.pipeline import Meas, MeasInfo, Wave
+from frida_core.plot import Plot
 
 from . import analysis, plots
 from .analysis import (

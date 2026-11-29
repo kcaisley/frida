@@ -82,9 +82,9 @@ class Geometry:
         )
 
 
-def read_gds(path: Path, layers: Mapping[str, tuple[int, int]], cell: str | None = None) -> Geometry:
+def read_gds(path: Path, layers: Mapping[str, tuple[int, int] | None], cell: str | None = None) -> Geometry:
     """A GDS's cell (its top cell where none is named) flattened onto generic layer keys through a
-    kit's map (key to layer and datatype), each layer merged; framed by its ``BND`` layer where the
+    kit's map (key to layer and datatype; None where the kit has no such layer), each layer merged; framed by its ``BND`` layer where the
     map and the cell have one, else by all its shapes; its texts as labels. In database units."""
     import klayout.db as kdb
 

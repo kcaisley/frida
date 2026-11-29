@@ -35,7 +35,7 @@ def _set(block: str, tag: str, value: str) -> str:
     return block.replace("</properties>", f" <{tag}>{value}</{tag}>\n  </properties>")
 
 
-def restyled(text: str, layers: Mapping[str, tuple[int, int]]) -> str:
+def restyled(text: str, layers: Mapping[str, tuple[int, int] | None]) -> str:
     """A ``.lyp`` file's text with each layer in the palette: a layer the map names (a generic key
     to its layer and datatype) in its key's colour and its group's pattern; another purpose of such
     a layer (the same layer number: its pins, its labels) in the key's colour, hollow; every other

@@ -20,7 +20,8 @@ import hdl21 as h
 import numpy as np
 
 from flow.analysis import calc
-from flow.pipeline import Plot, Results
+from flow.pipeline import Results
+from frida_core.plot import Plot
 
 from .sim import OVERDRIVES_V, THRESHOLD, DiscTbParams, _ramp_settle_s, _run_disc_sim, disc_signal_names
 from .subckt import CASES, Disc, DiscNets, DiscParams, is_valid_disc_params, write_netlist

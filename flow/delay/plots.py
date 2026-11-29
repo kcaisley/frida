@@ -1,4 +1,4 @@
-"""The delay line and ring oscillator's figures as ``Plot`` specs (``flow.pipeline.Plot``), each
+"""The delay line and ring oscillator's figures as ``Plot`` specs (``frida_core.plot.Plot``), each
 from analysis results alone: a characterization's condition sweeps, over the supply (at the nominal
 control, which a supply plot's title states with the nominal supply in volts) and over the control
 voltage (at the supply its title states). Each point whose drawn value is missing (NaN) is a gap in
@@ -10,7 +10,8 @@ from __future__ import annotations
 
 import math
 
-from flow.pipeline import Marker, Plot, plot
+from flow.pipeline import plot
+from frida_core.plot import Marker, Plot
 
 from .params import SUPPLY_SWEEP, Control, Oscillation
 from .types import AnalysisOscillation, AnalysisPropagation

@@ -1,4 +1,4 @@
-"""The sequencer's figures as ``Plot`` specs (``flow.pipeline.Plot``), each from analysis results
+"""The sequencer's figures as ``Plot`` specs (``frida_core.plot.Plot``), each from analysis results
 alone: its serialized output's eyes as maps (every symbol of a pattern, folded at its boundary;
 every repetition of a word), and a converter capture's comparator output as the scope decodes it,
 against FastRX's decode. ``flow.plot.render`` draws them with matplotlib (the scans' tests,
@@ -10,7 +10,8 @@ import math
 
 import numpy as np
 
-from flow.pipeline import Heatmap, Marker, Plot, plot
+from flow.pipeline import plot
+from frida_core.plot import Heatmap, Marker, Plot
 
 from .types import AnalysisScopeBits, AnalysisSymbolEye, AnalysisWord
 

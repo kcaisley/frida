@@ -12,10 +12,13 @@ dashes for greyscale print: the curves stay solid, in colour.
 from __future__ import annotations
 
 from pathlib import Path
-from typing import Any
+from typing import TYPE_CHECKING, Any
 
 from frida_core import palette
 from frida_core.palette import Scheme
+
+if TYPE_CHECKING:
+    from matplotlib import RcParams
 
 
 def figure_inches() -> tuple[float, float]:
@@ -68,13 +71,14 @@ def _modern() -> bool:
     return any(face in known_faces() for face in serif_faces()[:3])
 
 
-def rc(scheme: Scheme = Scheme.LIGHT) -> dict[str, Any]:
+def rc(scheme: Scheme = Scheme.LIGHT) -> RcParams:
     """matplotlib's settings for the look (``matplotlib.rc_context(style.rc())``)."""
     from cycler import cycler
+    from matplotlib import RcParams
 
     ink = palette.ink(scheme)
     size = text_points()
-    return {
+    settings: dict[str, Any] = {
         "figure.figsize": figure_inches(),
         "figure.constrained_layout.use": True,
         "figure.facecolor": "none" if scheme is Scheme.DARK else "white",
@@ -124,3 +128,4 @@ def rc(scheme: Scheme = Scheme.LIGHT) -> dict[str, Any]:
         "pdf.fonttype": 42,
         "ps.fonttype": 42,
     }
+    return RcParams(settings)

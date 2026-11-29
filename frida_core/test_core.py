@@ -178,6 +178,7 @@ def test_a_second_axis_is_linear_in_the_first_in_its_own_unit() -> None:
         x2=SecondAxis("Distance (m)", 1e8),
     )
     x = axes.x_axis(plot)
+    assert plot.x2 is not None
     top = axes.second_axis(x, plot.x2)
     assert top.label == "Distance (mm)" and top.high == pytest.approx(x.high / x.factor * 1e8 * 1e3)
 
@@ -222,8 +223,9 @@ def test_a_page_and_print_draw_one_spec_on_the_same_axes() -> None:
     drawn = fig.axes[0]
     assert tuple(drawn.get_xticks()) == x.ticks and tuple(drawn.get_yticks()) == y.ticks
     assert drawn.get_xlim() == pytest.approx((x.low, x.high)) and drawn.get_ylim() == pytest.approx((y.low, y.high))
-    assert drawn.get_xlabel() == x.label and drawn.get_legend().get_title().get_text() == "Arc"
-    assert drawn.get_legend().get_frame_on() is False  # the frameless legend
+    legend = drawn.get_legend()
+    assert legend is not None and drawn.get_xlabel() == x.label and legend.get_title().get_text() == "Arc"
+    assert legend.get_frame_on() is False  # the frameless legend
     assert not drawn.xaxis.get_gridlines()[0].get_visible()  # no grid
     colours = [line.get_color() for line in drawn.get_lines()[:2]]
     assert colours == [palette.series(0, Scheme.LIGHT), palette.series(1, Scheme.LIGHT)]
@@ -254,7 +256,8 @@ def test_a_long_series_is_a_thinned_line_without_points() -> None:
     )
     text = svg.svg(plot)
     assert 'class="pt"' not in text
-    assert len(re.search(r'<path class="curve" d="([^"]+)"', text)[1].split("L")) < 4 * 640
+    curve = re.search(r'<path class="curve" d="([^"]+)"', text)
+    assert curve is not None and len(curve[1].split("L")) < 4 * 640
 
 
 def test_a_map_is_one_image_with_its_colour_bar_and_values_where_asked() -> None:

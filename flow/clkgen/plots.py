@@ -9,17 +9,9 @@ import matplotlib as mpl
 import matplotlib.pyplot as plt
 import numpy as np
 
-from flow.analysis.plots import (
-    NORD_BLUE,
-    NORD_DARK,
-    NORD_GREEN,
-    NORD_ORANGE,
-    NORD_RED,
-    PLOT_STYLE,
-    save_figure,
-    style_grid,
-)
+from flow.analysis.plots import PLOT_STYLE, save_figure, style_ticks
 from flow.clkgen.analysis import AnalysisClkgenTiming, MeasClkgen
+from frida_core.palette import Hue, printed
 
 
 @mpl.rc_context(PLOT_STYLE)
@@ -38,30 +30,32 @@ def plot_clkgen_supply(
     fig, axes = plt.subplots(rows, columns, sharex=True, sharey=True, squeeze=False)
     for index, (timing, label) in enumerate(zip(timings, labels, strict=True)):
         ax = axes.flat[index]
-        ax.plot(timing.vdd_v, timing.delay_s * 1e12, "o-", color=NORD_BLUE, markersize=3)
-        ax.tick_params(axis="y", colors=NORD_BLUE)
+        ax.plot(timing.vdd_v, timing.delay_s * 1e12, "o-", color=printed(Hue.BLUE), markersize=3)
+        ax.tick_params(axis="y", colors=printed(Hue.BLUE))
         width_ax = ax.twinx()
-        width_ax.plot(timing.vdd_v, timing.high_width_s * 1e12, "s-", color=NORD_RED, markersize=3, label="outp high")
         width_ax.plot(
-            timing.vdd_v, timing.rise_gap_s * 1e12, "^--", color=NORD_ORANGE, markersize=3, label="outp to outn"
+            timing.vdd_v, timing.high_width_s * 1e12, "s-", color=printed(Hue.RED), markersize=3, label="outp high"
         )
         width_ax.plot(
-            timing.vdd_v, timing.fall_gap_s * 1e12, "v:", color=NORD_ORANGE, markersize=3, label="outn to outp"
+            timing.vdd_v, timing.rise_gap_s * 1e12, "^--", color=printed(Hue.ORANGE), markersize=3, label="outp to outn"
         )
-        width_ax.axhline(0.0, color=NORD_DARK, linewidth=0.6)
-        width_ax.tick_params(axis="y", colors=NORD_RED)
+        width_ax.plot(
+            timing.vdd_v, timing.fall_gap_s * 1e12, "v:", color=printed(Hue.ORANGE), markersize=3, label="outn to outp"
+        )
+        width_ax.axhline(0.0, color=printed(Hue.DARK), linewidth=0.6)
+        width_ax.tick_params(axis="y", colors=printed(Hue.RED))
         if index % columns == columns - 1 or index == len(timings) - 1:
-            width_ax.set_ylabel("Width and gaps (ps)", color=NORD_RED)
+            width_ax.set_ylabel("Width and gaps (ps)", color=printed(Hue.RED))
         if index == 0:
             width_ax.legend(loc="upper right", fontsize="small")
         ax.set_title(label)
-        style_grid(ax)
+        style_ticks(ax)
     # the shared limit, once every panel has drawn: one panel's would cut the others' data
     axes.flat[0].set_ylim(bottom=0.0)
     for ax in axes.flat[len(timings) :]:
         ax.set_visible(False)
     fig.supxlabel("Supply (V)")
-    fig.supylabel("clk to outp delay (ps)", color=NORD_BLUE)
+    fig.supylabel("clk to outp delay (ps)", color=printed(Hue.BLUE))
     fig.suptitle(f"Clock timing versus supply at a {timings[0].period_s[0] * 1e9:g} ns clock")
     return save_figure(fig, output_path)
 
@@ -84,26 +78,26 @@ def plot_clkgen_frequency(
     for index, (timing, label) in enumerate(zip(timings, labels, strict=True)):
         ax = axes.flat[index]
         frequency_ghz = 1e-9 / timing.period_s
-        ax.semilogx(frequency_ghz, timing.duty_cycle, "o-", color=NORD_BLUE, markersize=3, label="outp duty")
+        ax.semilogx(frequency_ghz, timing.duty_cycle, "o-", color=printed(Hue.BLUE), markersize=3, label="outp duty")
         ax.semilogx(
-            frequency_ghz, timing.pulse_fraction, "^--", color=NORD_GREEN, markersize=3, label="Periods pulsing"
+            frequency_ghz, timing.pulse_fraction, "^--", color=printed(Hue.GREEN), markersize=3, label="Periods pulsing"
         )
         ax.set_ylim(-0.05, 1.1)
-        ax.tick_params(axis="y", colors=NORD_BLUE)
+        ax.tick_params(axis="y", colors=printed(Hue.BLUE))
         energy_ax = ax.twinx()
-        energy_ax.semilogx(frequency_ghz, timing.energy_per_cycle_j * 1e15, "s-", color=NORD_RED, markersize=3)
+        energy_ax.semilogx(frequency_ghz, timing.energy_per_cycle_j * 1e15, "s-", color=printed(Hue.RED), markersize=3)
         energy_ax.set_ylim(0.0, energy_limit_fj)
-        energy_ax.tick_params(axis="y", colors=NORD_RED)
+        energy_ax.tick_params(axis="y", colors=printed(Hue.RED))
         if index % columns == columns - 1 or index == len(timings) - 1:
-            energy_ax.set_ylabel("Energy per cycle (fJ)", color=NORD_RED)
+            energy_ax.set_ylabel("Energy per cycle (fJ)", color=printed(Hue.RED))
         working = frequency_ghz[timing.pulse_fraction == 1.0]
         ax.set_title(f"{label}\npulses every period to {np.max(working):.3g} GHz" if len(working) else label)
-        style_grid(ax)
+        style_ticks(ax)
     for ax in axes.flat[len(timings) :]:
         ax.set_visible(False)
     axes.flat[0].legend(loc="center left", fontsize="small")
     fig.supxlabel("Clock frequency (GHz)")
-    fig.supylabel("Share", color=NORD_BLUE)
+    fig.supylabel("Share", color=printed(Hue.BLUE))
     fig.suptitle(f"Clock functions versus frequency at {timings[0].vdd_v[0]:g} V")
     return save_figure(fig, output_path)
 
@@ -130,12 +124,17 @@ def plot_clkgen_waveforms(
         vdd = float(measurement.param.vdd)
         # stacked lanes, one supply high each
         for lane, (name, color) in enumerate(
-            (("clk", NORD_DARK), ("en", NORD_GREEN), ("outp", NORD_BLUE), ("outn", NORD_RED))
+            (
+                ("clk", printed(Hue.DARK)),
+                ("en", printed(Hue.GREEN)),
+                ("outp", printed(Hue.BLUE)),
+                ("outn", printed(Hue.RED)),
+            )
         ):
             ax.plot(time_ns, wave.v[name][0][shown] + 1.5 * vdd * (3 - lane), color=color, label=name)
         ax.set_yticks([1.5 * vdd * (3 - lane) + vdd / 2 for lane in range(4)], ["clk", "en", "outp", "outn"])
         ax.set_title(label)
-        style_grid(ax)
+        style_ticks(ax)
     fig.supxlabel("Time (ns)")
     fig.suptitle("Clock functions through the enable")
     return save_figure(fig, output_path)

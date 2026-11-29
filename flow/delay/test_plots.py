@@ -13,7 +13,7 @@ import numpy as np
 import pytest
 
 from flow import plot as figures
-from flow.pipeline import Marker, Plot
+from frida_core.plot import Marker, Plot
 
 from . import plots, runs
 from .params import CONTROL_SWEEP, SUPPLY_SWEEP, Oscillation

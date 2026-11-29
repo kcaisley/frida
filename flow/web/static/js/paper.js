@@ -21,7 +21,7 @@
 //   fitted when the plot is zoomed or panned, and restores them when it is reset.
 // thinLabels(element): after Plotly.newPlot, names every k-th category of an axis whose categories
 //   lie closer than a label's height (each still ticked); returns Plotly's promise, or null.
-// DENSITY: a map's colours (a heatmap's colorscale), plots.py's DENSITY_COLOR_MAP.
+// DENSITY: a map's colours (a heatmap's colorscale), frida_core.palette.density's.
 // paperColorBar(title, log, values, mode = currentTheme()): a map's colour bar, as matplotlib draws
 //   it beside the plot (its title along it, ticks inside); log: `values` are the map's log10, the bar
 //   ticked at their decades and labelled as the log axes are.
@@ -323,12 +323,14 @@ export function paperLayout(title, xTitle, yTitle, logX, logY, legendCount, mode
 
 // ---- maps ----------------------------------------------------------------------------------------
 
-// flow/analysis/plots.py's DENSITY_COLOR_MAP at its three corners (a blue two fifths of the way to
-// orange, orange, yellow), linear between them as it is (flow/test_plot.py holds them to it)
+// the palette's map colours (frida_core.palette.density: blue through purple, red and orange to
+// yellow), linear between them (flow/test_plot.py holds them to it)
 export const DENSITY = [
-    [0, "#8C8394"],
-    [0.375, "#D08770"],
-    [1, "#EBCB8B"],
+    [0, "#1C71D8"],
+    [0.25, "#9141AC"],
+    [0.5, "#ED333B"],
+    [0.75, "#FFA348"],
+    [1, "#F9F06B"],
 ];
 
 // a colour bar's ticks on a log scale, at the log10 of the values over [low, high] (log10 too): the

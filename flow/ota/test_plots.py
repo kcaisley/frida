@@ -13,7 +13,7 @@ import numpy as np
 import pytest
 
 from flow import plot as figures
-from flow.pipeline import Band, Marker, Plot
+from frida_core.plot import Band, Marker, Plot
 
 from . import plots
 from .params import CM_SWEEP, SPECTRUM_FLOOR_DB, SUPPLY_SWEEP, Params

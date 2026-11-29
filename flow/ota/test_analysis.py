@@ -15,7 +15,8 @@ from datetime import UTC, datetime
 import numpy as np
 import pytest
 
-from flow.pipeline import Meas, MeasInfo, Plot, Sweep, SweepKind
+from flow.pipeline import Meas, MeasInfo, Sweep, SweepKind
+from frida_core.plot import Plot
 
 from . import runs as block_runs
 from .analysis import analyze_ac, analyze_distortion, analyze_noise, analyze_range, analyze_slew, metrics

@@ -11,6 +11,7 @@ import math
 import os
 from collections.abc import Sequence
 from pathlib import Path
+from typing import Literal
 
 os.environ.setdefault("MPLBACKEND", "Agg")
 
@@ -23,7 +24,7 @@ from matplotlib.figure import Figure as Drawn
 from matplotlib.ticker import FixedFormatter, FixedLocator, NullFormatter
 
 from frida_core import axes, palette, style
-from frida_core.axes import Axis, Scale
+from frida_core.axes import Axis, Corner, Scale
 from frida_core.palette import Scheme
 from frida_core.plot import Figure, Heatmap, Plot
 
@@ -76,7 +77,7 @@ def _heatmap(fig: Drawn, ax: Axes, heatmap: Heatmap, x: Axis, y: Axis, scheme: S
         for j, row in enumerate(z):
             for i, value in enumerate(row):
                 if math.isfinite(value):
-                    light = scale.at(value / scale.factor) < 0.5
+                    light = scale.at(float(value) / scale.factor) < 0.5
                     ax.text(
                         (xs[i] + xs[i + 1]) / 2,
                         (ys[j] + ys[j + 1]) / 2,
@@ -128,6 +129,19 @@ def _guides(ax: Axes, plot: Plot, x: Axis, y: Axis, scheme: Scheme) -> None:
         ax.axhline(at, color=grey, linestyle="--", linewidth=0.8, zorder=2.5)
         if marker.label:
             ax.text(0.99, at, marker.label, transform=along_y, ha="right", va="bottom", color=grey, size="small")
+
+
+def _corner(corner: Corner) -> Literal["upper left", "upper right", "lower left", "lower right"]:
+    """A frame's corner as matplotlib names it."""
+    match corner:
+        case Corner.UPPER_LEFT:
+            return "upper left"
+        case Corner.UPPER_RIGHT:
+            return "upper right"
+        case Corner.LOWER_LEFT:
+            return "lower left"
+        case Corner.LOWER_RIGHT:
+            return "lower right"
 
 
 def _scaled(values: Sequence[float | None], factor: float) -> np.ndarray:
@@ -214,7 +228,13 @@ def _panel(
         top = axes.second_axis(x, plot.x2)
         slope = plot.x2.scale * top.factor / x.factor
         offset = plot.x2.offset * top.factor
-        second = ax.secondary_xaxis("top", functions=(lambda v: v * slope + offset, lambda v: (v - offset) / slope))
+        second = ax.secondary_xaxis(
+            "top",
+            functions=(
+                lambda v: np.asarray(v, dtype=np.float64) * slope + offset,
+                lambda v: (np.asarray(v, dtype=np.float64) - offset) / slope,
+            ),
+        )
         second.set_xlabel(top.label)
         _ticked(second.xaxis, top)
         ax.tick_params(axis="x", which="both", top=False)
@@ -225,8 +245,7 @@ def _panel(
     ax.set_ylabel("\n".join(axes.wrapped(y.label, upright=True)))
     ax.set_title("\n".join(axes.wrapped(plot.title)))
     if axes.legend_entries(plot):
-        corner = axes.legend_corner(plot, x, y)
-        ax.legend(title=plot.legend_title, loc=corner.name.lower().replace("_", " "))
+        ax.legend(title=plot.legend_title, loc=_corner(axes.legend_corner(plot, x, y)))
 
 
 def draw(spec: Plot | Figure, scheme: Scheme = Scheme.LIGHT) -> Drawn:

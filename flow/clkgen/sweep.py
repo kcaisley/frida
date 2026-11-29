@@ -23,7 +23,8 @@ from pathlib import Path
 import hdl21 as h
 import numpy as np
 
-from flow.pipeline import Plot, Results
+from flow.pipeline import Results
+from frida_core.plot import Plot
 
 from .sim import ClkgenTbParams, _run_clkgen_sim, clkgen_signal_names
 from .subckt import CASES, Clkgen, ClkgenParams, Function, is_valid_clkgen_params

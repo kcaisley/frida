@@ -9,8 +9,9 @@ import matplotlib as mpl
 import matplotlib.pyplot as plt
 import numpy as np
 
-from flow.analysis.plots import NORD_BLUE, NORD_DARK, NORD_GREEN, NORD_RED, PLOT_STYLE, save_figure, style_grid
+from flow.analysis.plots import PLOT_STYLE, save_figure, style_ticks
 from flow.cml.analysis import AnalysisCmlSwitching, MeasCml
+from frida_core.palette import Hue, printed
 
 
 @mpl.rc_context(PLOT_STYLE)
@@ -33,26 +34,33 @@ def plot_cml_frequency(
         ax = axes.flat[index]
         frequency_ghz = 1e-9 / switching.clock_period_s
         working = switching.correct_fraction == 1.0
-        ax.semilogx(frequency_ghz, switching.swing_v * 1e3, "-", color=NORD_BLUE)
-        ax.semilogx(frequency_ghz[working], switching.swing_v[working] * 1e3, "o", color=NORD_BLUE, markersize=4)
+        ax.semilogx(frequency_ghz, switching.swing_v * 1e3, "-", color=printed(Hue.BLUE))
         ax.semilogx(
-            frequency_ghz[~working], switching.swing_v[~working] * 1e3, "o", mfc="none", color=NORD_BLUE, markersize=4
+            frequency_ghz[working], switching.swing_v[working] * 1e3, "o", color=printed(Hue.BLUE), markersize=4
+        )
+        ax.semilogx(
+            frequency_ghz[~working],
+            switching.swing_v[~working] * 1e3,
+            "o",
+            mfc="none",
+            color=printed(Hue.BLUE),
+            markersize=4,
         )
         ax.set_ylim(0.0, swing_limit_mv)
-        ax.tick_params(axis="y", colors=NORD_BLUE)
+        ax.tick_params(axis="y", colors=printed(Hue.BLUE))
         delay_ax = ax.twinx()
-        delay_ax.semilogx(frequency_ghz, switching.delay_s * 1e12, "s--", color=NORD_RED, markersize=3)
+        delay_ax.semilogx(frequency_ghz, switching.delay_s * 1e12, "s--", color=printed(Hue.RED), markersize=3)
         delay_ax.set_ylim(0.0, delay_limit_ps)
-        delay_ax.tick_params(axis="y", colors=NORD_RED)
+        delay_ax.tick_params(axis="y", colors=printed(Hue.RED))
         if index % columns == columns - 1 or index == len(switchings) - 1:
-            delay_ax.set_ylabel("Delay (ps)", color=NORD_RED)
+            delay_ax.set_ylabel("Delay (ps)", color=printed(Hue.RED))
         fastest = frequency_ghz[working]
         ax.set_title(f"{label}\nworks to {np.max(fastest):.3g} GHz" if len(fastest) else label)
-        style_grid(ax)
+        style_ticks(ax)
     for ax in axes.flat[len(switchings) :]:
         ax.set_visible(False)
     fig.supxlabel("Clock frequency (GHz), data at 1/2.6 of it")
-    fig.supylabel("Single-ended swing (mV)", color=NORD_BLUE)
+    fig.supylabel("Single-ended swing (mV)", color=printed(Hue.BLUE))
     fig.suptitle("CML swing and delay versus frequency (hollow: wrong output)")
     return save_figure(fig, output_path)
 
@@ -76,12 +84,12 @@ def plot_cml_tail(
     for index, (switching, label) in enumerate(zip(switchings, labels, strict=True)):
         ax = axes.flat[index]
         working = switching.correct_fraction == 1.0
-        ax.plot(switching.tail_current_a * 1e6, switching.swing_v * 1e3, "-", color=NORD_BLUE)
+        ax.plot(switching.tail_current_a * 1e6, switching.swing_v * 1e3, "-", color=printed(Hue.BLUE))
         ax.plot(
             (switching.tail_current_a * 1e6)[working],
             switching.swing_v[working] * 1e3,
             "o",
-            color=NORD_BLUE,
+            color=printed(Hue.BLUE),
             markersize=4,
         )
         ax.plot(
@@ -89,25 +97,29 @@ def plot_cml_tail(
             switching.swing_v[~working] * 1e3,
             "o",
             mfc="none",
-            color=NORD_BLUE,
+            color=printed(Hue.BLUE),
             markersize=4,
         )
         ax.set_ylim(0.0, swing_limit_mv)
-        ax.tick_params(axis="y", colors=NORD_BLUE)
+        ax.tick_params(axis="y", colors=printed(Hue.BLUE))
         current_ax = ax.twinx()
         current_ax.plot(
-            switching.tail_current_a * 1e6, switching.supply_current_a * 1e6, "s--", color=NORD_RED, markersize=3
+            switching.tail_current_a * 1e6,
+            switching.supply_current_a * 1e6,
+            "s--",
+            color=printed(Hue.RED),
+            markersize=3,
         )
         current_ax.set_ylim(0.0, current_limit_ua)
-        current_ax.tick_params(axis="y", colors=NORD_RED)
+        current_ax.tick_params(axis="y", colors=printed(Hue.RED))
         if index % columns == columns - 1 or index == len(switchings) - 1:
-            current_ax.set_ylabel("Supply current (µA)", color=NORD_RED)
+            current_ax.set_ylabel("Supply current (µA)", color=printed(Hue.RED))
         ax.set_title(label)
-        style_grid(ax)
+        style_ticks(ax)
     for ax in axes.flat[len(switchings) :]:
         ax.set_visible(False)
     fig.supxlabel("Tail current (µA)")
-    fig.supylabel("Single-ended swing (mV)", color=NORD_BLUE)
+    fig.supylabel("Single-ended swing (mV)", color=printed(Hue.BLUE))
     fig.suptitle(
         f"CML swing and current versus tail current at {1e-9 / switchings[0].clock_period_s[0]:g} GHz (hollow: wrong output)"
     )
@@ -136,12 +148,16 @@ def plot_cml_waveforms(
         period = float(measurement.param.clock_period_s)
         shown = wave.time_s >= wave.time_s[-1] - 4 * period
         time_ps = (wave.time_s[shown] - wave.time_s[shown][0]) * 1e12
-        for name, color, style in (("in", NORD_GREEN, ":"), ("clk", NORD_DARK, "--"), ("out", NORD_BLUE, "-")):
+        for name, color, style in (
+            ("in", printed(Hue.GREEN), ":"),
+            ("clk", printed(Hue.DARK), "--"),
+            ("out", printed(Hue.BLUE), "-"),
+        ):
             difference = wave.v[f"{name}p"][0][shown] - wave.v[f"{name}n"][0][shown]
             ax.plot(time_ps, difference * 1e3, style, color=color, label=name)
         ax.set_title(label)
         ax.set_xlabel("Time (ps)")
-        style_grid(ax)
+        style_ticks(ax)
     for ax in axes.flat[len(measurements) :]:
         ax.set_visible(False)
     axes.flat[0].legend(loc="lower right")

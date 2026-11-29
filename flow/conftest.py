@@ -101,7 +101,9 @@ def read(raw: Path, tb: TbParams) -> pipeline.Meas:
 ''',
     "runs.py": '''"""Five single designs (one characterized, two more for their layouts, two bounded); a run a level; a figure."""
 
-from flow.pipeline import Bound, Evidence, Level, Meas, Plot, Results, single
+from flow.pipeline import Bound, Evidence, Level, Meas, Results, single
+
+from frida_core.plot import Plot
 
 from .params import Params, TbParams
 

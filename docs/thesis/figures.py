@@ -30,15 +30,9 @@ from matplotlib import font_manager
 from matplotlib.lines import Line2D
 from matplotlib.ticker import FixedLocator, NullFormatter
 
-from flow.analysis.plots import (
-    CURVE_COLORS,
-    GRID_MAJOR_COLOR,
-    GRID_MINOR_COLOR,
-    LEGEND_FACE_COLOR,
-    PLOT_STYLE,
-    SPINE_COLOR,
-    TEXT_COLOR,
-)
+from flow.analysis.plots import PLOT_STYLE
+from frida_core import palette
+from frida_core.palette import Scheme
 from phys import adc_survey, model
 
 HERE = Path(__file__).resolve().parent
@@ -83,12 +77,12 @@ class Trace:
     name: str
     x: Sequence[float]
     y: Sequence[float]
-    color: str | Sequence[str] = CURVE_COLORS[0]
+    color: str | Sequence[str] = palette.curves(Scheme.LIGHT)[0]
     symbol: str | Sequence[str] = "o"  # matplotlib marker codes (SYMBOLS)
     lines: bool = False
     dash: bool = False
     size: float = 5.0
-    edge: str = SPINE_COLOR
+    edge: str = palette.guide(Scheme.LIGHT)
     edge_width: float = 0.45
     legend: int = 1  # 1 or 2: which legend lists it; 0: none
     hover: Sequence[str] | None = None
@@ -104,7 +98,7 @@ class Note:
     offset: tuple[float, float] = (0.0, 10.0)  # points, right and up
     align: str = "center"
     rotation: float = 0.0
-    color: str = TEXT_COLOR
+    color: str = palette.ink(Scheme.LIGHT)
     axes_y: bool = False  # y in axes fraction (0 bottom, 1 top), not data
     box: bool = False  # a white backing, over busy data
 
@@ -241,8 +235,8 @@ def _panel_pdf(ax, panel: Panel) -> None:
     if panel.title:
         ax.set_title(panel.title)
     ax.set_axisbelow(True)
-    ax.grid(True, which="major", color=GRID_MAJOR_COLOR, linewidth=0.8)
-    ax.grid(True, which="minor", color=GRID_MINOR_COLOR, linewidth=0.5)
+    ax.grid(True, which="major", color=palette.quiet(Scheme.LIGHT), linewidth=0.8)
+    ax.grid(True, which="minor", color=palette.quiet(Scheme.LIGHT), linewidth=0.5)
     first = None
     for number, spec in ((1, panel.legend), (2, panel.legend2)):
         if spec is None or not handles[number]:
@@ -287,7 +281,7 @@ def plotly_spec(figure: Figure) -> dict:
     data, layout = (
         [],
         {
-            "font": {"family": WEB_FONT, "size": 14, "color": TEXT_COLOR},
+            "font": {"family": WEB_FONT, "size": 14, "color": palette.ink(Scheme.LIGHT)},
             "paper_bgcolor": "white",
             "plot_bgcolor": "white",
             "margin": {"l": 64, "r": 16, "t": 28 if any(p.title for p in figure.panels) else 10, "b": 52},
@@ -295,7 +289,7 @@ def plotly_spec(figure: Figure) -> dict:
             "hoverlabel": {
                 "font": {"family": WEB_FONT, "size": 13},
                 "bgcolor": "white",
-                "bordercolor": SPINE_COLOR,
+                "bordercolor": palette.guide(Scheme.LIGHT),
                 "align": "left",
             },
             "annotations": [],
@@ -323,7 +317,7 @@ def plotly_spec(figure: Figure) -> dict:
                 "xanchor": xanchor,
                 "yanchor": yanchor,
                 "bgcolor": "rgba(236,239,244,0.9)",
-                "bordercolor": SPINE_COLOR,
+                "bordercolor": palette.guide(Scheme.LIGHT),
                 "borderwidth": 0.8,
                 "font": {"size": 12},
                 "title": {"text": spec[0], "font": {"size": 12}},
@@ -404,17 +398,17 @@ def _axis(spec: Axis, domain: tuple[float, float], anchor: str) -> dict:
         "anchor": anchor,
         "showline": True,
         "mirror": "ticks",
-        "linecolor": SPINE_COLOR,
+        "linecolor": palette.guide(Scheme.LIGHT),
         "linewidth": 0.8,
         "ticks": "inside",
         "ticklen": 4,
-        "tickcolor": SPINE_COLOR,
-        "gridcolor": GRID_MAJOR_COLOR,
+        "tickcolor": palette.guide(Scheme.LIGHT),
+        "gridcolor": palette.quiet(Scheme.LIGHT),
         "zeroline": False,
     }
     if spec.log:
         # explicit, as matplotlib draws them: Plotly's own minor step beside fixed ticks is linear
-        axis["minor"] = {"ticks": "inside", "ticklen": 2, "showgrid": True, "gridcolor": GRID_MINOR_COLOR}
+        axis["minor"] = {"ticks": "inside", "ticklen": 2, "showgrid": True, "gridcolor": palette.quiet(Scheme.LIGHT)}
         if spec.ticks:
             axis["minor"]["tickvals"] = _minor_ticks(spec)
     if spec.limits:
@@ -474,15 +468,15 @@ def hit_rate() -> Figure:
             f"{pitch} µm",
             fluence.tolist(),
             [model.hit_rate_per_pixel_per_second(f * 1e6, pitch * 1e-6) for f in fluence],
-            color=CURVE_COLORS[i],
+            color=palette.curves(Scheme.LIGHT)[i],
             lines=True,
         )
         for i, pitch in enumerate(pitches_um)
     ]
     notes = []
     for sources, color, symbol, kind in (
-        (model.photon_sources, CURVE_COLORS[3], "s", "Photon source"),
-        (model.electron_sources, CURVE_COLORS[5], "o", "Electron source"),
+        (model.photon_sources, palette.curves(Scheme.LIGHT)[3], "s", "Photon source"),
+        (model.electron_sources, palette.curves(Scheme.LIGHT)[5], "o", "Electron source"),
     ):
         traces.append(
             Trace(
@@ -531,7 +525,7 @@ def counting_rate() -> Figure:
             f"{bits}-bit",
             frame_us.tolist(),
             [model.max_counting_rate_per_pixel_per_second(bits, t * 1e-6) for t in frame_us],
-            color=CURVE_COLORS[i],
+            color=palette.curves(Scheme.LIGHT)[i],
             lines=True,
         )
         for i, bits in enumerate((12, 10, 8, 6, 4))
@@ -549,7 +543,7 @@ def counting_rate() -> Figure:
             "Reported chips",
             [t for _, t, _ in model.counting_chips],
             [r for _, _, r in model.counting_chips],
-            color=CURVE_COLORS[1],
+            color=palette.curves(Scheme.LIGHT)[1],
             edge="white",
             size=6,
             hover=[
@@ -630,7 +624,7 @@ def survey(
         )
     for family, marker in adc_survey.ARCHITECTURE_MARKERS.items():
         if any(p.architecture_family == family for p in points):
-            traces.append(Trace(family, [], [], color=LEGEND_FACE_COLOR, symbol=marker, legend=2))
+            traces.append(Trace(family, [], [], color="white", symbol=marker, legend=2))
     goal_color = adc_survey.TECHNOLOGY_COLORS[adc_survey.technology_category(adc_survey.FRIDA_TARGET_TECHNOLOGY_NM)]
     traces.append(
         Trace(
@@ -639,7 +633,7 @@ def survey(
             [target[1]],
             color=goal_color,
             size=11,
-            edge=TEXT_COLOR,
+            edge=palette.ink(Scheme.LIGHT),
             edge_width=1.2,
             legend=0,
             order=7,
@@ -728,12 +722,21 @@ def records(block: str) -> list[dict]:
 def _frida1(x: float, y: float, text: str) -> Trace:
     """FRIDA-1's fabricated design in a design-space figure: a large outlined marker."""
     return Trace(
-        "FRIDA-1", [x], [y], color="white", symbol="*", size=11, edge=TEXT_COLOR, edge_width=1.0, order=8, hover=[text]
+        "FRIDA-1",
+        [x],
+        [y],
+        color="white",
+        symbol="*",
+        size=11,
+        edge=palette.ink(Scheme.LIGHT),
+        edge_width=1.0,
+        order=8,
+        hover=[text],
     )
 
 
 def _pdk_color(pdk: str) -> str:
-    return CURVE_COLORS[PDK_ORDER.index(pdk) % len(CURVE_COLORS)]
+    return palette.curves(Scheme.LIGHT)[PDK_ORDER.index(pdk) % len(palette.curves(Scheme.LIGHT))]
 
 
 def samp_ron_width(rows: list[dict]) -> Figure:
@@ -785,7 +788,9 @@ def samp_ron_width(rows: list[dict]) -> Figure:
     guide = [lo, hi]
     first = next(t for t in traces)
     k = first.y[0] * first.x[0]
-    traces.append(Trace("∝ 1/W", guide, [k / w for w in guide], color=SPINE_COLOR, lines=True, dash=True))
+    traces.append(
+        Trace("∝ 1/W", guide, [k / w for w in guide], color=palette.guide(Scheme.LIGHT), lines=True, dash=True)
+    )
     return Figure(
         "samp_ron_width",
         [
@@ -872,7 +877,7 @@ def comp_energy_noise(rows: list[dict]) -> Figure:
             )
         )
     for latch, marker in LATCH_SYMBOLS.items():
-        traces.append(Trace(latch.replace("_", " ").title(), [], [], color=LEGEND_FACE_COLOR, symbol=marker, legend=2))
+        traces.append(Trace(latch.replace("_", " ").title(), [], [], color="white", symbol=marker, legend=2))
     for r in rows:
         m = r["metrics"]
         if r["pdk"] == "tsmc65" and r["label"] == "frida1" and m.get("noise_v") and m.get("energy_0p5mv_j"):
@@ -890,7 +895,7 @@ def comp_energy_noise(rows: list[dict]) -> Figure:
                 f"E·σ² = {product:g} fJ·mV²",
                 sigma,
                 [product / (s * 1e-3) ** 2 for s in sigma],
-                color=SPINE_COLOR,
+                color=palette.guide(Scheme.LIGHT),
                 lines=True,
                 dash=True,
                 legend=0,
@@ -914,7 +919,10 @@ def comp_energy_noise(rows: list[dict]) -> Figure:
 def capdac_area_bits(rows: list[dict]) -> Figure:
     """CDAC layout area against resolution, against the kT/C rule (area ∝ capacitance ∝ 4^N)."""
     traces = []
-    for impl, color in (("DIFFERENCE_CAPS", CURVE_COLORS[0]), ("UNIT_CAPS", CURVE_COLORS[1])):
+    for impl, color in (
+        ("DIFFERENCE_CAPS", palette.curves(Scheme.LIGHT)[0]),
+        ("UNIT_CAPS", palette.curves(Scheme.LIGHT)[1]),
+    ):
         for scale, symbol in ((1, "o"), (2, "s")):
             pick = [
                 r
@@ -948,7 +956,14 @@ def capdac_area_bits(rows: list[dict]) -> Figure:
     middle = anchor[len(anchor) // 2]
     bits = [10, 12, 14]
     traces.append(
-        Trace("∝ 4^N", bits, [middle * 4.0 ** (b - 12) for b in bits], color=SPINE_COLOR, lines=True, dash=True)
+        Trace(
+            "∝ 4^N",
+            bits,
+            [middle * 4.0 ** (b - 12) for b in bits],
+            color=palette.guide(Scheme.LIGHT),
+            lines=True,
+            dash=True,
+        )
     )
     return Figure(
         "capdac_area_bits",
@@ -968,7 +983,11 @@ def capdac_gap_redundancy(rows: list[dict]) -> Figure:
     """The 95th-percentile missing level no calibration recovers, at 1 % mismatch, against redundant cycles."""
     traces = []
     schemes = (("BINARY", "o"), ("MSB_SPLIT", "s"), ("LSB_SPLIT", "v"), ("MSB_REDIST", "^"))
-    for bits, color in ((10, CURVE_COLORS[0]), (12, CURVE_COLORS[1]), (14, CURVE_COLORS[2])):
+    for bits, color in (
+        (10, palette.curves(Scheme.LIGHT)[0]),
+        (12, palette.curves(Scheme.LIGHT)[1]),
+        (14, palette.curves(Scheme.LIGHT)[2]),
+    ):
         for scheme, symbol in schemes:
             pick = [
                 r
@@ -1000,8 +1019,10 @@ def capdac_gap_redundancy(rows: list[dict]) -> Figure:
                 )
             )
     for scheme, symbol in schemes:
-        traces.append(Trace(scheme.replace("_", " ").title(), [], [], color=LEGEND_FACE_COLOR, symbol=symbol, legend=2))
-    traces.append(Trace("1 LSB", [-0.5, 6.5], [1.0, 1.0], color=SPINE_COLOR, lines=True, dash=True, legend=0))
+        traces.append(Trace(scheme.replace("_", " ").title(), [], [], color="white", symbol=symbol, legend=2))
+    traces.append(
+        Trace("1 LSB", [-0.5, 6.5], [1.0, 1.0], color=palette.guide(Scheme.LIGHT), lines=True, dash=True, legend=0)
+    )
     return Figure(
         "capdac_gap_redundancy",
         [
@@ -1024,7 +1045,11 @@ def enob_ctot() -> Figure:
     full_scale = 1.2
     cap = np.logspace(-15, -10, 200)
     traces = []
-    for bits, color in ((10, CURVE_COLORS[0]), (12, CURVE_COLORS[1]), (14, CURVE_COLORS[2])):
+    for bits, color in (
+        (10, palette.curves(Scheme.LIGHT)[0]),
+        (12, palette.curves(Scheme.LIGHT)[1]),
+        (14, palette.curves(Scheme.LIGHT)[2]),
+    ):
         lsb = full_scale / 2**bits
         q = lsb**2 / 12
         enob = [bits - 0.5 * math.log2(1 + (2 * k_t / c) / q) for c in cap]
@@ -1112,7 +1137,7 @@ def top_level(samp_rows: list[dict], comp_rows: list[dict]) -> Figure:
                 kind.title() if kind != "TGATE" else "Transmission gate",
                 [],
                 [],
-                color=LEGEND_FACE_COLOR,
+                color="white",
                 symbol=marker,
                 legend=2,
             )
@@ -1218,7 +1243,7 @@ def switching_energy_code() -> Figure:
     vins = _codes(bits)
     codes = ((vins + 1) / 2 * 2**bits - 0.5).tolist()
     traces = []
-    for (scheme, label), color in zip(SWITCHING_SCHEMES, CURVE_COLORS, strict=False):
+    for (scheme, label), color in zip(SWITCHING_SCHEMES, palette.curves(Scheme.LIGHT), strict=False):
         energy = [switching_energy(scheme, bits, v) for v in vins]
         traces.append(Trace(f"{label} (mean {np.mean(energy):.1f})", codes, energy, color=color, lines=True))
     return Figure(
@@ -1239,7 +1264,7 @@ def switching_energy_bits() -> Figure:
     """Each scheme's mean reference energy per conversion over the resolution."""
     resolutions = list(range(6, 15))
     traces = []
-    for (scheme, label), color in zip(SWITCHING_SCHEMES, CURVE_COLORS, strict=False):
+    for (scheme, label), color in zip(SWITCHING_SCHEMES, palette.curves(Scheme.LIGHT), strict=False):
         mean = [float(np.mean([switching_energy(scheme, n, v) for v in _codes(n, 256)])) for n in resolutions]
         traces.append(Trace(label, resolutions, mean, color=color, lines=True))
         traces.append(Trace(label, resolutions, mean, color=color, legend=0, size=4))
@@ -1265,8 +1290,11 @@ def cdac_limits() -> Figure:
     full_scale = 1.2
     bits = list(range(8, 17))
     noise = [24 * k_t / (full_scale / 2**n) ** 2 * 1e15 for n in bits]
-    traces = [Trace("Noise, 2kT/C = LSB²/12", bits, noise, color=CURVE_COLORS[0], lines=True)]
-    for coefficient, color, source in ((0.0022, CURVE_COLORS[1], "0.22"), (0.0085, CURVE_COLORS[3], "0.85")):
+    traces = [Trace("Noise, 2kT/C = LSB²/12", bits, noise, color=palette.curves(Scheme.LIGHT)[0], lines=True)]
+    for coefficient, color, source in (
+        (0.0022, palette.curves(Scheme.LIGHT)[1], "0.22"),
+        (0.0085, palette.curves(Scheme.LIGHT)[3], "0.85"),
+    ):
         sigma = 0.25  # LSB at the mid-code transition
         dac = [n - 1 for n in bits]  # top-plate sampling: an (N-1)-bit array per side
         matching = [2**m * (2**m - 1) * (coefficient / sigma) ** 2 for m in dac]
@@ -1301,12 +1329,12 @@ def adc_ladder() -> Figure | None:
                 Axis("Impairment added", limits=(-0.4, len(xs) - 0.6), ticks=list(zip(xs, labels, strict=True))),
                 Axis("ENOB (bits)", limits=(9.5, 12.2)),
                 [
-                    Trace("ENOB", xs, values, color=CURVE_COLORS[0], lines=True, legend=0),
+                    Trace("ENOB", xs, values, color=palette.curves(Scheme.LIGHT)[0], lines=True, legend=0),
                     Trace(
                         "ENOB",
                         xs,
                         values,
-                        color=CURVE_COLORS[0],
+                        color=palette.curves(Scheme.LIGHT)[0],
                         legend=0,
                         hover=[f"{lab}: {v:.2f} bits" for lab, v in zip(labels, values, strict=True)],
                     ),
@@ -1326,10 +1354,10 @@ RECORD_SPECS: dict[str, dict] = {}
 
 
 def record_detail(record: Path, detail: str, name: str, height_in: float = 3.0) -> Figure | None:
-    """One of a record's figures (its stored `flow.pipeline.Plot` spec, `details`), as a thesis
+    """One of a record's figures (its stored `frida_core.plot.Plot` spec, `details`), as a thesis
     figure: each series a curve (scaled to its SI prefix as the viewer and flow.plot scale it),
     decision paths as thin lines, a categorical axis ticked by name."""
-    from flow.plot import scaled
+    from frida_core.axes import scaled
 
     if not record.exists():
         return None
@@ -1346,7 +1374,7 @@ def record_detail(record: Path, detail: str, name: str, height_in: float = 3.0) 
     for i, (label, series) in enumerate(spec["series"].items()):
         ys = [None if v is None else v * y_factor for v in series]
         xs = [v * x_factor for v in x]
-        color = CURVE_COLORS[i % len(CURVE_COLORS)]
+        color = palette.curves(Scheme.LIGHT)[i % len(palette.curves(Scheme.LIGHT))]
         traces.append(Trace(label, xs, ys, color=color, lines=True, legend=1 if len(spec["series"]) > 1 else 0))
         if len(xs) <= 40:
             traces.append(
@@ -1368,7 +1396,7 @@ def record_detail(record: Path, detail: str, name: str, height_in: float = 3.0) 
                 "path",
                 [v * x_factor for v in x[: len(path["y"])]],
                 [v * y_factor for v in path["y"]],
-                color=CURVE_COLORS[0],
+                color=palette.curves(Scheme.LIGHT)[0],
                 lines=True,
                 legend=0,
             )
@@ -1501,8 +1529,8 @@ def main() -> None:
     OUT.mkdir(exist_ok=True)
     for figure in figures():
         if figure.name in RECORD_SPECS:
-            from flow.pipeline import Plot
             from flow.plot import render
+            from frida_core.plot import Plot
 
             render(Plot.from_json(RECORD_SPECS[figure.name]), OUT / figure.name)
         else:

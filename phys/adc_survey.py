@@ -18,15 +18,9 @@ import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from openpyxl import load_workbook
 
-from flow.analysis.plots import (
-    CURVE_COLORS,
-    LEGEND_FACE_COLOR,
-    PLOT_STYLE,
-    SPINE_COLOR,
-    TEXT_COLOR,
-    save_figure,
-    style_grid,
-)
+from flow.analysis.plots import PLOT_STYLE, save_figure, style_ticks
+from frida_core import palette
+from frida_core.palette import Scheme
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_WORKBOOK = ROOT / "libs" / "ADC-survey" / "xls" / "ADCsurvey_latest.xlsx"
@@ -49,12 +43,12 @@ FRIDA_TARGET_CONVERSION_ENERGY_PJ = FRIDA_TARGET_POWER_W / FRIDA_TARGET_SAMPLING
 FRIDA_TARGET_WALDEN_FOM_FJ = FRIDA_TARGET_POWER_W / (FRIDA_TARGET_SAMPLING_RATE_HZ * 2**FRIDA_TARGET_ENOB) * 1e15
 
 TECHNOLOGY_COLORS = {
-    "≤ 16 nm": CURVE_COLORS[0],
-    "20 / 22 nm": CURVE_COLORS[1],
-    "28 / 32 nm": CURVE_COLORS[2],
-    "40 / 45 nm": CURVE_COLORS[3],
-    "55 / 65 nm": CURVE_COLORS[4],
-    "≥ 90 nm": CURVE_COLORS[5],
+    "≤ 16 nm": palette.curves(Scheme.LIGHT)[0],
+    "20 / 22 nm": palette.curves(Scheme.LIGHT)[1],
+    "28 / 32 nm": palette.curves(Scheme.LIGHT)[2],
+    "40 / 45 nm": palette.curves(Scheme.LIGHT)[3],
+    "55 / 65 nm": palette.curves(Scheme.LIGHT)[4],
+    "≥ 90 nm": palette.curves(Scheme.LIGHT)[5],
 }
 ARCHITECTURE_MARKERS = {
     "SAR": "o",
@@ -271,7 +265,7 @@ def plot_tradeoff(
             [y_metric(point) for point in selected],
             color=[TECHNOLOGY_COLORS[technology_category(point.technology_nm)] for point in selected],
             marker=marker,
-            edgecolors=SPINE_COLOR,
+            edgecolors=palette.guide(Scheme.LIGHT),
             linewidths=0.45,
             zorder=3,
         )
@@ -282,7 +276,7 @@ def plot_tradeoff(
         marker=ARCHITECTURE_MARKERS["SAR"],
         s=180,
         color=TECHNOLOGY_COLORS[technology_category(FRIDA_TARGET_TECHNOLOGY_NM)],
-        edgecolors=TEXT_COLOR,
+        edgecolors=palette.ink(Scheme.LIGHT),
         linewidths=1.2,
         zorder=7,
     )
@@ -293,7 +287,7 @@ def plot_tradeoff(
         textcoords="offset points",
         horizontalalignment="center",
         verticalalignment="bottom",
-        color=TEXT_COLOR,
+        color=palette.ink(Scheme.LIGHT),
         zorder=8,
     )
 
@@ -303,8 +297,8 @@ def plot_tradeoff(
             [0],
             linestyle="none",
             marker=marker,
-            markerfacecolor=LEGEND_FACE_COLOR,
-            markeredgecolor=SPINE_COLOR,
+            markerfacecolor="white",
+            markeredgecolor=palette.guide(Scheme.LIGHT),
             markeredgewidth=0.7,
             label=family,
         )
@@ -328,7 +322,7 @@ def plot_tradeoff(
             linestyle="none",
             marker="o",
             markerfacecolor=color,
-            markeredgecolor=SPINE_COLOR,
+            markeredgecolor=palette.guide(Scheme.LIGHT),
             markeredgewidth=0.5,
             label=category,
         )
@@ -347,7 +341,7 @@ def plot_tradeoff(
         ax.set_xlim(*xlim)
     ax.set_xlabel(xlabel)
     ax.set_ylabel(ylabel)
-    style_grid(ax)
+    style_ticks(ax)
     fig.suptitle(title)
     return save_figure(fig, output_path)
 

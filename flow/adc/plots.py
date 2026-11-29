@@ -1,4 +1,4 @@
-"""The ADC's figures as ``Plot`` specs (``flow.pipeline.Plot``), each from analysis results alone:
+"""The ADC's figures as ``Plot`` specs (``frida_core.plot.Plot``), each from analysis results alone:
 first a characterization's details, which the viewer shows in the order they are written here (the
 record's, ``flow.adc.runs.results``), then the figures only the lab studies draw. Each is one curve
 (one series, or one family of decision paths), or one map, so instances compared on one plot stay
@@ -20,7 +20,8 @@ from typing import Any
 
 import numpy as np
 
-from flow.pipeline import Band, Heatmap, Marker, Plot, plot
+from flow.pipeline import plot
+from frida_core.plot import Band, Heatmap, Marker, Plot
 
 from .params import CDAC_SETTLING_TOLERANCE_V, FINAL_DECISIONS, LADDER, MAX_PATHS, TbParams
 from .types import (

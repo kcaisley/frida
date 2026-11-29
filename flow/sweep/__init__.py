@@ -22,7 +22,7 @@ A block takes part with a module ``flow/<block>/sweep.py``:
 
 A ``Results`` (``flow.pipeline.Results``) holds the instance's scalar ``metrics`` (each name ends in
 its unit, as the analyses' fields do: ``_s``, ``_j``, ``_v``, ``_w``, ``_um2``), its ``details``
-(``flow.pipeline.Plot`` specs of its condition sweeps, each plotted on its own data, or figures
+(``frida_core.plot.Plot`` specs of its condition sweeps, each plotted on its own data, or figures
 drawn by the analysis plots) and ``waves`` (measurement files under ``build/`` holding transient
 waveforms, by label). A block gives its design space as grids and named instances
 (``flow.pipeline.grid``, ``named``; a block not yet typed so, its ``params.valid(params, pdk)``

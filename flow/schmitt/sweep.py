@@ -16,7 +16,8 @@ from pathlib import Path
 import hdl21 as h
 import numpy as np
 
-from flow.pipeline import Plot, Results
+from flow.pipeline import Results
+from frida_core.plot import Plot
 
 from .sim import SchmittTbParams, _run_schmitt_sim, schmitt_signal_names
 from .subckt import Schmitt, SchmittParams, is_valid_schmitt_params, write_netlist

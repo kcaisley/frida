@@ -19,7 +19,8 @@ from pathlib import Path
 import hdl21 as h
 import numpy as np
 
-from flow.pipeline import Plot, Results
+from flow.pipeline import Results
+from frida_core.plot import Plot
 
 from .sim import NOMINAL_VDDL, VDDL_SWEEP, LvShiftTbParams, _run_lvshift_sim, lvshift_signal_names
 from .subckt import CASES, LvShift, LvShiftParams, is_valid_lvshift_params, write_netlist

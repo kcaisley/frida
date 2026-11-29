@@ -10,7 +10,7 @@ import re
 import numpy as np
 import pytest
 
-from flow.pipeline import Plot
+from frida_core.plot import Plot
 
 from . import plots
 from .analysis import analyze_cap_mismatch, analyze_mismatch, analyze_settling

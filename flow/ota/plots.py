@@ -1,4 +1,4 @@
-"""The amplifier's figures as ``Plot`` specs (``flow.pipeline.Plot``), each from analysis results
+"""The amplifier's figures as ``Plot`` specs (``frida_core.plot.Plot``), each from analysis results
 alone, each marking the values the analysis read on it: the open-loop response, rejections and
 noise over frequency at one point (a result's first), the condition sweeps over the input common
 mode (its range shaded) and over the supply, and a single-ended amplifier's unity-gain step
@@ -11,7 +11,8 @@ import math
 
 import numpy as np
 
-from flow.pipeline import Band, Marker, Plot, plot
+from flow.pipeline import plot
+from frida_core.plot import Band, Marker, Plot
 
 from .params import SPECTRUM_FLOOR_DB, SPECTRUM_HARMONICS
 from .types import AnalysisAc, AnalysisDistortion, AnalysisNoise, AnalysisRange, AnalysisSlew

@@ -5,7 +5,8 @@ its ``params.py``, its circuit in ``subckt.py``, its testbench and simulator run
 simulator's raw output becomes a ``Meas`` here (``read``: every saved signal on the simulator's own
 axis: its transient's over time, each other analysis's, a ``Sweep``, over what it swept), the
 block's ``analysis.py`` turns measurements into ``Analysis`` results and metrics,
-its ``plots.py`` into ``Plot`` specs, and its ``runs.py`` into the ``Results`` of an instance.
+its ``plots.py`` into ``Plot`` specs (``frida_core.plot``: the figure notation), and its ``runs.py`` into the
+``Results`` of an instance.
 Its ``runs.py`` also gives its runs, each one run of the command line by its function's name
 (``python -m flow --block comp --run frida1``): one design (``@single``), a grid of them (``@grid``:
 spaces, each a design with some of its parameters widened, ``widen``), or an optimization over a
@@ -21,7 +22,7 @@ import itertools
 import re
 from abc import ABC
 from collections.abc import Callable, Iterator, Mapping, Sequence
-from dataclasses import asdict, dataclass, field, fields
+from dataclasses import dataclass, field, fields
 from datetime import UTC, datetime
 from enum import Enum, auto
 from inspect import signature
@@ -30,6 +31,8 @@ from types import UnionType
 from typing import TYPE_CHECKING, Any, Literal, Union, cast, get_args, get_origin, get_type_hints
 
 import numpy as np
+
+from frida_core.plot import Plot
 
 
 class Pdk(Enum):
@@ -918,129 +921,6 @@ def discard(raw: Path) -> None:
         raw.unlink()
     if (points := raw.with_name(raw.name + ".psf")).is_dir():
         shutil.rmtree(points)
-
-
-@dataclass(frozen=True)
-class Marker:
-    """A labelled line across a plot at one value of an axis, in the axis's unit: in
-    ``Plot.x_markers`` at an x (the bandwidth, Nyquist, a tone), in ``Plot.y_markers`` at a y (a
-    noise floor, a detection limit). Drawn dashed over the curves, its label along it at the top (an
-    x's) or over it at the right (a y's)."""
-
-    at: float
-    label: str = ""  # none drawn where empty
-
-
-@dataclass(frozen=True)
-class Band:
-    """A labelled range of x shaded behind the curves (``Plot.x_bands``: a line's bins, a decade),
-    in x's unit, its label at the top."""
-
-    low: float
-    high: float
-    label: str = ""
-
-
-@dataclass(frozen=True)
-class Heatmap:
-    """A map over a plot's x and y (``Plot.heatmap``): a value in each cell of a grid (an eye's
-    samples, the conversions through each code estimate at each decision, the codes at each input),
-    drawn under the curves in the density colours beside its colour bar. ``x`` and ``y`` are the
-    cells' edges in the axes' units, one more than the cells (as ``calc.histogram2D`` gives them);
-    ``z`` a row of values for each row of cells (``z[j][i]`` the cell from ``y[j]`` to ``y[j + 1]``
-    and from ``x[i]`` to ``x[i + 1]``: a 2-D histogram's counts transposed), NaN where a cell holds
-    nothing (the paper shows)."""
-
-    x: list[float]
-    y: list[float]
-    z: list[list[float]]
-    label: str  # the colour bar's title, with its unit where it has one: "Conversions"
-    log: bool = False  # the colours by decade (counts over decades): a cell at or under 0 holds nothing
-
-    def __post_init__(self) -> None:
-        columns, rows = len(self.x) - 1, len(self.y) - 1
-        if columns < 1 or rows < 1 or len(self.z) != rows or any(len(row) != columns for row in self.z):
-            raise ValueError(
-                f"a heatmap on {len(self.x)} x and {len(self.y)} y edges holds {rows} rows of {columns} values, "
-                f"not {len(self.z)} rows of {sorted({len(row) for row in self.z})}"
-            )
-
-
-@dataclass
-class Plot:
-    """One figure, backend-neutral: each series' y over the shared x, drawn by the viewer (Plotly,
-    from its JSON, ``to_json``) or by ``flow.plot.render`` (matplotlib), each with what it marks,
-    shades or maps alike. A record's plots are its condition sweeps."""
-
-    name: str  # stable key, the same for every instance of a block
-    title: str
-    x_label: str  # with its unit: "Common mode (V)"
-    y_label: str
-    x: list[float]
-    series: dict[str, list[float]]  # label -> y at each x (NaN where the point failed)
-    x_log: bool = False
-    y_log: bool = False
-    # an extent the y axis spans at least, low and high in the series' own unit, padded as the data
-    # are (a share: 0 to 1, though every point lies near 1); None: the data's alone
-    y_range: tuple[float, float] | None = None
-    figure: str | None = None  # an SVG under build/ the viewer shows in place of the plot (x, series empty)
-    # step lines over x, each {"y": [...], "count": n}: how many records took it (the ADC's decision
-    # paths), drawn weighted by their counts beside or instead of the series
-    paths: list[dict[str, Any]] = field(default_factory=list)
-    # each axis's ticks where its values alone do not say (the viewer's paperLayout infers them
-    # otherwise: whole numbers tick at whole numbers, log axes at decades or 1, 2 and 5):
-    # "integer" (whole-number ticks, never an exponent), "code" (an output code or a code estimate:
-    # as "integer", whatever the values), "step" (a decision or stage index: 0 and at least every
-    # even step labelled, every step ticked) or "real" (continuous, though the values are whole)
-    x_ticks: str | None = None
-    y_ticks: str | None = None
-    # x is categories, not a quantity: x the indices 0, 1, 2, ... and these their names, the ticks
-    # (the viewer ticks each category by its name, angled where they would collide; x_ticks unused)
-    x_labels: list[str] | None = None
-    # y is categories (a map's rows: a rate, a signal): y the indices 0, 1, 2, ..., bottom first, and
-    # these their names, the ticks (a map's row j between the edges j - 0.5 and j + 0.5; y_ticks unused)
-    y_labels: list[str] | None = None
-    # the series are a histogram: each y the count (or share) in its bin, centred on its x and as
-    # wide as x's even step (an output code; a voltage's 25 µV), drawn as a step outline without
-    # markers or fill, so compared instances overlay
-    histogram: bool = False
-    # the legend's title, where the series are values of one quantity (the common modes)
-    legend_title: str | None = None
-    # labelled lines across the plot (``Marker``: at an x, a bandwidth or a tone; at a y, a floor)
-    # and labelled ranges of x shaded behind the curves (``Band``: a line's bins)
-    x_markers: list[Marker] = field(default_factory=list)
-    y_markers: list[Marker] = field(default_factory=list)
-    x_bands: list[Band] = field(default_factory=list)
-    # a map over x and y (``Heatmap``: an eye, a decision-path density), x and series empty or
-    # curves over it
-    heatmap: Heatmap | None = None
-
-    def to_json(self) -> dict[str, Any]:
-        """The spec as a record keeps it and the viewer reads it (``dataclasses.asdict``, NaN as it
-        is: the writers make it null), its y range, y categories, markers, bands and heatmap only
-        where it has any."""
-        spec = asdict(self)
-        for name in ("y_range", "y_labels", "x_markers", "y_markers", "x_bands", "heatmap"):
-            if not spec[name]:
-                del spec[name]
-        return spec
-
-    @classmethod
-    def from_json(cls, spec: Mapping[str, Any]) -> Plot:
-        """A spec from its JSON (``to_json``: a record's detail), its y range, markers, bands and
-        heatmap their types again (a null, where a point failed or a cell is empty, stays None; a missing
-        key its default)."""
-        given = dict(spec)
-        heatmap = given.pop("heatmap", None)
-        y_range = given.pop("y_range", None)
-        return cls(
-            **{name: value for name, value in given.items() if name not in ("x_markers", "y_markers", "x_bands")},
-            y_range=(float(y_range[0]), float(y_range[1])) if y_range else None,
-            x_markers=[Marker(**marker) for marker in given.get("x_markers", ())],
-            y_markers=[Marker(**marker) for marker in given.get("y_markers", ())],
-            x_bands=[Band(**band) for band in given.get("x_bands", ())],
-            heatmap=Heatmap(**heatmap) if heatmap else None,
-        )
 
 
 @dataclass

@@ -9,7 +9,6 @@ import math
 from datetime import UTC, datetime
 from pathlib import Path
 
-import matplotlib.pyplot as plt
 import numpy as np
 import pytest
 
@@ -17,8 +16,10 @@ import flow.analysis.plots as analysis_plots
 from flow import adc, plot
 from flow.adc.test_analysis import adc_timing_measurement
 from flow.analysis.io import read_analysis, write_analysis
-from flow.pipeline import MeasInfo, Plot
+from flow.pipeline import MeasInfo
 from flow.scans.scan_comp import _build_comp_params
+from flow.test_plot import core_sized
+from frida_core.plot import Plot
 
 from . import plots
 from .analysis import (
@@ -185,10 +186,10 @@ def campaign_curve(campaign: str, mode: str, vin_cm_v: float, center_v: float, c
 
 
 def canvas(figure: Plot, tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
-    """``figure`` renders on the analysis plots' canvas (4800 x 2700 at their resolution)."""
+    """``figure`` renders in the core's size."""
     monkeypatch.setattr(analysis_plots, "PLOT_PNGS", True)
     png = next(path for path in plot.render(figure, tmp_path / figure.name) if path.suffix == ".png")
-    assert plt.imread(png).shape[:2] == (2700, 4800)
+    assert core_sized(png)
 
 
 def test_the_campaigns_figures_keep_every_common_mode_and_coupling(tmp_path: Path, monkeypatch) -> None:
