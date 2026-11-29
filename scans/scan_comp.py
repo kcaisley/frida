@@ -20,8 +20,9 @@ import numpy as np
 from bitarray import bitarray
 from pyvisa.errors import VisaIOError
 
-from flow import adc, capdac, comp
+from flow import adc, capdac
 from flow.analysis import calc
+from flow.analysis.decision import AnalysisDecisions
 from flow.analysis.io import read_analysis, write_analysis
 from flow.analysis.types import MeasInfo, Wave
 from flow.scans.board import load_board_map
@@ -408,7 +409,7 @@ def scan(
     drift_checkpoint_curves: set[tuple[Any, ...]] = set()
     for path in sorted(run_dir.glob("*.h5")):
         measurement = read_analysis(path)
-        if not isinstance(measurement, comp.AnalysisDecisions):
+        if not isinstance(measurement, AnalysisDecisions):
             raise TypeError(f"comparator run directory contains {type(measurement).__name__}: {path}")
         stem = _comp_point_stem(measurement.param)
         if stem in existing_paths:
@@ -801,7 +802,7 @@ def scan(
                     readbacks[f"{field}_{quantity}"] = value
 
             h5_path = run_dir / f"{next_file_index:05d}_{point_stem}.h5"
-            measurement = comp.AnalysisDecisions(
+            measurement = AnalysisDecisions(
                 group=scan_params.board_id,
                 index=scan_params.observed_adc,
                 dut=scan_params.tb.params.comp,
