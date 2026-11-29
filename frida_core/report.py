@@ -153,7 +153,7 @@ def page_css() -> str:
         # a step's wide part: under its tables and figures across both columns, fitted to the page's
         # width, or at its own size behind a scroll bar while its box is ticked
         ".row > .wide { grid-column: 1 / -1; overflow-x: auto; position: static; }\n"
-        ".row > .wide:has(.full:checked) svg[viewBox] { max-width: none; width: auto; }\n"
+        ".row > .wide:has(.full:checked) :is(svg[viewBox], img) { max-width: none; width: auto; }\n"
         # what picks a part of a drawing (a table's row, a listing's line), a listing's colours, the page on paper
         + pick.css()
         + code.css()
@@ -177,7 +177,9 @@ def print_css() -> str:
         ".row > :first-child { position: static; overflow: visible; }\n"
         "h1, h2 { break-after: avoid; }\n"
         "table, svg, pre, img, picture { break-inside: avoid; }\n"
-        "input, .wide > label { display: none; }\n"
+        "input, .wide > label, .views fieldset { display: none; }\n"
+        # a table wider than its column breaks its words there: nothing scrolls on a sheet
+        "th, td, th.n, td.n { white-space: normal; overflow-wrap: anywhere; }\n"
         "pre { overflow: visible; white-space: pre-wrap; }\n"
         "}\n"
     )
