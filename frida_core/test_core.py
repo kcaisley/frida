@@ -501,13 +501,31 @@ def test_a_layer_file_is_restyled_and_otherwise_kept() -> None:
         + block("Metal1.pin", "8/2@1")
         + block("NWell", "31/0")
         + block("Other", "99/0")
+        + block("Metal2.drawing", "10/0", fill="C21")
+        + block("Via1.drawing", "19/0", fill="I9")
+        + block("Cont.drawing", "6/0", fill="I9")
         + "</layer-properties>\n"
     )
-    styled = lyp.restyled(text, {"M1": (8, 0), "NW": (31, 0)})
-    assert styled.startswith(head) and styled.count("<properties>") == 4 and "<name>Metal1.pin</name>" in styled
+    layers = {"M1": (8, 0), "NW": (31, 0), "M2": (10, 0), "V1": (19, 0), "CO": (6, 0)}
+    styled = lyp.restyled(text, layers)
+    assert styled.startswith(head) and styled.count("<properties>") == 7 and "<name>Metal1.pin</name>" in styled
     blue, brown, grey = (c.lower() for c in (Hue.BLUE.shade(3), Hue.BROWN.shade(3), palette.quiet(Scheme.LIGHT)))
     blocks = re.findall(r"<properties>.*?</properties>", styled, flags=re.DOTALL)
-    assert f"<fill-color>{blue}</fill-color>" in blocks[0] and "<dither-pattern>I0</dither-pattern>" in blocks[0]
+    # a metal in its colour and the file's own pattern: its hatch lets the metals under it show
+    assert f"<fill-color>{blue}</fill-color>" in blocks[0] and "<dither-pattern>I5</dither-pattern>" in blocks[0]
+    assert (
+        f"<fill-color>{Hue.PURPLE.shade(3).lower()}</fill-color>" in blocks[4]
+        and "<dither-pattern>C21</dither-pattern>" in blocks[4]
+    )
+    # a via solid in the darkest shade of the metal above it, which it shows on; a contact dark
+    assert (
+        f"<fill-color>{Hue.PURPLE.shade(5).lower()}</fill-color>" in blocks[5]
+        and "<dither-pattern>I0</dither-pattern>" in blocks[5]
+    )
+    assert (
+        f"<fill-color>{palette.fill(Hue.DARK, Scheme.LIGHT).lower()}</fill-color>" in blocks[6]
+        and "<dither-pattern>I0</dither-pattern>" in blocks[6]
+    )
     assert (
         f"<frame-color>{blue}</frame-color>" in blocks[1] and "<dither-pattern>I1</dither-pattern>" in blocks[1]
     )  # its pins outlined
@@ -515,4 +533,4 @@ def test_a_layer_file_is_restyled_and_otherwise_kept() -> None:
         f"<fill-color>{brown}</fill-color>" in blocks[2] and "<dither-pattern>I1</dither-pattern>" in blocks[2]
     )  # a well hollow
     assert f"<fill-color>{grey}</fill-color>" in blocks[3]
-    assert lyp.restyled(styled, {"M1": (8, 0), "NW": (31, 0)}) == styled  # restyling again changes nothing
+    assert lyp.restyled(styled, layers) == styled  # restyling again changes nothing
