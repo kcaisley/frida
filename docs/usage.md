@@ -266,7 +266,7 @@ print(status("juno", setup="/eda/local/scripts/cadence_2024-25.sh"))
 
 This shows CPU topology/load, memory, busy processes, and the issued/in-use counts for `Virtuoso_Multi_mode_Simulation` and `Spectre_XPS`. Pass `license_features=(...)` to inspect different FlexNet features. These are shared license pools, not reservations. The server comes from the worker environment's `CDS_LIC_FILE` or `LM_LICENSE_FILE`, or an explicit `license_server` override. Review other users' load and the runner's multicore license needs before launching; the tool does not allocate resources.
 
-After committing the source and submodule changes, launch the circuit simulator's runs of single designs:
+After committing the source and the kit's changes, launch the circuit simulator's runs of single designs:
 
 ```python
 from flow.circuit.remote import launch
@@ -296,7 +296,7 @@ Without `watch=True`, this checks once and copies if finished. Transport failure
 
 ## Environment setup
 
-Clone with submodules, create the environment, and run the software checks:
+Clone with submodules (the libraries under `libs/`), create the environment, and run the software checks. The kits are repositories of their own, cloned side by side into a `pdk` folder beside the checkout (`../pdk/<kit>`, which the links in `pdk/` point to); a kit that is not there is not installed:
 
 ```bash
 git clone --recursive git@github.com:kcaisley/frida.git

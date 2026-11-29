@@ -12,7 +12,7 @@ generic layers, read at run time from the kit, nothing of it written here).
 
 ``name=CELL`` renders cell CELL into ``OUT_DIR/name.png``; ``name=`` (no cell) the top cell.
 ``LAYOUT3D`` names the 3-D page's folder (default /local/kcaisley/tools/layout3d). Run it from a
-checkout whose PDK submodules hold the kit.
+checkout whose pdk/ links reach the kit.
 """
 
 from __future__ import annotations

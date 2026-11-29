@@ -1,15 +1,3 @@
-[submodule "pdk/tsmc65"]
-	path = pdk/tsmc65
-	url = git@github.com:kcaisley/tsmc65.git
-[submodule "pdk/tower180"]
-	path = pdk/tower180
-	url = git@github.com:kcaisley/tower180.git
-[submodule "pdk/tsmc28"]
-	path = pdk/tsmc28
-	url = git@github.com:kcaisley/tsmc28.git
-[submodule "pdk/ihp130"]
-	path = pdk/ihp130
-	url = git@github.com:kcaisley/ihp130.git
 [submodule "libs/Hdl21"]
 	path = libs/Hdl21
 	url = git@github.com:kcaisley/Hdl21.git
@@ -29,15 +17,3 @@
 [submodule "libs/ADC-survey"]
 	path = libs/ADC-survey
 	url = https://github.com/bmurmann/ADC-survey.git
-[submodule "pdk/lf150"]
-	path = pdk/lf150
-	url = git@github.com:kcaisley/lf150.git
-[submodule "pdk/tpsc65"]
-	path = pdk/tpsc65
-	url = git@github.com:kcaisley/tower65.git
-[submodule "pdk/sky130"]
-	path = pdk/sky130
-	url = git@github.com:kcaisley/sky130.git
-[submodule "pdk/gf180"]
-	path = pdk/gf180
-	url = git@github.com:kcaisley/gf180.git

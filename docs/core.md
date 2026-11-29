@@ -65,4 +65,4 @@ The core has its own `pyproject.toml` (`frida_core/pyproject.toml`, the distribu
 frida-core @ https://github.com/kcaisley/frida/archive/<commit>.zip#subdirectory=frida_core
 ```
 
-An archive carries no submodules, so no kit is fetched.
+The repository holds no kit (`pdk/<kit>` are links to repositories beside it), so none is fetched.

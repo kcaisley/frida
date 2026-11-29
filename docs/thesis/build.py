@@ -117,7 +117,7 @@ def layout_sources() -> list[tuple[Path, tuple[str, ...], tuple[str, ...]]]:
 
 def layout_renders() -> None:
     """The layouts in the viewer's style (drawings/render_layout.py, render_layout3d.py), where
-    their GDS and the kit's layer map are present (the main checkout with the PDK submodules);
+    their GDS and the kit's layer map are present (a checkout whose pdk/ links reach the kits);
     kept once made."""
     root = figures.build_dir().parent
     for gds, flat, iso in layout_sources():
