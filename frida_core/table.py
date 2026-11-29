@@ -64,27 +64,30 @@ class Table:
         ]
         return "\n".join(lines)
 
-    def markdown(self) -> str:
-        """The table as a Markdown pipe table, numbers to the right."""
+    def markdown(self, hide: Collection[str] = ()) -> str:
+        """The table as a Markdown pipe table, numbers to the right; without the columns ``hide``."""
 
         def cell(value: Any) -> str:
             return shown(value).replace("|", "\\|").replace("\n", " ")
 
-        head = "| " + " | ".join(self.columns) + " |"
-        rule = "|" + "|".join("---:" if self.numeric(column) else "---" for column in self.columns) + "|"
-        body = ["| " + " | ".join(cell(row.get(column)) for column in self.columns) + " |" for row in self.rows]
+        columns = [column for column in self.columns if column not in hide]
+        head = "| " + " | ".join(columns) + " |"
+        rule = "|" + "|".join("---:" if self.numeric(column) else "---" for column in columns) + "|"
+        body = ["| " + " | ".join(cell(row.get(column)) for column in columns) + " |" for row in self.rows]
         return "\n".join([head, rule, *body])
 
-    def html(self, picks: Collection[str] = ()) -> str:
-        """The table as HTML: numbers to the right, a ``pass`` cell classed by what it says. A row
-        whose ``link`` value is one of ``picks`` (what the drawing beside it marks) can be picked:
-        under the pointer, clicked or reached by the Tab key, it lights its marks
-        (``frida_core.pick``)."""
-        head = "".join(f"<th>{escape(column)}</th>" for column in self.columns)
+    def html(self, picks: Collection[str] = (), hide: Collection[str] = ()) -> str:
+        """The table as HTML: numbers to the right, a ``pass`` cell classed by what it says. Without
+        the columns ``hide``; where ``pass`` is hidden, a row that did not pass is classed instead
+        (``fail``, or ``held`` for another verdict: waived), so its text is coloured. A row whose
+        ``link`` value is one of ``picks`` (what the drawing beside it marks) can be picked: under
+        the pointer, clicked or reached by the Tab key, it lights its marks (``frida_core.pick``)."""
+        columns = [column for column in self.columns if column not in hide]
+        head = "".join(f"<th>{escape(column)}</th>" for column in columns)
         body = []
         for row in self.rows:
             cells = []
-            for column in self.columns:
+            for column in columns:
                 value = row.get(column)
                 classes = []
                 if self.numeric(column):
@@ -93,9 +96,16 @@ class Table:
                     classes.append("pass" if value is True else "fail" if value is False else "held")
                 attribute = f' class="{" ".join(classes)}"' if classes else ""
                 cells.append(f"<td{attribute}>{escape(shown(value))}</td>")
+            marks = []
+            verdict = row.get("pass") if "pass" in hide and "pass" in self.columns else True
+            if verdict is not True and verdict is not None:
+                marks.append("fail" if verdict is False else "held")
             key = str(row.get(self.link)) if self.link and row.get(self.link) is not None else None
-            picked = f' class="pick pick-{pick.name(key)}" tabindex="0"' if key is not None and key in picks else ""
-            body.append(f"<tr{picked}>" + "".join(cells) + "</tr>")
+            if key is not None and key in picks:
+                marks += ["pick", f"pick-{pick.name(key)}"]
+            attributes = f' class="{" ".join(marks)}"' if marks else ""
+            attributes += ' tabindex="0"' if "pick" in marks else ""
+            body.append(f"<tr{attributes}>" + "".join(cells) + "</tr>")
         return f"<table><thead><tr>{head}</tr></thead><tbody>{''.join(body)}</tbody></table>"
 
     def csv(self) -> str:

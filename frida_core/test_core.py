@@ -395,6 +395,11 @@ def test_a_table_is_the_same_rows_in_every_form() -> None:
     assert table.text().splitlines()[0] == "DRC"
     waived = Table.of([{"rule": "LU.b", "pass": "waived"}])
     assert '<td class="held">waived</td>' in waived.html() and waived.failed() == 0
+    # without its verdict's column (a report's summary tells how a step ended): the row itself classed
+    bare = table.html(hide=("pass",))
+    assert "<th>pass</th>" not in bare and "False" not in bare and bare.count("<td") == 4
+    assert bare.count('<tr class="fail">') == 1 and '<tr class="held">' in waived.html(hide=("pass",))
+    assert table.markdown(hide=("pass",)).splitlines()[:2] == ["| rule | violations |", "|---|---:|"]
 
 
 # ---------------------------------------------------------------- layout drawings
@@ -572,8 +577,8 @@ def test_a_report_is_one_page_that_needs_nothing_else_and_markdown_beside_it(tmp
 def test_a_step_lays_a_wide_part_under_its_row_and_one_with_nothing_has_no_section(tmp_path: Path) -> None:
     """A step's wide part spans both columns under its tables and figures (a box sets it to its own
     size); a listing in a known language is told apart and picks the step's drawings' parts; a step
-    with nothing to show is a line of the summary alone. The columns are fixed: tables 30rem,
-    figures 40rem."""
+    with nothing to show is a line of the summary alone. The columns stand 44 to 52, and the page
+    prints on an A4 sheet on its side."""
     schematic = Drawing(
         "schematic", "the schematic", '<svg class="schematic" viewBox="0 0 9 9"></svg>', "<svg/>", ("mn",)
     )
@@ -588,7 +593,8 @@ def test_a_step_lays_a_wide_part_under_its_row_and_one_with_nothing_has_no_secti
     )
     idle = Step("presim", Status.NOT_RUN, "not run in this run")
     page = report.html(Report("amp", "", [netlist, idle]))
-    assert "minmax(0, 30rem) minmax(0, 40rem)" in page and ".row svg.plot { width: 100%;" in page
+    assert "minmax(0, 44fr) minmax(0, 52fr)" in page and ".row svg.plot { width: 100%;" in page
+    assert "@page { size: A4 landscape;" in page and "@media print" in page  # the page on paper
     assert (
         '<div class="wide"><label><input type="checkbox" class="full"> full size</label><svg class="schematic"' in page
     )

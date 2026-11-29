@@ -21,6 +21,15 @@ if TYPE_CHECKING:
     from matplotlib import RcParams
 
 
+def page_figure() -> tuple[float, float, float]:
+    """A figure's box on a page, in CSS pixels: every plot, layout and drawing is this wide (640:
+    40rem at a browser's 16 px, where a plot's text is the page's own size), one plot this high
+    (440), a layout or a drawing no higher than the third (560: a tall one is drawn smaller inside
+    the box, not taller than the page's other figures). A report's figures' column is this wide
+    (``frida_core.report``); a step's wide part alone spans the page."""
+    return (640.0, 440.0, 560.0)
+
+
 def figure_inches() -> tuple[float, float]:
     """One plot's size in print: a column of a two-column paper."""
     return (3.3, 2.5)

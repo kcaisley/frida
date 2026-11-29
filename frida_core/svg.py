@@ -23,6 +23,7 @@ from html import escape
 from frida_core import axes, palette
 from frida_core.axes import Axis, Corner, Scale
 from frida_core.plot import Figure, Heatmap, Plot, Points
+from frida_core.style import page_figure
 
 
 def css() -> str:
@@ -557,7 +558,7 @@ def svg(spec: Plot | Figure, *, standalone: bool = True, ident: str | None = Non
     once). ``standalone``: with the palette and the plots' rules inside it, for a file opened alone
     or a Markdown viewer; without, for a page that carries them once. ``ident`` names its parts
     within a page where two plots there share a name (a step's before and after layout)."""
-    width = 640.0
+    width = page_figure()[0]
     ident = ident or spec.name
     if isinstance(spec, Plot):
         x, y = axes.x_axis(spec), axes.y_axis(spec)

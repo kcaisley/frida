@@ -124,41 +124,67 @@ def summary(report: Report) -> Table:
 
 
 def page_css() -> str:
-    """The page's own rules: a centred column of two parts, the tables' at the left 30rem wide and
-    the figures' at the right 40rem (a plot's own size: its text the page's); one column under
-    60em, tables first. Every table is its column's width (one too wide for it scrolls inside it),
-    every plot its column's width from the same left edge, a layout at most 32rem high. A step's
-    wide part lies under both across the page."""
+    """The page's own rules: a centred column at most 99rem wide of two parts, the tables' at the
+    left and the figures' at the right in the share 44 to 52 (44rem and 52rem at the page's full
+    width; both narrower alike in a narrower window); one column under 60em, tables first. Every
+    table is its column's width (one too wide for it scrolls inside it); every plot and layout is
+    the figures' column's width from one left edge (each drawn in one box, ``style.page_figure``).
+    A step's wide part lies under both across the page."""
     return (
-        "body { max-width: 73rem; margin: 0 auto; padding: 0 1rem 2rem; }\n"
+        "body { max-width: 99rem; margin: 0 auto; padding: 0 1rem 2rem; }\n"
         "img, svg { max-width: 100%; height: auto; }\n"
         "table { border-collapse: collapse; } th, td { border: 1px solid CanvasText; padding: .2em .5em; text-align: left; }\n"
         "th.n, td.n { text-align: right; white-space: nowrap; }\n"
-        "td.pass { color: var(--s3); } td.fail { color: var(--s2); } td.held { color: var(--s4); }\n"
+        "td.pass { color: var(--s3); } td.fail, tr.fail td { color: var(--s2); } td.held, tr.held td { color: var(--s4); }\n"
         ".summary td:nth-child(2) { white-space: nowrap; }\n"
         "pre { overflow-x: auto; margin: 0; }\n"
         # an image drawn for a white page keeps one on a dark page
         "img.paper { background: #fff; }\n"
-        ".row { display: grid; grid-template-columns: minmax(0, 30rem) minmax(0, 40rem); gap: 1em 3rem; align-items: start; }\n"
+        ".row { display: grid; grid-template-columns: minmax(0, 44fr) minmax(0, 52fr); gap: 1em 3rem; align-items: start; }\n"
         "@media (max-width: 60em) { .row { grid-template-columns: minmax(0, 1fr); } }\n"
         ".row > :first-child { position: sticky; top: 1em; overflow-x: auto; }\n"
         ".row > :first-child table { width: 100%; } .row table + table { margin-top: 1em; }\n"
         ".row svg[viewBox] { display: block; }\n"
         ".row svg.plot { width: 100%; height: auto; }\n"
-        ".row svg.layout { width: auto; max-width: 100%; max-height: 32rem; }\n"
+        ".row svg.layout { width: 100%; height: auto; }\n"
         ".row > div > * + * { margin-top: 1em; }\n"
         # a step's wide part: under its tables and figures across both columns, fitted to the page's
         # width, or at its own size behind a scroll bar while its box is ticked
         ".row > .wide { grid-column: 1 / -1; overflow-x: auto; position: static; }\n"
-        ".row > .wide:has(.full:checked) svg[viewBox] { max-width: none; width: auto; }\n" + pick.css() + code.css()
-        # what picks a part of a drawing (a table's row, a listing's line), and a listing's colours
+        ".row > .wide:has(.full:checked) svg[viewBox] { max-width: none; width: auto; }\n"
+        # what picks a part of a drawing (a table's row, a listing's line), a listing's colours, the page on paper
+        + pick.css()
+        + code.css()
+        + print_css()
+    )
+
+
+def print_css() -> str:
+    """The page on paper (a browser's Print, to a printer or a PDF): an A4 sheet on its side, the
+    page's 99rem its width inside 10 mm margins (the root's text 10.5 px: 8 pt, a printed figure's
+    own), so the two columns print as they stand on a screen; always the light scheme; a table, a
+    figure and a listing kept whole on a sheet, a heading with what follows it; the boxes that
+    switch layers and views left out."""
+    return (
+        "@page { size: A4 landscape; margin: 10mm; }\n"
+        "@media print {\n"
+        ":root { font-size: 10.5px; color-scheme: light; }\n"
+        "body { max-width: none; padding: 0; }\n"
+        # the two columns whatever width a browser first lays a sheet out at
+        ".row { grid-template-columns: minmax(0, 44fr) minmax(0, 52fr); }\n"
+        ".row > :first-child { position: static; overflow: visible; }\n"
+        "h2, hr { break-after: avoid; }\n"
+        "table, svg, pre, img, picture { break-inside: avoid; }\n"
+        "input, .wide > label { display: none; }\n"
+        "pre { overflow: visible; white-space: pre-wrap; }\n"
+        "}\n"
     )
 
 
 def _table_html(table: Table, picks: Collection[str] = ()) -> str:
     """A table as HTML, its numeric columns' headers to the right as their cells; its rows that
     name one of ``picks`` (what the step's drawings mark) can be picked."""
-    text = table.html(picks)
+    text = table.html(picks, hide=("pass",))  # a check's verdict is the summary's to tell: a failed row is coloured
     for column in table.columns:
         if table.numeric(column):
             text = text.replace(f"<th>{escape(column)}</th>", f'<th class="n">{escape(column)}</th>', 1)
@@ -248,7 +274,7 @@ def markdown(report: Report, folder: Path, *, pdf: bool = False) -> str:
             continue
         lines += ["---", "", f"## {step.name}", "", '<div class="row">', "<div>", ""]
         for table in step.tables:
-            lines += [table.markdown(), ""]
+            lines += [table.markdown(hide=("pass",)), ""]
         lines += ["</div>"]
         if step.shown or step.wide:
             lines += ["<div>", ""]

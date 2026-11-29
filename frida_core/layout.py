@@ -21,7 +21,7 @@ from html import escape
 from pathlib import Path
 from typing import Any
 
-from frida_core import palette, pick
+from frida_core import palette, pick, style
 from frida_core.palette import LayerGroup
 
 Ring = list[tuple[float, float]]
@@ -264,6 +264,19 @@ def _named(keys: Sequence[str], x: float, y: float) -> str:
     )
 
 
+def _fitted(wide: float, tall: float, pad: float) -> tuple[float, float, float]:
+    """A drawing's scale, its box's height and its inset from the left in the page's figure box
+    (``style.page_figure``): as wide as the box, or, where that would stand higher than the box's
+    limit, as high as the limit and centred."""
+    width, _, limit = style.page_figure()
+    scale = (width - 2 * pad) / wide
+    height = tall * scale + 2 * pad + 26
+    if height <= limit:
+        return scale, height, 0.0
+    scale = (limit - 2 * pad - 26) / tall
+    return scale, limit, (width - 2 * pad - wide * scale) / 2
+
+
 def top(
     geometry: Geometry,
     *,
@@ -272,7 +285,7 @@ def top(
     standalone: bool = True,
     hidden: Sequence[str] = (),
 ) -> str:
-    """The layout from above, 640 wide: each layer's shapes in drawing order, the boundary dashed,
+    """The layout from above in the page's figure box (640 wide, at most 560 high): each layer's shapes in drawing order, the boundary dashed,
     each label a dot with its text (its note beside it under the pointer), each mark's outline with
     its rule over a drawing ``faded`` for it. ``hidden``: layers left out (the implants)."""
     keys = [key for key in geometry.ordered() if key not in hidden and palette.layer(key).visible]
@@ -282,11 +295,10 @@ def top(
     left, right = min([x0, *(x for x, _ in points)]), max([x1, *(x for x, _ in points)])
     low, high = min([y0, *(y for _, y in points)]), max([y1, *(y for _, y in points)])
     pad = 14.0
-    scale = (640 - 2 * pad) / (right - left)
-    height = (high - low) * scale + 2 * pad + 26
+    scale, height, inset = _fitted(right - left, high - low, pad)
 
     def at(x: float, y: float) -> tuple[float, float]:
-        return (pad + (x - left) * scale, pad + (high - y) * scale)
+        return (pad + inset + (x - left) * scale, pad + (high - y) * scale)
 
     groups = []
     for key in keys:
@@ -362,7 +374,7 @@ def solid(
     stretch: float = 1.0,
     standalone: bool = True,
 ) -> str:
-    """The layout as solids, 640 wide, seen from ``azimuth`` degrees around it and ``elevation``
+    """The layout as solids in the page's figure box, seen from ``azimuth`` degrees around it and ``elevation``
     above (orthographic): each layer's shapes extruded between its ``heights`` (in the geometry's
     unit, times ``stretch`` where a stack is thin beside its extent: a board's), the walls that face
     the viewer and the tops drawn far to near, layer by layer from the lowest."""
@@ -412,11 +424,10 @@ def solid(
     left, right = min(p[0] for p in every), max(p[0] for p in every)
     up, down = min(p[1] for p in every), max(p[1] for p in every)
     pad = 14.0
-    scale = (640 - 2 * pad) / (right - left)
-    height = (down - up) * scale + 2 * pad + 26
+    scale, height, inset = _fitted(right - left, down - up, pad)
 
     def at(point: tuple[float, float, float]) -> tuple[float, float]:
-        return (pad + (point[0] - left) * scale, pad + (point[1] - up) * scale)
+        return (pad + inset + (point[0] - left) * scale, pad + (point[1] - up) * scale)
 
     lit = f"{_light(0.0, 0.0, 1.0) * 100:.0f}%"
     groups = []
