@@ -17,7 +17,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 sys.path.insert(0, str(ROOT))  # run with plain python3 from the repository root
 
-from flow.util.mos_models import polarity
+from flow.circuit.mos_models import polarity
 from flow.visual.schematic_hdl import ANALOG_SKIN, tcl_to_digital_svg, verilog_to_analog_svg
 
 DIAGRAMS = ("preamp", "adc_digital", "adc_top", "daq_core", "frida_core_1adc", "spi_diagram")

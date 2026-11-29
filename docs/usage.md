@@ -2,7 +2,7 @@
 
 ADC capacitor stages, comparator decisions, and output codes follow the [project-wide ADC convention](adc_conventions.md): C0 is the largest and first capacitor, B0..B16 are chronological decisions, and DOUT is the 12-bit result formed from all 17 decisions.
 
-`python -m flow` is the one entry point; bare, it prints its usage, its steps and the blocks it runs. A block on the [pipeline](pipeline.md) (the comparator, the sampling switch, the capacitive DAC, the ADC, the OTA, the latch, the follower, the delay line and ring oscillator, and the charge-sensitive amplifier) is run one run at a time through its steps, `python -m flow --block B --run R [--from STEP] [--to STEP]` ([Running a block](pipeline.md#running-a-block)): `--run` names a run of the block's `runs.py` (a `@single` design, a `@grid`, or an `@optimize`, whose study the optimizer runs), `python -m flow --block comp --run topologies --to results` characterizes one of the comparator's grids (each design laid out, signed off, extracted and simulated again: its record's metrics post-layout), and the same for `samp`, `capdac` and `adc`; `--to presim`, then `--from results --to results`, records the pre-layout simulation alone. Each step is one tool, configured in its own Python files (the block's, the kit's), and what a run runs in and on (its PDKs, workers, budget) in its `runs.py`, not by flags of the CLI. Tab completes it in bash once `eval "$(python -m flow --completion)"` has run (workspace.sh does): the flags, the blocks after `--block`, a block's runs after `--run`, the steps after `--from` and `--to`. The viewer keeps its own command (`python -m flow web.serve`). The blocks not yet on the pipeline wait for their port: their `targets.py` are no longer run by the CLI. Physical scans keep their own runner (`python -m flow.scans.<scan>`), their figures `python -m flow.analysis.figures <block> <captures>`, and the file tools (`flow.util.netlist`, `flow.visual.schematic`, ...) are Python functions.
+`python -m flow` is the one entry point; bare, it prints its usage, its steps and the blocks it runs. A block on the [pipeline](pipeline.md) (the comparator, the sampling switch, the capacitive DAC, the ADC, the OTA, the latch, the follower, the delay line and ring oscillator, and the charge-sensitive amplifier) is run one run at a time through its steps, `python -m flow --block B --run R [--from STEP] [--to STEP]` ([Running a block](pipeline.md#running-a-block)): `--run` names a run of the block's `runs.py` (a `@single` design, a `@grid`, or an `@optimize`, whose study the optimizer runs), `python -m flow --block comp --run topologies --to results` characterizes one of the comparator's grids (each design laid out, signed off, extracted and simulated again: its record's metrics post-layout), and the same for `samp`, `capdac` and `adc`; `--to presim`, then `--from results --to results`, records the pre-layout simulation alone. Each step is one tool, configured in its own Python files (the block's, the kit's), and what a run runs in and on (its PDKs, workers, budget) in its `runs.py`, not by flags of the CLI. Tab completes it in bash once `eval "$(python -m flow --completion)"` has run (workspace.sh does): the flags, the blocks after `--block`, a block's runs after `--run`, the steps after `--from` and `--to`. The viewer keeps its own command (`python -m flow web.serve`). The blocks not yet on the pipeline wait for their port: their `targets.py` are no longer run by the CLI. Physical scans keep their own runner (`python -m flow.scans.<scan>`), their figures `python -m flow.analysis.figures <block> <captures>`, and the file tools (`flow.circuit.netlist`, `flow.visual.schematic`, ...) are Python functions.
 
 There is no installed `flow` executable or separate build-system orchestration layer. Run commands from the repository root through `uv`, for example:
 
@@ -106,11 +106,11 @@ The PDK packages give each simulator what it reads: `Install.simulation_includes
 
 ## Netlist conversion
 
-Netlist utilities are functions of `flow.util.netlist`:
+Netlist utilities are functions of `flow.circuit.netlist`:
 
 ```python
 from pathlib import Path
-from flow.util.netlist import cdl_to_sp, clean_cdl, oa_to_cdl
+from flow.circuit.netlist import cdl_to_sp, clean_cdl, oa_to_cdl
 
 oa_to_cdl("frida", "core", Path("build/netlist"), cdslib=Path("cadence/cds.lib"))
 cdl_to_sp(Path("design/spice/core.cdl"), Path("build/netlist/core.sp"))
@@ -170,7 +170,7 @@ module sampdriver (
         ...
 ```
 
-A module has supply ports when it instantiates cells or macros (the `OPENROAD_*` wrappers, `comp`, `sampswitch`, the ADC macro and the blocks holding them, the pad rings); pure RTL such as `compmux` has none, as its synthesized cells take the PDN's connections. The wrappers' and the models' `VDD`/`VSS` reach no cell model (the standard cells' Verilog has none) and are waived as unused. A SPICE subcircuit takes its supplies last, so `flow.util.netlist` orders a hardened netlist's pins as the RTL's with the guarded ports after the signals. Every design whose files use the define is elaborated twice, without it and with it (`<design>+USE_POWER_PINS`).
+A module has supply ports when it instantiates cells or macros (the `OPENROAD_*` wrappers, `comp`, `sampswitch`, the ADC macro and the blocks holding them, the pad rings); pure RTL such as `compmux` has none, as its synthesized cells take the PDN's connections. The wrappers' and the models' `VDD`/`VSS` reach no cell model (the standard cells' Verilog has none) and are waived as unused. A SPICE subcircuit takes its supplies last, so `flow.circuit.netlist` orders a hardened netlist's pins as the RTL's with the guarded ports after the signals. Every design whose files use the define is elaborated twice, without it and with it (`<design>+USE_POWER_PINS`).
 
 Yosys and OpenROAD run directly for synthesis and physical implementation. Each PDK's OpenROAD setup is in `pdk/<pdk>/openroad/`; the TSMC65 flow notes are in the private `pdk/tsmc65/docs/openroad.md`.
 
