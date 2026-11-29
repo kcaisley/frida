@@ -20,7 +20,9 @@ between rows, outputs extended to a flag on the right.
 
 Symbols, supplies, port flags and the font come from the netlistsvg analog skin
 (``docs/images/netlistsvg/circuitikz_analog.svg``), so these images match the netlistsvg
-ones from ``flow/util/hdl2image.py``; netlistsvg's own layout is not used.
+ones from ``flow/util/hdl2image.py``; netlistsvg's own layout is not used. The text is the plots':
+the reader's serif on a page (no font in the SVG), Latin Modern Roman in a PDF made with the
+skins' ``fonts.conf``.
 """
 
 from __future__ import annotations
@@ -32,13 +34,36 @@ from collections import defaultdict
 from pathlib import Path
 
 from flow.util.mos_models import polarity
+from frida_core import palette
 
 SUPPLY = {"vdd": "vdd", "vss": "vss"}
 SKIN = Path(__file__).resolve().parents[2] / "docs/images/netlistsvg/circuitikz_analog.svg"
 DEV_W, DEV_H, SLOT, STAGE_GAP, SUB_GAP, TRACK = 80, 64, 190, 160, 0, 12
 GAP = 4  # half the break in a wire where another net's trunk crosses it
-CHAR_W = 5.3  # the skin's 10 px monospace font
 _SVG_NS, _SKIN_NS = "http://www.w3.org/2000/svg", "https://github.com/nturley/netlistsvg"
+
+
+def _text_width(text: str, size: float = 10.0) -> float:
+    """The room ``text`` needs in the skin's serif at ``size`` px: each character at the widest it
+    is in the faces the text is set in (DejaVu Serif on a page here, Latin Modern Roman in print,
+    upright or italic), by class, so a label never takes more than it was given."""
+
+    def em(char: str) -> float:
+        if char in "'j,.il:;|":
+            return 0.34
+        if char in "- ft[]I!()":
+            return 0.41
+        if char in 'r/sJz"\\*`?':
+            return 0.54
+        if char in "cxvyeaokbdgpqhnu0123456789µ${}":
+            return 0.65
+        if char in "LPSFZTEBAVXYRCK_·":
+            return 0.78
+        if char in "GDOQUHNw#+<=>^~×":
+            return 0.88
+        return 1.03  # m, M, W, %, @, & and any other
+
+    return size * sum(em(char) for char in text)
 
 
 class Skin:
@@ -506,12 +531,15 @@ def render_cells(netlist: Path, out: Path) -> bool:
 
     skin, gate_skin = Skin(SKIN), Skin(GATE_SKIN)
     depth = max(len(path) for _s, path, *_ in rows)
-    x_in = 20 + 8 * max(len(row[0]) for row in rows)
-    # a gate's pitch: its drive's label (over it, from 20 in) clear of the next gate's, 7 a character
-    pitch = max(GATE_PITCH, 30 + 7 * max(len(gate["size"]) for _s, path, *_ in rows for gate in path or [{"size": ""}]))
+    x_in = 20 + max(_text_width(row[0]) for row in rows)
+    # a gate's pitch: its drive's label (over it, from 20 in) clear of the next gate's
+    pitch = max(
+        GATE_PITCH,
+        30 + max(_text_width(gate["size"]) for _s, path, *_ in rows for gate in path or [{"size": ""}]),
+    )
     x_cap = x_in + 40 + 30 + depth * pitch + 40
     x_bus = x_cap + CAP_W
-    column = x_bus + 120 + 8 * max(len(top) for top in tops)
+    column = x_bus + 120 + max(_text_width(top) for top in tops)
     svg: list[str] = []
     buses: dict[str, list[float]] = defaultdict(list)
     bottom = 0.0
@@ -614,6 +642,8 @@ def _render_boxes(netlist: Path, out: Path) -> None:
     box_w, box_h, gap, row_h = 120, 34, 30, 60
     width = 40 + max(len(ks) for ks in rows.values()) * (box_w + gap) + 120
     height = 40 + len(rows) * row_h
+    # a cell's kind under its name in the guides' grey, the nets a row shares in the palette's blue
+    guide, shared_ink = palette.guide(palette.Scheme.LIGHT), palette.edge(palette.Hue.BLUE, palette.Scheme.LIGHT)
     svg = []
     for r, ks in enumerate(rows.values()):
         y = 30 + r * row_h
@@ -628,16 +658,16 @@ def _render_boxes(netlist: Path, out: Path) -> None:
                 f'<text x="{x + box_w / 2}" y="{y + 14}" text-anchor="middle" font-size="10">{name.split("@")[-1] if name.lower().startswith("cap@") else name.split("@")[0]}</text>'
             )
             svg.append(
-                f'<text x="{x + box_w / 2}" y="{y + 27}" text-anchor="middle" font-size="10" fill="#555">{kind}</text>'
+                f'<text x="{x + box_w / 2}" y="{y + 27}" text-anchor="middle" font-size="10" fill="{guide}">{kind}</text>'
             )
         if shared:
             x = 20 + len(ks) * (box_w + gap)
             svg.append(
-                f'<text x="{x}" y="{y + box_h / 2 + 4}" font-size="10" fill="#1f5fa8">{", ".join(shared)}</text>'
+                f'<text x="{x}" y="{y + box_h / 2 + 4}" font-size="10" fill="{shared_ink}">{", ".join(shared)}</text>'
             )
     out.write_text(
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" '
-        f'font-family="sans-serif">' + "".join(svg).replace("<text", '<text fill="#000"', 0) + "</svg>"
+        f'font-family="serif">' + "".join(svg).replace("<text", '<text fill="#000"', 0) + "</svg>"
     )
 
 
@@ -736,7 +766,7 @@ def render(netlist: Path, out: Path, const_path=None, skin_path: Path = SKIN) ->
     def jog_x(p):
         """A column beside the device, past its name on the side away from the gate (staggered by
         row, so jogs out of one column keep apart)."""
-        text = len(p[0]) * CHAR_W + 14 + 8 * (p[4] % 3)
+        text = _text_width(p[0]) + 14 + 8 * (p[4] % 3)
         return round(p[2] - text) if p[0] in mirrored else round(p[2] + text)
 
     def blocked(p, ch):

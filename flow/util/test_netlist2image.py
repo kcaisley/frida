@@ -51,6 +51,39 @@ def test_strongarm_is_one_stage_and_the_inverters_one_stack(tmp_path: Path) -> N
     texts = {t.text for t in root.iter("{http://www.w3.org/2000/svg}text")}
     # single-gate inputs get flags, the outputs flags at the trunk ends, clk a label per gate
     assert {"inp", "inn", "outp", "outn", "clk"} <= texts
+    # its text the reader's serif, as the plots': no font inside the drawing
+    drawing = svg.read_text()
+    assert "font: 10px serif;" in drawing and "@font-face" not in drawing and "base64" not in drawing
+
+
+def test_the_skins_set_the_readers_serif_and_are_what_their_generator_writes() -> None:
+    """The skins' text is the plots' (``serif``: no font file, no web font in the SVG), and each
+    checked-in skin is what ``generate_circuitikz_skins.py`` writes (a symbol changed in one alone
+    would be lost at the next regeneration)."""
+    import importlib.util
+
+    from flow.util.netlist2image import GATE_SKIN, SKIN
+
+    spec = importlib.util.spec_from_file_location("skins", SKIN.with_name("generate_circuitikz_skins.py"))
+    assert spec is not None and spec.loader is not None
+    generator = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(generator)
+    for path, written in ((SKIN, generator.analog_skin()), (GATE_SKIN, generator.digital_skin())):
+        text = path.read_text()
+        assert "font: 10px serif;" in text
+        assert not any(mark in text for mark in ("@font-face", "base64", "url(", "monospace"))
+        assert text == written, path.name
+
+
+def test_a_label_is_given_the_room_its_widest_face_takes() -> None:
+    """A label's room is by its characters, not their count (the text is a proportional serif): a
+    name in capitals takes more than one in narrow letters, and no less than Latin Modern Roman's
+    or DejaVu Serif's own width of it (measured: ``MN1`` 21.7 and 25.4 px at 10 px)."""
+    from flow.util.netlist2image import _text_width
+
+    assert _text_width("MN1") >= 25.4
+    assert _text_width("WWW") > 2 * _text_width("ill")
+    assert _text_width("clk", size=20) == 2 * _text_width("clk")
 
 
 # A CML latch: the input and hold pairs both on the clock pair's drains, side by side.
