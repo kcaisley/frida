@@ -388,6 +388,7 @@ pytest = [
     "test/test_adc_capdriver.py",
     "test/test_salogic.py",
     "test/test_spi_register.py",
+    "tools/test_lyp.py",
     "tools/test_verify.py",
     "frida_core/test_core.py",
 ]
