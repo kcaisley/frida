@@ -27,9 +27,9 @@ import numpy as np
 
 from flow import adc
 from flow.analysis import calc
+from flow.analysis.figures import render
 from flow.analysis.io import read_measurement, read_measurement_param, write_analysis
 from flow.analysis.plots import PLOT_STYLE, save_figure, style_ticks
-from flow.plot.block import render
 
 ROOT = Path(__file__).resolve().parents[3]
 # Figures go to the original result directory; the PDFs beside this script are copies.

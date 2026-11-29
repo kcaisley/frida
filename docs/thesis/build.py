@@ -257,7 +257,7 @@ def plot_css() -> str:
     """The plots' colours and rules, which the page states once for all of them (thesis.lua puts
     each plot's SVG into it without its own): the plot folder's palette as CSS properties that follow the
     page's light or dark scheme, and its SVG renderer's rules."""
-    from flow.plot import palette, svg
+    from flow.visual import palette, svg
 
     return f"{palette.css()}\n{svg.css()}"
 

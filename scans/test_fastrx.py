@@ -54,12 +54,12 @@ from yaml import safe_load
 
 from flow import adc, capdac, comp, seqgen
 from flow.adc import Recipe
+from flow.analysis.figures import render
 from flow.analysis.io import (
     read_measurement,
     write_measurement,
 )
 from flow.analysis.types import MeasAdc, MeasInfo
-from flow.plot.block import render
 from flow.scans import scan_adc, scan_adc_noctl
 from flow.scans.board import load_board_map
 from flow.scans.fastrx import convert_fastrx_words_to_adc, program_comp_delay, select_fastrx_capture_settings

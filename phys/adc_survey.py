@@ -19,8 +19,8 @@ from matplotlib.lines import Line2D
 from openpyxl import load_workbook
 
 from flow.analysis.plots import PLOT_STYLE, save_figure, style_ticks
-from flow.plot import palette
-from flow.plot.palette import Scheme
+from flow.visual import palette
+from flow.visual.palette import Scheme
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_WORKBOOK = ROOT / "libs" / "ADC-survey" / "xls" / "ADCsurvey_latest.xlsx"

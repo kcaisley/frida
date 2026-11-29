@@ -2,7 +2,7 @@
 
 ADC capacitor stages, comparator decisions, and output codes follow the [project-wide ADC convention](adc_conventions.md): C0 is the largest and first capacitor, B0..B16 are chronological decisions, and DOUT is the 12-bit result formed from all 17 decisions.
 
-`python -m flow` is the one entry point; bare, it prints its usage, its steps and the blocks it runs. A block on the [pipeline](pipeline.md) (the comparator, the sampling switch, the capacitive DAC, the ADC, the OTA, the latch, the follower, the delay line and ring oscillator, and the charge-sensitive amplifier) is run one run at a time through its steps, `python -m flow --block B --run R [--from STEP] [--to STEP]` ([Running a block](pipeline.md#running-a-block)): `--run` names a run of the block's `runs.py` (a `@single` design, a `@grid`, or an `@optimize`, whose study the optimizer runs), `python -m flow --block comp --run topologies --to results` characterizes one of the comparator's grids (each design laid out, signed off, extracted and simulated again: its record's metrics post-layout), and the same for `samp`, `capdac` and `adc`; `--to presim`, then `--from results --to results`, records the pre-layout simulation alone. Each step is one tool, configured in its own Python files (the block's, the kit's), and what a run runs in and on (its PDKs, workers, budget) in its `runs.py`, not by flags of the CLI. Tab completes it in bash once `eval "$(python -m flow --completion)"` has run (workspace.sh does): the flags, the blocks after `--block`, a block's runs after `--run`, the steps after `--from` and `--to`. The viewer keeps its own command (`python -m flow web.serve`). The blocks not yet on the pipeline wait for their port: their `targets.py` are no longer run by the CLI. Physical scans keep their own runner (`python -m flow.scans.<scan>`), their figures `python -m flow.plot <block> <captures>`, and the file tools (`flow.util.netlist`, `flow.util.netlist2image`, ...) are Python functions.
+`python -m flow` is the one entry point; bare, it prints its usage, its steps and the blocks it runs. A block on the [pipeline](pipeline.md) (the comparator, the sampling switch, the capacitive DAC, the ADC, the OTA, the latch, the follower, the delay line and ring oscillator, and the charge-sensitive amplifier) is run one run at a time through its steps, `python -m flow --block B --run R [--from STEP] [--to STEP]` ([Running a block](pipeline.md#running-a-block)): `--run` names a run of the block's `runs.py` (a `@single` design, a `@grid`, or an `@optimize`, whose study the optimizer runs), `python -m flow --block comp --run topologies --to results` characterizes one of the comparator's grids (each design laid out, signed off, extracted and simulated again: its record's metrics post-layout), and the same for `samp`, `capdac` and `adc`; `--to presim`, then `--from results --to results`, records the pre-layout simulation alone. Each step is one tool, configured in its own Python files (the block's, the kit's), and what a run runs in and on (its PDKs, workers, budget) in its `runs.py`, not by flags of the CLI. Tab completes it in bash once `eval "$(python -m flow --completion)"` has run (workspace.sh does): the flags, the blocks after `--block`, a block's runs after `--run`, the steps after `--from` and `--to`. The viewer keeps its own command (`python -m flow web.serve`). The blocks not yet on the pipeline wait for their port: their `targets.py` are no longer run by the CLI. Physical scans keep their own runner (`python -m flow.scans.<scan>`), their figures `python -m flow.analysis.figures <block> <captures>`, and the file tools (`flow.util.netlist`, `flow.visual.schematic`, ...) are Python functions.
 
 There is no installed `flow` executable or separate build-system orchestration layer. Run commands from the repository root through `uv`, for example:
 
@@ -76,7 +76,7 @@ for flavor in frida1_1layer_radix17 frida1_1layer_radix20 frida1_2layer_radix17 
 done
 ```
 
-The ADC's runs are read by its own reader (`flow.adc.sim.read`: a Spectre run's transient decoded as conversions, a behavioral run's capture as written); the comparator's and the sampler's runs are read as measurements on the simulator's own time axis (`flow.pipeline.read`, [pipeline](pipeline.md)). A lab study names its accepted runs on the command line (`python -m flow.plot adc <run>`, [flow/adc/readme.md](../flow/adc/readme.md)).
+The ADC's runs are read by its own reader (`flow.adc.sim.read`: a Spectre run's transient decoded as conversions, a behavioral run's capture as written); the comparator's and the sampler's runs are read as measurements on the simulator's own time axis (`flow.pipeline.read`, [pipeline](pipeline.md)). A lab study names its accepted runs on the command line (`python -m flow.analysis.figures adc <run>`, [flow/adc/readme.md](../flow/adc/readme.md)).
 
 Every simulation builds one native HDL21 `Sim` per parameter variant and calls `Sim.run()` or `hs.run()` with the run's folder (`presim/<run>/`) as the VLSIR run directory. ADC batches and the CLI's instances use isolated spawned processes, one Spectre thread each. The ADC converts the returned transient to typed HDF5 before releasing it. VLSIR retains the generated `netlist.scs` in every run directory, so a separate netlist-writing layer or target is unnecessary.
 
@@ -114,8 +114,12 @@ from flow.util.netlist import cdl_to_sp, clean_cdl, oa_to_cdl
 
 oa_to_cdl("frida", "core", Path("build/netlist"), cdslib=Path("cadence/cds.lib"))
 cdl_to_sp(Path("design/spice/core.cdl"), Path("build/netlist/core.sp"))
-clean_cdl(Path("design/spice/core.cdl"), Path("build/netlist/core.sp"),
-          verilog=Path("design/hdl/frida_core.v"), module="frida_core")
+clean_cdl(
+    Path("design/spice/core.cdl"),
+    Path("build/netlist/core.sp"),
+    verilog=Path("design/hdl/frida_core.v"),
+    module="frida_core",
+)
 ```
 
 `clean_cdl` removes filler and decap instances and normalizes OpenROAD hierarchy names. Pass `verilog` and `module` together to reorder the subcircuit ports using a Verilog module declaration.
@@ -188,17 +192,17 @@ uv run python -m flow.scans.runner adc_ramp_code_density
 
 It records one four-million-conversion sawtooth capture per ADC for transfer, code-density, DNL, and INL analysis. The stored DOUT is retained as the uncalibrated result; BOUT can also be decoded in memory with the measured P/N CDAC weights for the switching direction selected by each element's programmed A-state. The A-state determines the direction of any physical change: an element initially at zero can only rise, while one initially at one can only fall. BOUT separately selects the final states imposed by the SAR logic: `P_final = 1 - BOUT` and `N_final = BOUT`. Therefore BOUT does not always mean "move P" or "move N". For one capacitor pair, the calibrated weight is the distance between its two possible BOUT endpoints, equal to the sum of its direction-matched P and N movements. Its calibration figures compare this CDAC-based decoder with the ramp-derived calibration methods.
 
-The ramp's own figures (`code_density`, `inl`, `dnl` among `python -m flow.plot adc <run>`'s) plot each ADC's uncalibrated code density and INL/DNL. It assumes uniform ramp occupancy, excludes eight conversions after each detected flyback and excludes saturated endpoints from linearity. It does not reconstruct absolute voltage or require CDAC files.
+The ramp's own figures (`code_density`, `inl`, `dnl` among `python -m flow.analysis.figures adc <run>`'s) plot each ADC's uncalibrated code density and INL/DNL. It assumes uniform ramp occupancy, excludes eight conversions after each detected flyback and excludes saturated endpoints from linearity. It does not reconstruct absolute voltage or require CDAC files.
 
 The digital-calibration flow compares three ways to derive backend BOUT weights for ADC00 (`flow/adc/analysis.py`). `adc.analyze_calibration1` uses the direction-matched physical CDAC S-curves, `adc.analyze_calibration2` performs a nonnegative fit against the known ramp, and `adc.analyze_calibration3` extracts the all-zero/all-one prefix thresholds described by Hsu. None changes the analog ADC. The two ramp-derived methods use disjoint training and validation cycles, and the threshold method preserves nominal ratios once the measured steps become noise-limited.
 
 ```bash
 mkdir build/study_calibration && ln -s <ramp run> <cdac runs> <comparator runs> build/study_calibration/
-uv run python -m flow.plot adc build/study_calibration
+uv run python -m flow.analysis.figures adc build/study_calibration
 uv run python -c 'from pathlib import Path; from flow import plot; plot.figures("adc", [Path("build/study_calibration")], ["code_density", "inl_calibrated", "dnl_calibrated", "ramp_transfer"], priors=True)'
 ```
 
-All three analyses return the same typed 17-weight result: each calibration's weights are a figure (`calibration_weights`, the figures step's over a study's folder of links to the runs it takes), and, with the optional priors taken (`flow.plot.block.figures(..., priors=True)`), the ramp's transfer, code density and INL/DNL decoded by each calibration (the runs: [flow/adc/readme.md](../flow/adc/readme.md)). Every weight vector sums to 4095; rounding to a 12-bit integer is deferred until the final backend output.
+All three analyses return the same typed 17-weight result: each calibration's weights are a figure (`calibration_weights`, the figures step's over a study's folder of links to the runs it takes), and, with the optional priors taken (`flow.visual.block.figures(..., priors=True)`), the ramp's transfer, code density and INL/DNL decoded by each calibration (the runs: [flow/adc/readme.md](../flow/adc/readme.md)). Every weight vector sums to 4095; rounding to a 12-bit integer is deferred until the final backend output.
 
 `flow/scans/map_scope.yaml` only says how to reach the oscilloscope (Basil transfer layer and driver). Each scan or test declares its own probe hookup as a literal `{signal: channel}` mapping next to its Basil calls; edit that mapping when probes move. The standard ADC hookup is `vin_diff` (TDP3500) on CH1, COMP on CH2, LOGIC on CH3, and COMP_OUT on CH4. `scan_adc_noctl` uses INIT on CH1, COMP_OUT on CH2, COMP on CH3, and LOGIC on CH4. The serializer clock, output-word, and symbol-eye tests use differential probes on the PCB clocks: INIT, SAMP, COMP, and LOGIC on CH1--CH4.
 
@@ -230,7 +234,7 @@ The target function owns the complete parameter recipe. ADC targets iterate thei
 
 Behavioral and SPICE-backed runs write the same measurement schema; the ADC's circuit runs are its instances' `spice_*` runs (above). Each fixed-input case uses 100 conversions, 50 mV differential input, 700 mV common mode, 1.2 V supplies, and transient device noise; the seven continuous timings (`spice_sequence_*`) run on each flavor's layout's signoff extraction.
 
-The ADC's lab studies are its figures of these captures: `python -m flow.plot adc <run>` (a study of several runs: a folder of links to them), each board and channel's captures made into each figure as the ADC's analyses chain them (a figure a capture, a sweep over the rate, a calibration or a decoding), written into `build/analysis/adc/`. [flow/adc/readme.md](../flow/adc/readme.md) lists each study's command with its runs; the runs are named on the command line, never in the source. The sequence study's PEX cases are FRIDA-1's fabricated instances' circuit runs, their figures the record's (`python -m flow --block adc --run <flavor> --from figures --to figures`, into each instance's `figures/`).
+The ADC's lab studies are its figures of these captures: `python -m flow.analysis.figures adc <run>` (a study of several runs: a folder of links to them), each board and channel's captures made into each figure as the ADC's analyses chain them (a figure a capture, a sweep over the rate, a calibration or a decoding), written into `build/analysis/adc/`. [flow/adc/readme.md](../flow/adc/readme.md) lists each study's command with its runs; the runs are named on the command line, never in the source. The sequence study's PEX cases are FRIDA-1's fabricated instances' circuit runs, their figures the record's (`python -m flow --block adc --run <flavor> --from figures --to figures`, into each instance's `figures/`).
 
 `flow.adc.params` holds the explicit named channel rows and the 66 named, rate-independent four-channel recipes (`Recipe`; the catalogue's 65 and one historical continuous recipe). Each recipe contains four equally sized INIT, SAMP, COMP and LOGIC rows: 160 symbols for the continuous recipes, 256 for the padded recipes. A run's sequencer is four bit sources (`TbParams.seq_init` to `seq_logic`, each an `h.Vbit.Params`: a row as its `data`, one symbol a `period`); the simulation and scan runners set them from a recipe at a symbol rate (`TbParams.sequenced`), and the FPGA packing reads each line's `data`. Testbenches and FPGA packing consume the final rows without per-signal phase parameters. All catalogue rows start at INIT rising. The historical INIT8 recipes are rotated eight symbols earlier on all four channels, preserving relative timing and period length. Historical saved data remains unchanged and readable. Hardware ADC acquisition preserves all four rows exactly. FastRX alignment adjusts only RX_SEN placement and comparator IDELAY. A wrapped receive window can require dropping a partial receive frame, but no ADC control rotation or startup-conversion discard is applied. Set `fastrx_capture=FastRxCapture(comp_delay_taps, rx_sen_start_word)` in the physical parameters (combined taps 0..62), or use a characterized sequence-length, first-COMP-edge, and baud profile in `map_board.yaml`. Missing profiles fail before instrument setup; single-stage calibration cannot be reused. Historical result directories keep their old names; new simulation directories use the full sequence names.
 
@@ -261,6 +265,7 @@ The standard sequence has a 100 ns active conversion window at a 1.6 GHz symbol 
 
 ```python
 from flow.circuit.remote import status
+
 print(status("juno", setup="/eda/local/scripts/cadence_2024-25.sh"))
 ```
 
@@ -270,6 +275,7 @@ After committing the source and the kit's changes, launch the circuit simulator'
 
 ```python
 from flow.circuit.remote import launch
+
 launch(
     ["frida1_1layer_radix17", "frida1_1layer_radix20", "frida1_2layer_radix17", "frida1_2layer_radix20"],
     host="jupiter",
@@ -289,6 +295,7 @@ Collection can also be resumed explicitly if the local collector was lost:
 ```python
 from pathlib import Path
 from flow.circuit.remote import collect
+
 collect(Path("build/remote/<session>"), watch=True)
 ```
 

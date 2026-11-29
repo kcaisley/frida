@@ -203,7 +203,7 @@ local function latex_text(text)
   return (text:gsub("[\\%%&#_{}%$^~]", escapes))
 end
 
--- a plot's SVG (figures.py, flow.plot.svg) as the page holds it: without an XML declaration and
+-- a plot's SVG (figures.py, flow.visual.svg) as the page holds it: without an XML declaration and
 -- without its own style, since the page carries the palette and the plots' rules once (build.py)
 local function plot_svg(name)
   local svg = read("figures/" .. name .. ".svg")

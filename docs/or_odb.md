@@ -5,13 +5,13 @@ Direct access to the OpenDB C++ objects via SWIG bindings. Used for reading and 
 ```python
 import odb
 
-db    = openroad.get_db()
-chip  = db.getChip()
+db = openroad.get_db()
+chip = db.getChip()
 block = chip.getBlock()
 
 # Place and lock an instance
 inst = block.findInst("mtail")
-inst.setLocation(14480, 1000)          # coordinates in database units (nm)
+inst.setLocation(14480, 1000)  # coordinates in database units (nm)
 inst.setPlacementStatus("LOCKED")
 
 # Iterate nets
@@ -40,14 +40,16 @@ OpenROAD has no native symmetric routing. The workaround is to route one net, ex
 ```python
 import odb
 
-SYM_AXIS_DBU = 17500   # 17.5 um * 1000
+SYM_AXIS_DBU = 17500  # 17.5 um * 1000
+
 
 def mirror_x(coord, axis):
     return 2 * axis - coord
 
-block  = openroad.get_db().getChip().getBlock()
-net_a  = block.findNet("outp_int")
-net_b  = block.findNet("outn_int")
+
+block = openroad.get_db().getChip().getBlock()
+net_a = block.findNet("outp_int")
+net_b = block.findNet("outn_int")
 
 # Remove existing guides on net_b
 for guide in list(net_b.getGuides()):
@@ -55,12 +57,11 @@ for guide in list(net_b.getGuides()):
 
 # Mirror net_a's guides onto net_b
 for guide in net_a.getGuides():
-    box   = guide.getBox()
+    box = guide.getBox()
     layer = guide.getLayer()
     new_xlo = mirror_x(box.xMax(), SYM_AXIS_DBU)
     new_xhi = mirror_x(box.xMin(), SYM_AXIS_DBU)
-    odb.dbGuide.create(net_b, layer,
-        odb.Rect(new_xlo, box.yMin(), new_xhi, box.yMax()))
+    odb.dbGuide.create(net_b, layer, odb.Rect(new_xlo, box.yMin(), new_xhi, box.yMax()))
 ```
 
 After mirroring, run `detailed_route` again via `evalTclString` so the router uses the constrained guides for `net_b`.

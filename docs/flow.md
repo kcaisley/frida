@@ -30,22 +30,20 @@ floorplan = design.getFloorplan()
 site = floorplan.findSite("unit")  # LEF SITE name → defines row height & width
 
 # Option A: auto-size from utilization (requires netlist to be loaded)
-space = design.micronToDBU(2.0)    # core margin in DBU
+space = design.micronToDBU(2.0)  # core margin in DBU
 floorplan.initFloorplan(
-    30,          # utilization (percent)
-    0.5,         # aspect_ratio (width / height)
-    space,       # bottom margin (DBU)
-    space,       # top margin (DBU)
-    space,       # left margin (DBU)
-    space,       # right margin (DBU)
-    site,        # LEF SITE object
+    30,  # utilization (percent)
+    0.5,  # aspect_ratio (width / height)
+    space,  # bottom margin (DBU)
+    space,  # top margin (DBU)
+    space,  # left margin (DBU)
+    space,  # right margin (DBU)
+    site,  # LEF SITE object
 )
 
 # Option B: explicit die and core rectangles
-die  = odb.Rect(design.micronToDBU(0),  design.micronToDBU(0),
-                design.micronToDBU(200), design.micronToDBU(200))
-core = odb.Rect(design.micronToDBU(10), design.micronToDBU(10),
-                design.micronToDBU(190), design.micronToDBU(190))
+die = odb.Rect(design.micronToDBU(0), design.micronToDBU(0), design.micronToDBU(200), design.micronToDBU(200))
+core = odb.Rect(design.micronToDBU(10), design.micronToDBU(10), design.micronToDBU(190), design.micronToDBU(190))
 floorplan.initFloorplan(die, core, site)
 ```
 
@@ -64,7 +62,7 @@ floorplan.initFloorplan(die, core, site)
 
 ```python
 placer = IdeaPlaceEx()
-placer.solve(gridStep)   # gridStep read from netlist file header
+placer.solve(gridStep)  # gridStep read from netlist file header
 ```
 
 ---
@@ -97,9 +95,9 @@ floorplan.makeTracks(m1)
 
 # Option C: explicit pitch and offset per layer (values in DBU)
 x_offset = design.micronToDBU(0.0)
-x_pitch  = design.micronToDBU(0.42)
+x_pitch = design.micronToDBU(0.42)
 y_offset = design.micronToDBU(0.0)
-y_pitch  = design.micronToDBU(0.42)
+y_pitch = design.micronToDBU(0.42)
 floorplan.makeTracks(m1, x_offset, x_pitch, y_offset, y_pitch)
 ```
 
@@ -208,9 +206,16 @@ x = design.micronToDBU(100.0)
 y = design.micronToDBU(0.0)
 w = design.micronToDBU(0.1)
 h = design.micronToDBU(0.5)
-io_placer.placePin(bterm, layer, x, y, w, h,
-                   False,  # force_to_die_boundary
-                   False)  # placed_status
+io_placer.placePin(
+    bterm,
+    layer,
+    x,
+    y,
+    w,
+    h,
+    False,  # force_to_die_boundary
+    False,
+)  # placed_status
 ```
 
 **OpenROAD Python API (mirrored/symmetric pins):**
@@ -225,7 +230,7 @@ block = design.getBlock()
 
 bterm_inp = block.findBTerm("INP")
 bterm_inn = block.findBTerm("INN")
-bterm_inp.setMirroredBTerm(bterm_inn)   # ODB call, sets both directions
+bterm_inp.setMirroredBTerm(bterm_inn)  # ODB call, sets both directions
 
 bterm_outp = block.findBTerm("OUTP")
 bterm_outn = block.findBTerm("OUTN")
@@ -251,8 +256,7 @@ block.addBTermsToConstraint(pin_list, constraint_region)
 io_placer.excludeInterval(edge, begin, end)
 
 # Group pins to be placed adjacent on boundary
-group = [block.findBTerm("D0"), block.findBTerm("D1"),
-         block.findBTerm("D2"), block.findBTerm("D3")]
+group = [block.findBTerm("D0"), block.findBTerm("D1"), block.findBTerm("D2"), block.findBTerm("D3")]
 block.addBTermGroup(group, True)  # True = ordered ascending by position
 ```
 
@@ -262,13 +266,8 @@ block.addBTermGroup(group, True)  # True = ordered ascending by position
 # Optional: simulated annealing refinement after Hungarian matching
 # (TCL: set_simulated_annealing -temperature 1.0 -max_iterations 5000 ...)
 # Must be configured via evalTclString — no direct Python binding:
-design.evalTclString(
-    "set_simulated_annealing -temperature 1.0 "
-    "-max_iterations 5000 -perturb_per_iter 10 -alpha 0.99"
-)
-design.evalTclString(
-    "place_pins -hor_layers Metal3 -ver_layers Metal2 -annealing"
-)
+design.evalTclString("set_simulated_annealing -temperature 1.0 -max_iterations 5000 -perturb_per_iter 10 -alpha 0.99")
+design.evalTclString("place_pins -hor_layers Metal3 -ver_layers Metal2 -annealing")
 ```
 
 **ALIGN constraint JSON:**

@@ -1,4 +1,4 @@
-"""Regenerate the six documentation diagrams from Verilog (flow/util/hdl2image.py).
+"""Regenerate the six documentation diagrams from Verilog (flow/visual/schematic_hdl.py).
 
 From the repository root:
     python3 docs/images/netlistsvg/render.py
@@ -17,7 +17,8 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 sys.path.insert(0, str(ROOT))  # run with plain python3 from the repository root
 
-from flow.util.hdl2image import ANALOG_SKIN, tcl_to_digital_svg, verilog_to_analog_svg
+from flow.util.mos_models import polarity
+from flow.visual.schematic_hdl import ANALOG_SKIN, tcl_to_digital_svg, verilog_to_analog_svg
 
 DIAGRAMS = ("preamp", "adc_digital", "adc_top", "daq_core", "frida_core_1adc", "spi_diagram")
 ENV = os.environ.copy()
@@ -33,7 +34,7 @@ def render(name: str) -> None:
     svg = HERE / (stem + ".svg")
     netlist = svg.with_suffix(".json")
     if name == "preamp":
-        verilog_to_analog_svg(HERE / "preamp_netlistsvg.v", svg, "preamp_netlistsvg", ANALOG_SKIN)
+        verilog_to_analog_svg(HERE / "preamp_netlistsvg.v", svg, "preamp_netlistsvg", ANALOG_SKIN, polarity)
     else:
         tcl_to_digital_svg(HERE / (name + ".tcl"), netlist, svg)
     pdf = svg.with_suffix(".pdf")

@@ -53,10 +53,10 @@ from yaml import safe_load
 from flow import adc, seqgen
 from flow.adc import Recipe
 from flow.analysis import calc
+from flow.analysis.figures import render
 from flow.analysis.io import write_analysis
 from flow.analysis.plots import plot_waveforms
 from flow.pipeline import MeasInfo
-from flow.plot.block import render
 from flow.scans.plldrp import (
     calculate_pll_frequency,
     select_pll_configuration,

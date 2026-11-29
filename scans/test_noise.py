@@ -702,9 +702,9 @@ def test_adc_code_noise(amp_enable: bool) -> None:
     """
     from flow import adc
     from flow.adc import Recipe
+    from flow.analysis.figures import render
     from flow.analysis.io import read_measurement
     from flow.analysis.types import MeasAdc
-    from flow.plot.block import render
     from flow.scans import runner
 
     run_dir = runner.adc_sequence_static(capture_scope=False, amp_enable=amp_enable)
