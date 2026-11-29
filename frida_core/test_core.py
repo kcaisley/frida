@@ -331,6 +331,25 @@ def test_a_figure_stacks_its_panels_and_labels_a_shared_axis_once(tmp_path: Path
         mpl.render(figure, tmp_path / "waves.pdf")
 
 
+def test_print_is_saved_in_the_styles_settings_whatever_the_callers(tmp_path: Path) -> None:
+    """A figure rendered from a bare session is the one rendered inside the style: its fonts
+    embedded whole (no Type 3 outlines) and its page the same."""
+    import matplotlib
+
+    from frida_core import style
+
+    def page(path: Path) -> tuple[str, ...]:
+        found = re.search(rb"/MediaBox \[ ?([\d. ]+)\]", path.read_bytes())
+        assert found
+        return tuple(found[1].decode().split())
+
+    with matplotlib.rc_context(matplotlib.rcParamsDefault):
+        (bare,) = mpl.render(curves(), tmp_path / "bare")
+    with matplotlib.rc_context(style.rc()):
+        (styled,) = mpl.render(curves(), tmp_path / "styled")
+    assert b"/Subtype /Type3" not in bare.read_bytes() and page(bare) == page(styled)
+
+
 def test_points_outlines_notes_and_a_second_axis_draw_on_both() -> None:
     plot = Plot(
         name="pins",

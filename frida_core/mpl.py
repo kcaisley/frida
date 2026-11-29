@@ -283,16 +283,19 @@ def draw(spec: Plot | Figure, scheme: Scheme = Scheme.LIGHT) -> Drawn:
 
 
 def save(fig: Drawn, stem: Path, formats: Sequence[str] = ("pdf",)) -> tuple[Path, ...]:
-    """A drawn figure written beside ``stem`` (suffixless) in each of ``formats`` and closed."""
+    """A drawn figure written beside ``stem`` (suffixless) in each of ``formats`` and closed, in the
+    style's own settings whatever the caller's are (its fonts embedded whole, its page the
+    figure's: a bare save wrote Type 3 fonts and cropped the page)."""
     stem = Path(stem)
     if stem.suffix:
         raise ValueError("a figure is written to a suffixless stem")
     stem.parent.mkdir(parents=True, exist_ok=True)
     paths = []
-    for suffix in formats:
-        path = stem.with_suffix(f".{suffix}")
-        fig.savefig(path)
-        paths.append(path)
+    with mpl.rc_context(style.rc()):
+        for suffix in formats:
+            path = stem.with_suffix(f".{suffix}")
+            fig.savefig(path)
+            paths.append(path)
     plt.close(fig)
     return tuple(paths)
 
