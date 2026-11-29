@@ -84,6 +84,42 @@ def test_snapshot_rejects_input_symlinks(repository):
         remote._snapshot_files(repository, ["build/layout/example/input"], "tsmc65")
 
 
+def test_snapshot_takes_a_linked_kit_from_its_own_repository_and_copies_it_as_a_directory(repository, tmp_path_factory):
+    """A kit that is a repository of its own behind a link (pdk/<kit>, as the kits beside a checkout
+    are) joins the snapshot by its own tracked files, must be committed as the source must, and is
+    copied as the directory the link names."""
+
+    def git(folder, *args):
+        identity = ("-c", "user.name=Test", "-c", "user.email=test@example.org")
+        subprocess.run(["git", *identity, *args], cwd=folder, check=True)
+
+    kit = tmp_path_factory.mktemp("kits") / "tsmc65"
+    kit.mkdir()
+    (kit / "__init__.py").write_text("# the kit\n")
+    git(kit, "init", "-q")
+    git(kit, "add", ".")
+    git(kit, "commit", "-qm", "kit")
+    git(repository, "rm", "-rq", "pdk/tsmc65")
+    (repository / "pdk/tsmc65").symlink_to(kit)
+    git(repository, "add", "pdk/tsmc65")
+    git(repository, "commit", "-qm", "the kit behind a link")
+
+    files = remote._snapshot_files(repository, [], "tsmc65")
+    assert "pdk/tsmc65/__init__.py" in files and "pdk/tsmc65" not in files
+    if shutil.which("rsync") is not None:
+        listing = tmp_path_factory.mktemp("campaign") / "source-files.txt"
+        listing.write_bytes("\0".join(files).encode() + b"\0")
+        copy = tmp_path_factory.mktemp("worker")
+        command = [*remote.SNAPSHOT_RSYNC, "--from0", f"--files-from={listing}", f"{repository}/", f"{copy}/"]
+        subprocess.run(command, check=True)
+        assert (copy / "pdk/tsmc65/__init__.py").read_text() == "# the kit\n"
+        assert not (copy / "pdk/tsmc65").is_symlink()
+
+    (kit / "uncommitted.py").write_text("# not committed\n")
+    with pytest.raises(ValueError, match="Commit"):
+        remote._snapshot_files(repository, [], "tsmc65")
+
+
 @pytest.mark.parametrize(
     "args",
     (

@@ -9,7 +9,7 @@ Before launch, review uptime, free -h, running Spectre processes, and lmutil
 lmstat for Virtuoso_Multi_mode_Simulation and Spectre_XPS after sourcing setup.
 Account for other users and multicore license tiers; this is not a scheduler.
 
-Use only trusted private workers: snapshots include the selected private PDK
+Use only trusted private workers: snapshots include the selected private kit's
 code, but not the foundry installation. Models and any absolute site inputs
 must already be accessible there. SSH authentication, uv, rsync and tmux must
 be configured on the worker; rsync, SSH and tmux are also needed locally.
@@ -42,6 +42,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 BLOCKS = ("adc", "comp", "samp")
+# the snapshot's copy: a kit's files lie behind a link to its directory (pdk/<pdk>), which is copied
+# as the directory it names
+SNAPSHOT_RSYNC = ("rsync", "-a", "--copy-dirlinks", "--protect-args", "--timeout=120")
 
 
 def _ssh(host: str, script: str) -> str:
@@ -55,10 +58,14 @@ def _ssh(host: str, script: str) -> str:
 
 
 def _snapshot_files(root: Path, inputs: list[str], pdk: str) -> list[str]:
-    """Use Git's tracked-file list; only explicitly selected build inputs join it."""
-    dirty = subprocess.check_output(
-        ["git", "status", "--porcelain", "--untracked-files=all", "--ignore-submodules=none"], cwd=root, text=True
-    )
+    """Use Git's tracked-file list; only explicitly selected build inputs join it. A kit that is a
+    repository of its own behind a link (``pdk/<pdk>``) is listed by its own tracked files, under
+    the link's path: the snapshot holds it as a directory."""
+    status = ["git", "status", "--porcelain", "--untracked-files=all", "--ignore-submodules=none"]
+    kit = root / "pdk" / pdk
+    dirty = subprocess.check_output(status, cwd=root, text=True)
+    if kit.is_symlink() and kit.is_dir():
+        dirty += subprocess.check_output(status, cwd=kit, text=True)
     if dirty:
         raise ValueError("Commit or set aside local changes before deploying a revision-pinned snapshot")
     for dependency in (
@@ -93,6 +100,9 @@ def _snapshot_files(root: Path, inputs: list[str], pdk: str) -> list[str]:
         .decode()
         .split("\0")[:-1]
     )
+    if kit.is_symlink():  # its own repository's files in place of the link
+        own = subprocess.check_output(["git", "ls-files", "-z"], cwd=kit).decode().split("\0")[:-1]
+        files = [name for name in files if name != f"pdk/{pdk}"] + [f"pdk/{pdk}/{name}" for name in own]
     if "uv.lock" not in files:
         raise ValueError("A tracked uv.lock is required")
     for name in inputs:
@@ -188,7 +198,7 @@ def launch(
     <block> --run <name> --to circuit``) on the trusted SSH ``host`` in a fresh snapshot under ``work_root`` (an existing
     absolute worker directory), after sourcing ``setup`` (an absolute shell environment script on
     the worker); ``pdk`` names
-    the PDK submodule to include (not a foundry model installation), ``inputs`` repository-relative
+    the kit to include (not a foundry model installation), ``inputs`` repository-relative
     build inputs. The local campaign directory."""
 
     _check_worker(host, work_root, setup)
@@ -217,6 +227,8 @@ def launch(
         "inputs": inputs,
         "revision": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip(),
         "submodules": subprocess.check_output(["git", "submodule", "status", "--recursive"], cwd=root, text=True),
+        # the kit's own commit (a repository of its own behind pdk/<pdk>)
+        "kit": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root / "pdk" / pdk, text=True).strip(),
     }
     (campaign / "manifest.json").write_text(json.dumps(record, indent=2) + "\n")
     (campaign / "source-files.txt").write_bytes("\0".join(files).encode() + b"\0")
@@ -229,10 +241,7 @@ def launch(
     )
     subprocess.run(
         [
-            "rsync",
-            "-a",
-            "--protect-args",
-            "--timeout=120",
+            *SNAPSHOT_RSYNC,
             "--rsh=ssh -o BatchMode=yes -o ConnectTimeout=10",
             "--from0",
             f"--files-from={campaign / 'source-files.txt'}",
