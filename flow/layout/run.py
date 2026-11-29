@@ -19,6 +19,7 @@ from typing import Any
 from flow.logs import run_logged
 
 ALIGN_HOME = Path(os.environ.get("ALIGN_HOME", "/local/kcaisley/tools/ALIGN-public"))
+ROOT = Path(__file__).resolve().parents[2]
 # the placer's annealing steps for a design with a floorplan (ALIGN's default 10000): it anneals only
 # where the floorplan leaves it a choice, and found its first placement within one step on the capdac
 FLOORPLAN_SA_ITERATIONS = 100
@@ -26,12 +27,14 @@ FLOORPLAN_SA_ITERATIONS = 100
 
 def align_env() -> dict[str, str]:
     """The environment ALIGN's Python runs in: this one, the install's placer library first on
-    ``LD_LIBRARY_PATH``."""
+    ``LD_LIBRARY_PATH``, and ``FRIDA_ROOT`` naming this checkout (ALIGN's Python knows no frida: a
+    kit's layout package, which lies outside the checkout, loads frida's generators from there)."""
     lib = next((ALIGN_HOME / "_skbuild").rglob("libOsiCbc.so.3"), None)
     if lib is None:
         raise FileNotFoundError(f"no libOsiCbc.so.3 under {ALIGN_HOME / '_skbuild'}: is ALIGN built (ALIGN_HOME)?")
     env = dict(os.environ)
     env["LD_LIBRARY_PATH"] = os.pathsep.join(filter(None, (str(lib.parent), env.get("LD_LIBRARY_PATH"))))
+    env["FRIDA_ROOT"] = str(ROOT)
     return env
 
 
@@ -122,6 +125,7 @@ def draw(pdk_dir: Path, drawings: list[Drawing]) -> list[Path]:
     spec.write_text(json.dumps({"pdk_dir": str(pdk_dir.resolve()), "cells": cells}))
     lib = next((ALIGN_HOME / "_skbuild").rglob("libOsiCbc.so.3"), None)
     env = dict(os.environ)
+    env["FRIDA_ROOT"] = str(ROOT)  # as align_env: the kit's layout package finds frida's generators
     if lib is not None:
         env["LD_LIBRARY_PATH"] = os.pathsep.join(filter(None, (str(lib.parent), env.get("LD_LIBRARY_PATH"))))
     run_logged(
