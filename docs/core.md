@@ -9,9 +9,11 @@
 | `axes` | What both renderers resolve the same way: SI-scaled labels, ranges, ticks, the legend's corner, a long title's lines. |
 | `svg` | A spec as SVG for a page: its colours follow the page's light or dark scheme, a point's value shows under the pointer, a hovered curve dims the others. No script. |
 | `mpl`, `style` | A spec as a matplotlib figure for print (PDF, or PNG and SVG), a column wide at 8 pt, in the same frame as the SVG. |
-| `table` | A table once, written as Markdown, HTML or CSV; a `pass` column coloured. |
+| `table` | A table once, written as Markdown, HTML or CSV; a `pass` column coloured, or left out and the failed rows coloured. |
 | `layout` | A layout's shapes (from a GDS by a layer map, or the flow's exported JSON) drawn from above and as solids, with its layers' switches and check markers. |
-| `report` | A flow's report: a summary of its steps, then each step a row, tables at the left and figures at the right; written as Markdown with its figures' files and as one HTML page. |
+| `report` | A flow's report: a summary of its steps, then each step a row, tables at the left and figures at the right, a wide part under both; written as Markdown with its figures' files and as one HTML page that also prints. |
+| `pick` | A list tied to the drawing beside it without script: a table's row or a netlist's line lights the part that carries its name, and a part its rows. |
+| `code` | A listing told apart on a page: a SPICE netlist's statements, instances, models and parameters in the palette's colours. |
 | `lyp` | A KLayout layer file restyled in the palette. |
 
 ## One figure, two renderers
@@ -47,7 +49,13 @@ report = Report("comp frida1", "ihp130 · post-layout", [Step("drc", Status.OK, 
 write(report, "build/report")        # report.md with its figures' files, report.html
 ```
 
-A step's row holds its tables at the left and what it made at the right (figure specs, layout drawings, code); a narrow page stacks them, tables first. The flow's own report of an instance is `flow.report` (`python -m flow --block B --run R --to report`, [pipeline](pipeline.md)).
+A step's row holds its tables at the left and what it made at the right (figure specs, layout drawings, code), in the share 44 to 52 of a page at most 99rem wide; a narrow page stacks them, tables first. Every plot and layout is drawn in one box (640 wide), so all figures stand at one width from one left edge; what is too wide for a column (a schematic) goes in the step's wide part, under both across the page. A report's tables hold no `pass` column: the summary says how each step ended, and a row that did not pass is coloured.
+
+Lists pick drawings (`pick`): a table with a `link` column (DRC's rules) and a drawing whose marks carry the same keys light each other, and a SPICE listing's instance lines and nets light the schematic's devices and wires. It works under the pointer, on a click and by the Tab key, through one generated style rule to each key (`:has()`).
+
+The page prints from the browser (to a printer or a PDF) as an A4 sheet on its side with the same two columns.
+
+The flow's own report of an instance is `flow.report` (`python -m flow --block B --run R --to report`, [pipeline](pipeline.md)).
 
 ## From another project
 
