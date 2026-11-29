@@ -133,6 +133,8 @@ def page_css() -> str:
     return (
         "body { max-width: 99rem; margin: 0 auto; padding: 0 1rem 2rem; }\n"
         "img, svg { max-width: 100%; height: auto; }\n"
+        # a line under each heading and none over it, as a Markdown viewer draws the report's Markdown
+        "h1, h2 { border-bottom: 1px solid var(--guide); padding-bottom: .2em; } h2 { margin-top: 1.6em; }\n"
         "table { border-collapse: collapse; } th, td { border: 1px solid CanvasText; padding: .2em .5em; text-align: left; }\n"
         "th.n, td.n { text-align: right; white-space: nowrap; }\n"
         "td.pass { color: var(--s3); } td.fail, tr.fail td { color: var(--s2); } td.held, tr.held td { color: var(--s4); }\n"
@@ -173,7 +175,7 @@ def print_css() -> str:
         # the two columns whatever width a browser first lays a sheet out at
         ".row { grid-template-columns: minmax(0, 44fr) minmax(0, 52fr); }\n"
         ".row > :first-child { position: static; overflow: visible; }\n"
-        "h2, hr { break-after: avoid; }\n"
+        "h1, h2 { break-after: avoid; }\n"
         "table, svg, pre, img, picture { break-inside: avoid; }\n"
         "input, .wide > label { display: none; }\n"
         "pre { overflow: visible; white-space: pre-wrap; }\n"
@@ -249,7 +251,7 @@ def html(report: Report) -> str:
             else ""
         )
         parts.append(
-            f'<hr><h2 id="{slug(step.name)}">{escape(step.name)}</h2>'
+            f'<h2 id="{slug(step.name)}">{escape(step.name)}</h2>'
             f'<div class="row"><div>{tables}</div>{right}{wide}</div>'
         )
     parts.append("</body></html>")
@@ -272,7 +274,7 @@ def markdown(report: Report, folder: Path, *, pdf: bool = False) -> str:
     for step in report.steps:
         if not step.any():
             continue
-        lines += ["---", "", f"## {step.name}", "", '<div class="row">', "<div>", ""]
+        lines += [f"## {step.name}", "", '<div class="row">', "<div>", ""]
         for table in step.tables:
             lines += [table.markdown(hide=("pass",)), ""]
         lines += ["</div>"]

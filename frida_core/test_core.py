@@ -604,6 +604,8 @@ def test_a_step_lays_a_wide_part_under_its_row_and_one_with_nothing_has_no_secti
     text = report.markdown(Report("amp", "", [netlist, idle]), tmp_path)
     assert "| presim | not run |" in text and "## presim" not in text
     assert "```spice\nMn out in vss vss nmos_x\n```" in text and "![the schematic](schematic.svg)" in text
+    # a line under each heading and none over it, on the page as a Markdown viewer draws the Markdown
+    assert "<hr" not in page and "h1, h2 { border-bottom: 1px solid var(--guide);" in page and "\n---\n" not in text
 
 
 # ---------------------------------------------------------------- KLayout layer files
