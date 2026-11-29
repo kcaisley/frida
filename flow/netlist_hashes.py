@@ -23,6 +23,7 @@ import tempfile
 from pathlib import Path
 from typing import Any
 
+import pdk as kits
 from flow import pipeline
 from flow.sweep.runner import PDKS, labelled_space
 from flow.test_pipeline import MIGRATED, ROOT
@@ -148,7 +149,7 @@ def hashes(block: str, pdk: str | None) -> dict[str, str]:
 
 
 def installed() -> list[str]:
-    return [pdk for pdk in PDKS if importlib.util.find_spec(f"pdk.{pdk}.hdl21") is not None]
+    return [pdk for pdk in PDKS if kits.has(pdk, "hdl21")]
 
 
 def record(block: str) -> dict[str, dict[str, str]]:

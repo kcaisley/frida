@@ -26,9 +26,9 @@ import threading
 import time
 import traceback
 from importlib import import_module
-from importlib.util import find_spec
 from pathlib import Path
 
+import pdk as kits
 from flow.layout.signoff import _gdscheck_runs, _lvs_findings, _markers, gdscheck_label
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -64,10 +64,10 @@ def checks(pdk: str) -> dict:
     if runs:
         drc.append(gdscheck_label(pdk))
     lvs = None
-    if find_spec(f"pdk.{pdk}.klayout"):
-        if find_spec(f"pdk.{pdk}.klayout.lvs"):
+    if kits.has(pdk, "klayout"):
+        if kits.has(pdk, "klayout.lvs"):
             lvs = "KLayout"
-        elif find_spec(f"pdk.{pdk}.klayout.klayout_lvs"):
+        elif kits.has(pdk, "klayout.klayout_lvs"):
             lvs = "KLayout (approximate)"
     return {"drc": drc, "lvs": lvs}
 

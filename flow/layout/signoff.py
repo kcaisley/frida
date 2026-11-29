@@ -25,13 +25,13 @@ import time
 from dataclasses import asdict, dataclass, fields, is_dataclass
 from enum import Enum, auto
 from importlib import import_module
-from importlib.util import find_spec
 from pathlib import Path
 from typing import Any, Literal
 
 import yaml
 from klayout import db
 
+import pdk as kits
 from flow.layout import kpex
 from flow.layout.build import route_opens
 from flow.layout.kpex import Engine, Extractor
@@ -531,13 +531,13 @@ def open_lvs(
     (``flow.layout.klayout_lvs``, MOS devices and their wiring); the verdict (None: the kit has none
     of them), the LVS database and which deck ran. Its first mismatches are logged."""
     log = logging.getLogger("klayout.lvs")
-    if find_spec(f"pdk.{pdk}.klayout.lvs"):
+    if kits.has(pdk, "klayout.lvs"):
         correct, _found = import_module(f"pdk.{pdk}.klayout.lvs").lvs(gds, top, source, source_top, run_dir)
         reports, deck = sorted(run_dir.rglob("*.lvsdb")), "KLayout"
-    elif find_spec(f"pdk.{pdk}.klayout.klayout_lvs"):
+    elif kits.has(pdk, "klayout.klayout_lvs"):
         correct = import_module(f"pdk.{pdk}.klayout.klayout_lvs").lvs(str(gds), top, str(source), source_top)
         reports, deck = [Path(f"{gds}.lvsdb")], "KLayout (approximate deck)"
-    elif find_spec(f"pdk.{pdk}.layout.tech"):
+    elif kits.has(pdk, "layout.tech"):
         from flow.layout.klayout_lvs import lvs as generic
 
         tech = import_module(f"pdk.{pdk}.layout.tech")

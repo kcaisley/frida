@@ -99,6 +99,8 @@ def test_an_optimization_runs_its_study_and_the_viewer_keeps_its_command(monkeyp
     calls = []
     monkeypatch.setattr(opt, "optimize", lambda *args: calls.append(("opt", *args)))
     monkeypatch.setattr(server, "serve", lambda port, host: calls.append(("serve", port, host)))
+    # the dispatch is what is tested, with the kit or without (a run skips a PDK whose kit is not here)
+    monkeypatch.setattr(cli, "_kit", lambda pdk: True)
     cli.main(["--block", "comp", "--run", "adc_12bit"])
     cli.main(["web.serve"])
     # its 48 workers, at most this machine's processors (CI's has 4)

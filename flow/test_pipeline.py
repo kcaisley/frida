@@ -30,6 +30,7 @@ from pathlib import Path
 import hdl21 as h
 import pytest
 
+import pdk as kits
 from flow import pipeline
 from flow.sweep.runner import sweep_blocks
 
@@ -420,7 +421,7 @@ def _optimizable(block: str, Params, stage: dict) -> set[str]:
     from flow.sweep.runner import PDKS
 
     for pdk in PDKS:
-        installed = importlib.util.find_spec(f"pdk.{pdk}.hdl21") is not None
+        installed = kits.has(pdk, "hdl21")
         found = {
             o.name: o.problem(pdk)
             for o in optimizations
