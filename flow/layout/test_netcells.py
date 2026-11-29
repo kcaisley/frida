@@ -29,7 +29,7 @@ def closed_wells(gap_in_spaces: float) -> tuple[int, int]:
     return nw.count(), int((nw ^ box.merged()).area())
 
 
-@pytest.mark.skipif(PDK is None, reason="no PDK submodule checked out")
+@pytest.mark.skipif(PDK is None, reason="no kit installed")
 def test_a_well_notch_within_the_space_is_closed_and_a_wider_one_kept() -> None:
     assert in_pdk(PDK, "flow.layout.test_netcells", "closed_wells", 0.9) == (1, 0)
     count, extra = in_pdk(PDK, "flow.layout.test_netcells", "closed_wells", 1.5)

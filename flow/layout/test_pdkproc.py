@@ -9,7 +9,7 @@ from .pdkproc import ROOT, pdk_value
 PDKS = [p.parts[-3] for p in sorted(ROOT.glob("pdk/*/layout/tech.py"))]
 
 
-@pytest.mark.skipif(len(PDKS) < 2, reason="needs two PDK submodules")
+@pytest.mark.skipif(len(PDKS) < 2, reason="needs two kits")
 def test_each_pdk_gets_its_own_tech_in_one_test_process() -> None:
     first, second = PDKS[:2]
     for pdk in (first, second, first):

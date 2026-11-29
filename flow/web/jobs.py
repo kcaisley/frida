@@ -52,7 +52,7 @@ def _unavailable(pdk: str) -> str | None:
     from flow.layout.run import ALIGN_HOME
 
     if not (ROOT / "pdk" / pdk / "layout/tech.py").is_file():
-        return "its PDK submodule is not checked out"
+        return "its kit is not installed (pdk/<kit> links to ../pdk/<kit>)"
     if not (ALIGN_HOME / "general/bin/python").is_file():
         return f"no ALIGN install at {ALIGN_HOME} (ALIGN_HOME)"
     return None

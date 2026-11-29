@@ -3,7 +3,7 @@
 #
 #     frida-core @ https://github.com/kcaisley/frida/archive/<commit>.zip#subdirectory=frida_core
 #
-# (the repository's archive, not its git URL: an archive holds no submodules, so nothing private is
+# (the repository holds no kit: pdk/<kit> are links to repositories beside it, so nothing private is
 # fetched). FRIDA itself ships this same folder in its own package (the root pyproject.toml).
 
 [build-system]

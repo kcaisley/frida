@@ -4,9 +4,7 @@ import pytest
 
 from .pdkproc import ROOT, in_pdk
 
-needs_tsmc28 = pytest.mark.skipif(
-    not (ROOT / "pdk/tsmc28/layout/tech.py").is_file(), reason="needs the tsmc28 PDK submodule"
-)
+needs_tsmc28 = pytest.mark.skipif(not (ROOT / "pdk/tsmc28/layout/tech.py").is_file(), reason="needs the tsmc28 kit")
 
 
 def site_gap_fill() -> tuple[int, bool]:

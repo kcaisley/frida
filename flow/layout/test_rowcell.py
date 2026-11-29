@@ -8,9 +8,7 @@ from .pdkproc import ROOT, in_pdk
 
 DevSpec = tuple[str, int, int, int, str, str, str]  # rowcell.Dev: name, L, W per finger, fingers, d, g, s
 
-needs_tsmc28 = pytest.mark.skipif(
-    not (ROOT / "pdk/tsmc28/layout/tech.py").is_file(), reason="needs the tsmc28 PDK submodule"
-)
+needs_tsmc28 = pytest.mark.skipif(not (ROOT / "pdk/tsmc28/layout/tech.py").is_file(), reason="needs the tsmc28 kit")
 
 
 def via2_gaps(

@@ -2,7 +2,7 @@
 
 > The cIcCreator and laygo flows were removed on 2026-10-27 (ALIGN draws every layout), and later the legacy caparray generator with the legacy DAC (the converter's DAC is `flow/capdac`); their entries below are history.
 
-Progress tracker for the layout flows and the PDK submodules. Tick items as they land.
+Progress tracker for the layout flows and the kits. Tick items as they land.
 
 ## One PDK description, one geometry library
 

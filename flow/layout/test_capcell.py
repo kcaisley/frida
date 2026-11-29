@@ -5,9 +5,7 @@ import pytest
 
 from .pdkproc import ROOT, in_pdk
 
-needs_ihp130 = pytest.mark.skipif(
-    not (ROOT / "pdk/ihp130/layout/tech.py").is_file(), reason="needs the ihp130 PDK submodule"
-)
+needs_ihp130 = pytest.mark.skipif(not (ROOT / "pdk/ihp130/layout/tech.py").is_file(), reason="needs the ihp130 kit")
 
 PITCH, HALF = 420, 100  # IHP130's M2 tracks (layers.json) and half a route's wire
 

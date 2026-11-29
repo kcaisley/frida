@@ -1,5 +1,5 @@
 """The superproject holds no PDK's data: numbers, rules, library cells and layouts live in the
-PDK submodules (pdk/<pdk>/), which the flows read through each PDK's ``layout/tech.py``.
+kits (pdk/<pdk>/), which the flows read through each PDK's ``layout/tech.py``.
 
 Scanned: every tracked or untracked (not ignored) file outside pdk/, libs/ and build/. FRIDA's own
 netlists and HDL (design/spice, design/hdl) are the design, so they may name the cells they
@@ -17,7 +17,7 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 SKIP = ("libs/", "build/", "design/spice/", "design/hdl/", "test/test_pdk_agnostic.py")
-PDKS = re.compile(r"pdk/[^/]+/")  # the submodules (pdk/README.md and pdk/test_*.py are the superproject's)
+PDKS = re.compile(r"pdk/[^/]+/")  # the kits' own files (pdk/README.md and pdk/test_*.py are this repository's)
 LAYOUT = (".gds", ".gds.gz", ".oas", ".oasis")
 # a foundry design-rule ID: layer, check, number (PO.S.2, VIA1.R.4, M2.A.2, NW.EN.1, DRM.R.1, M7.DN.1)
 RULE = re.compile(
@@ -82,7 +82,7 @@ def test_no_layout_files_outside_the_pdks() -> None:
 
 def test_no_foundry_rules_kits_or_library_cells() -> None:
     if not list(ROOT.glob("pdk/*/layout/tech.py")):
-        pytest.skip("no PDK submodules checked out")
+        pytest.skip("no kit installed")
     cells = _library_names()
     found = []
     for f in _files():

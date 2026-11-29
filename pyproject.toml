@@ -204,7 +204,8 @@ banned-from = [
 ]
 
 [tool.ruff.lint.isort]
-# PDK submodules are intentionally absent from the public Ruff CI checkout.
+# The kits are intentionally absent from the public Ruff CI checkout (pdk/<kit> links to a
+# repository beside this one).
 known-first-party = ["flow", "frida_core", "pdk"]
 
 [tool.ruff.lint.per-file-ignores]

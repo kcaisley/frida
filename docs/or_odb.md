@@ -135,5 +135,5 @@ d.evalTclString(f"write_def {script_dir}/{cell}_placed_routed.def")
 
 ## Further reading
 
-- `pdk/tsmc65/docs/openroad.md` (private PDK submodule) — full TCL command reference for OpenROAD
+- `pdk/tsmc65/docs/openroad.md` (private kit) — full TCL command reference for OpenROAD
 - OpenROAD ODB unit tests: `src/odb/test/unitTestsPython/` in the OpenROAD source tree — the most complete examples of the `odb` Python API

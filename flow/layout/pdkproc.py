@@ -28,7 +28,9 @@ def pdk_paths(pdk: str) -> list[str]:
 
     layout = ROOT / "pdk" / pdk / "layout"
     if not (layout / "tech.py").is_file():
-        raise FileNotFoundError(f"pdk/{pdk}/layout/tech.py is missing; is the PDK submodule checked out?")
+        raise FileNotFoundError(
+            f"pdk/{pdk}/layout/tech.py is missing; is the kit there (pdk/{pdk} links to ../pdk/{pdk} beside the checkout)?"
+        )
     return [str(layout), str(ROOT / "flow" / "layout" / "rows")]
 
 

@@ -2,7 +2,7 @@
 
 Circuit-specific inputs of the comparator layout flows, besides the generator itself. The flows themselves are circuit-agnostic:
 the ALIGN driver is in `flow/layout`, the row cells it draws in `flow/layout/rows`,
-and each PDK's values in `pdk/<tech>/layout` (e.g. `pdk/tsmc65/layout/README.md`, in the private PDK submodule).
+and each PDK's values in `pdk/<tech>/layout` (e.g. `pdk/tsmc65/layout/README.md`, in the private kit).
 Everything they produce goes to `build/layout/comp/<target>/<timestamp>/`.
 
 - `comp_frida1.json`, `comp_c040.json` — hand-written floorplans: rows top first, each left to
