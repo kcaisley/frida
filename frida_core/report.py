@@ -117,9 +117,11 @@ def page_css() -> str:
         "body { max-width: 90rem; margin: 0 auto; padding: 0 1rem 2rem; }\n"
         "img, svg { max-width: 100%; height: auto; }\n"
         "table { border-collapse: collapse; } th, td { border: 1px solid CanvasText; padding: .2em .5em; text-align: left; }\n"
-        "th.n, td.n { text-align: right; }\n"
+        "th.n, td.n { text-align: right; white-space: nowrap; }\n"
         "td.pass { color: var(--s3); } td.fail { color: var(--s2); } td.held { color: var(--s4); }\n"
         "pre { overflow-x: auto; }\n"
+        # an image drawn for a white page (a schematic) keeps one on a dark page
+        "img.paper { background: #fff; }\n"
         ".row { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 1em 3em; align-items: start; }\n"
         "@media (max-width: 60em) { .row { grid-template-columns: minmax(0, 1fr); } }\n"
         ".row > :first-child table { width: 100%; } .row table + table { margin-top: 1em; }\n"

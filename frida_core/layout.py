@@ -57,6 +57,11 @@ class Geometry:
     layers: dict[str, list[Polygon]]
     box: tuple[float, float, float, float]
     labels: list[Label] = field(default_factory=list)
+    micron: float = 1000.0  # its units to a µm (a GDS's nm: 1000), for what is given in µm (a check's boxes, heights)
+
+    def points(self) -> int:
+        """How many corners its shapes have in all (what a drawing of it weighs)."""
+        return sum(len(ring) for polygons in self.layers.values() for polygon in polygons for ring in polygon)
 
     @classmethod
     def from_json(cls, record: Mapping[str, Any]) -> Geometry:
@@ -73,7 +78,8 @@ class Geometry:
                 polygons.append([[(ring[i], ring[i + 1]) for i in range(0, len(ring), 2)] for ring in rings])
             layers[layer["key"]] = polygons
         labels = [Label(label["text"], label["x"], label["y"]) for label in record.get("labels", [])]
-        return cls(layers, tuple(record["bbox"]), labels)
+        x0, y0, x1, y1 = record["bbox"]
+        return cls(layers, (x0, y0, x1, y1), labels, 1 / record.get("dbu", 0.001))
 
     def ordered(self) -> list[str]:
         """The layers that hold shapes, in drawing order (``palette.layer``'s)."""
@@ -116,7 +122,7 @@ def read_gds(path: Path, layers: Mapping[str, tuple[int, int] | None], cell: str
     else:
         bbox = top.bbox()
         box = (bbox.left, bbox.bottom, bbox.right, bbox.top)
-    return Geometry(shapes, box, labels)
+    return Geometry(shapes, box, labels, 1 / layout.dbu)
 
 
 def title(key: str) -> str:
