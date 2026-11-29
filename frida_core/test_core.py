@@ -341,6 +341,8 @@ def test_a_map_takes_the_form_of_its_outlines_and_runs_smooth_inside_them(tmp_pa
     parsed(text)
     assert '<clipPath id="drop-clip"><path clip-rule="evenodd" d="M' in text and text.count("Z") >= 2
     assert 'style="image-rendering: auto" clip-path="url(#drop-clip)"' in text
+    # a flat board at one scale for x and y: the figure no higher than its frame needs, not a plot's 440
+    assert float(parsed(text).get("viewBox").split()[3]) < 300
     assert "image-rendering: pixelated" in svg.svg(
         Plot("m", "", "x", "y", [], {}, heatmap=Heatmap([0.0, 1.0], [0.0, 1.0], [[1.0]], "n"))
     )

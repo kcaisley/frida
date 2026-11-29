@@ -573,6 +573,10 @@ def svg(spec: Plot | Figure, *, standalone: bool = True, ident: str | None = Non
         left, top, right, bottom = _margins(spec, x, y)
         height = 440.0
         box = _fitted(_Box(left, top, width - right, height - bottom, x, y), spec)
+        if box.top > top:  # lowered for an equal scale (a flat board): the figure no higher than its frame needs
+            spare = box.top - top
+            box = _Box(box.left, top, box.right, box.bottom - spare, x, y)
+            height -= 2 * spare
         body, title = _panel(spec, box, ident), spec.title or spec.name
     else:
         columns = max(1, spec.columns)
