@@ -12,10 +12,10 @@
   }
 }
 \usepackage{xcolor}
-\definecolor{NordBlue}{HTML}{5E81AC}
-\definecolor{NordPanel}{HTML}{ECEFF4}
-\definecolor{NordGuide}{HTML}{D8DEE9}
-\definecolor{NordRed}{HTML}{BF616A}
+\definecolor{AdwBlue}{HTML}{3584E4}
+\definecolor{AdwRule}{HTML}{DEDDDA}
+\definecolor{AdwQuiet}{HTML}{9A9996}
+\definecolor{AdwRed}{HTML}{E01B24}
 \begin{document}
 \begin{tikztimingtable}[
   timing/xunit=0.08140cm,
@@ -23,7 +23,7 @@
   timing/rowdist=1.75,
   timing/coldist=2,
   timing/slope=0,
-  timing/name/.append style={anchor=east,yshift=0.275cm,font=\ttfamily\small,text=NordBlue},
+  timing/name/.append style={anchor=east,yshift=0.275cm,font=\ttfamily\small,text=AdwBlue},
   draw=black,line width=0.85pt]
   init & 4L 4H 156L 4H 4L \\
   samp & 8L 20H 140L 4H \\
@@ -35,16 +35,16 @@
       \pgfmathsetmacro{\base}{-\row*1.75}
       \foreach \level in {0,1} {
         \pgfmathsetmacro{\guideheight}{\base+\level}
-        \draw[NordGuide,densely dotted,line width=0.5pt] (0,\guideheight) -- (172,\guideheight);
+        \draw[AdwQuiet,densely dotted,line width=0.5pt] (0,\guideheight) -- (172,\guideheight);
       }
     }
     \foreach \sym in {0,4,8,12,16,20,24,28,32,36,40,44,48,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116,120,124,128,132,136,140,144,148,152,156,160,164,168} {
       \pgfmathsetmacro{\pos}{4+\sym}
-      \draw[NordPanel,line width=0.35pt] (\pos,1.2) -- (\pos,-5.65);
+      \draw[AdwRule,line width=0.35pt] (\pos,1.2) -- (\pos,-5.65);
     }
   \end{pgfonlayer}
-  \draw[NordRed,dashed,line width=0.8pt] (4,1.2) -- (4,-5.65);
-  \draw[NordRed,dashed,line width=0.8pt] (164,1.2) -- (164,-5.65);
+  \draw[AdwRed,dashed,line width=0.8pt] (4,1.2) -- (4,-5.65);
+  \draw[AdwRed,dashed,line width=0.8pt] (164,1.2) -- (164,-5.65);
   \draw[edge arrow] (2,-2.5) -- (2,-3.5);
   \draw[edge arrow] (28,-3.5) -- (28,-2.5);
   \draw[edge arrow] (34,-2.5) -- (34,-3.5);

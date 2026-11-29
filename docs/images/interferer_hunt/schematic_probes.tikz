@@ -34,8 +34,8 @@
   \def\schematic@highlight{,#2,}%
   \begin{tikzpicture}[
     x=1mm, y=-1mm,
-    schematicarrow/.style={draw=NordRed, line width=3.5mm, -{Triangle[length=14mm, width=14mm]}, shorten >=1.5mm},
-    schematicbox/.style={draw=NordOrange, line width=1.8mm, dash pattern=on 6mm off 4mm, rounded corners=3mm},
+    schematicarrow/.style={draw=AdwRed, line width=3.5mm, -{Triangle[length=14mm, width=14mm]}, shorten >=1.5mm},
+    schematicbox/.style={draw=AdwOrange, line width=1.8mm, dash pattern=on 6mm off 4mm, rounded corners=3mm},
   ]
     \node[inner sep=0pt, anchor=north west] at (0,0)
       {\includegraphics[width=420mm]{../images/interferer_hunt/frida65A_schematic.pdf}};

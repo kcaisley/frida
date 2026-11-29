@@ -26,10 +26,10 @@
 \newcommand{\FlowEdgeHigh}{0.667}
 \tikzset{
   flowdiagram/.style={x=\linewidth, y=1cm, font=\scriptsize},
-  flowinput/.style={draw=NordGreen!80!black, rounded corners=2pt, line width=0.8pt, fill=NordGreen!16, align=left, inner sep=6pt},
-  flowengine/.style={draw=NordRed!85!black, rounded corners=2pt, line width=0.8pt, fill=NordRed!12, align=left, inner sep=6pt},
-  flowartifact/.style={draw=NordBlue!85!black, rounded corners=2pt, line width=0.7pt, fill=NordBlue!7, align=left, inner sep=7pt},
-  flowarrow/.style={-{Stealth[length=3mm]}, line width=0.8pt, draw=NordBody},
+  flowinput/.style={draw=AdwGreen!80!black, rounded corners=2pt, line width=0.8pt, fill=AdwGreen!16, align=left, inner sep=6pt},
+  flowengine/.style={draw=AdwRed!85!black, rounded corners=2pt, line width=0.8pt, fill=AdwRed!12, align=left, inner sep=6pt},
+  flowartifact/.style={draw=AdwBlue!85!black, rounded corners=2pt, line width=0.7pt, fill=AdwBlue!7, align=left, inner sep=7pt},
+  flowarrow/.style={-{Stealth[length=3mm]}, line width=0.8pt, draw=AdwInk},
 }
 
 \title{Programmatic analog IC design\\{\large without reinventing the wheel}}
@@ -78,21 +78,21 @@
   \frametitle{A sad (far too frequent) story}
   \begin{center}
   \begin{tikzpicture}[
-    terminal/.style={draw=NordBody, rounded corners=4pt, line width=0.9pt, fill=NordBody!7, inner sep=0pt},
-    titlebar/.style={fill=NordBody, rounded corners=4pt},
+    terminal/.style={draw=AdwInk, rounded corners=4pt, line width=0.9pt, fill=AdwInk!7, inner sep=0pt},
+    titlebar/.style={fill=AdwInk, rounded corners=4pt},
     control/.style={circle, minimum size=6pt, inner sep=0pt},
     termtext/.style={font=\ttfamily\scriptsize, text=black, anchor=north west},
   ]
     \node[terminal, minimum width=0.78\linewidth, minimum height=0.58\textheight, anchor=north west] (term) at (0,0) {};
     \path[titlebar] (term.north west) rectangle ([yshift=-0.50cm]term.north east);
-    \fill[NordRed]    ([xshift=0.28cm,yshift=-0.25cm]term.north west) circle[radius=3pt];
-    \fill[NordOrange] ([xshift=0.52cm,yshift=-0.25cm]term.north west) circle[radius=3pt];
-    \fill[NordGreen]  ([xshift=0.76cm,yshift=-0.25cm]term.north west) circle[radius=3pt];
+    \fill[AdwRed]    ([xshift=0.28cm,yshift=-0.25cm]term.north west) circle[radius=3pt];
+    \fill[AdwOrange] ([xshift=0.52cm,yshift=-0.25cm]term.north west) circle[radius=3pt];
+    \fill[AdwGreen]  ([xshift=0.76cm,yshift=-0.25cm]term.north west) circle[radius=3pt];
     \node[font=\ttfamily\scriptsize, text=white, anchor=west] at ([xshift=1.05cm,yshift=-0.25cm]term.north west) {kennedy@frida:/design/netlists};
 
     \node[termtext] at ([xshift=0.40cm,yshift=-0.78cm]term.north west) {\begin{tabular}{@{}lll@{}}
-      \multicolumn{3}{@{}l@{}}{\textcolor{NordGreen!55!black}{\$} ls -lht}\\[1pt]
-      \textcolor{NordBody}{date} & \textcolor{NordBody}{size} & \textcolor{NordBody}{name}\\
+      \multicolumn{3}{@{}l@{}}{\textcolor{AdwGreen!55!black}{\$} ls -lht}\\[1pt]
+      \textcolor{AdwInk}{date} & \textcolor{AdwInk}{size} & \textcolor{AdwInk}{name}\\
       Jun 12 18:31 & 18K & preamp.sp\\
       Jun 13 00:07 & 19K & preamp\_v2.sp\\
       Jun 13 03:42 & 22K & preamp\_v3.sp\\
@@ -121,25 +121,25 @@
   \begin{minipage}{0.88\textwidth}
   \begin{columns}[T,totalwidth=\textwidth]
     \begin{column}{0.45\textwidth}
-      \textcolor{NordGreen!55!black}{\large Pros}
+      \textcolor{AdwGreen!55!black}{\large Pros}
       \vspace{0.5em}
       \begin{itemize}
-        \item[\textcolor{NordGreen!65!black}{\Large $\checkmark$}] Revision control in plaintext
-        \item[\textcolor{NordGreen!65!black}{\Large $\checkmark$}] Easier collaborative work
-        \item[\textcolor{NordGreen!65!black}{\Large $\checkmark$}] More reproducible workflows*
-        \item[\textcolor{NordGreen!65!black}{\Large $\checkmark$}] Design changes faster
-        \item[\textcolor{NordGreen!65!black}{\Large $\checkmark$}] Sweep many design options
+        \item[\textcolor{AdwGreen!65!black}{\Large $\checkmark$}] Revision control in plaintext
+        \item[\textcolor{AdwGreen!65!black}{\Large $\checkmark$}] Easier collaborative work
+        \item[\textcolor{AdwGreen!65!black}{\Large $\checkmark$}] More reproducible workflows*
+        \item[\textcolor{AdwGreen!65!black}{\Large $\checkmark$}] Design changes faster
+        \item[\textcolor{AdwGreen!65!black}{\Large $\checkmark$}] Sweep many design options
       \end{itemize}
     \end{column}
     \hfill
     \begin{column}{0.45\textwidth}
-      \textcolor{NordRed!85!black}{\large Cons}
+      \textcolor{AdwRed!85!black}{\large Cons}
       \vspace{0.5em}
       \begin{itemize}
-        \item[\textcolor{NordRed!85!black}{\Large $\checkmark$}] Code is an additional and unfamiliar abstraction
-        \item[\textcolor{NordRed!85!black}{\Large $\checkmark$}] Netlists poorly show intent
-        \item[\textcolor{NordRed!85!black}{\Large $\checkmark$}] Connectivity mistakes difficult to catch
-        \item[\textcolor{NordRed!85!black}{\Large $\checkmark$}] Initial design is very slow
+        \item[\textcolor{AdwRed!85!black}{\Large $\checkmark$}] Code is an additional and unfamiliar abstraction
+        \item[\textcolor{AdwRed!85!black}{\Large $\checkmark$}] Netlists poorly show intent
+        \item[\textcolor{AdwRed!85!black}{\Large $\checkmark$}] Connectivity mistakes difficult to catch
+        \item[\textcolor{AdwRed!85!black}{\Large $\checkmark$}] Initial design is very slow
       \end{itemize}
     \end{column}
   \end{columns}
@@ -164,24 +164,24 @@
   \begin{columns}[c,totalwidth=0.95\textwidth]
     \begin{column}{0.50\textwidth}
       \centering
-      {\normalsize\textcolor{NordBody}{From system arch\ldots}\par}\vspace{0.8ex}
+      {\normalsize\textcolor{AdwInk}{From system arch\ldots}\par}\vspace{0.8ex}
       \includegraphics[width=\linewidth]{images/adc_block.pdf}
     \end{column}
     \begin{column}{0.05\textwidth}
       \centering
       \begin{tikzpicture}[x=\linewidth,y=1cm]
-        \draw[-{Triangle[length=2mm,width=2.6mm]}, line width=0.9pt, draw=NordBody!35] (0.10,0) -- (0.90,0);
+        \draw[-{Triangle[length=2mm,width=2.6mm]}, line width=0.9pt, draw=AdwInk!35] (0.10,0) -- (0.90,0);
       \end{tikzpicture}
     \end{column}
     \begin{column}{0.40\textwidth}
       \centering
-      {\normalsize\textcolor{NordBody}{\ldots to GDS}\par}\vspace{0.8ex}
+      {\normalsize\textcolor{AdwInk}{\ldots to GDS}\par}\vspace{0.8ex}
       \includegraphics[width=\linewidth,height=0.66\textheight,keepaspectratio]{images/frida_adc.png}
     \end{column}
   \end{columns}
 
   \vspace{1.4ex}
-  {\normalsize\textcolor{NordBody}{Pragmatic constraint: No new tools; just combine existing code-based options}}
+  {\normalsize\textcolor{AdwInk}{Pragmatic constraint: No new tools; just combine existing code-based options}}
   \end{center}
   \note{\begin{itemize}
     \item I build this ADC for image-sensor readout.
@@ -259,10 +259,10 @@
     \node[flowinput, text width=\FlowParamW, anchor=west] (params) at (\FlowLeftX,0) {
       \FlowTitle{Params}
       \FlowCodeBlock{\FlowCodeFont}{
-        \textcolor{NordBlue}{win}=8\\
-        \textcolor{NordBlue}{wtop}=2\\
-        \textcolor{NordBlue}{wtail}=4\\
-        \textcolor{NordBlue}{ltail}=2
+        \textcolor{AdwBlue}{win}=8\\
+        \textcolor{AdwBlue}{wtop}=2\\
+        \textcolor{AdwBlue}{wtail}=4\\
+        \textcolor{AdwBlue}{ltail}=2
       }
     };
 
@@ -270,12 +270,12 @@
       \FlowTitle{Parameterized netlist}
       \FlowCodeBlock{\FlowCodeFont}{
         .subckt preamp inn inp clk xp xn\\
-        .param \textcolor{NordBlue}{win}=8 \textcolor{NordBlue}{wtop}=2 \textcolor{NordBlue}{wtail}=4 \textcolor{NordBlue}{ltail}=2\\
-        MP1 xp clk vdd vdd pch w=\textcolor{NordBlue}{wtop}*60n l=100n\\
-        MP2 xn clk vdd vdd pch w=\textcolor{NordBlue}{wtop}*60n l=100n\\
-        MN1 xp inn nsrc vss nch w=\textcolor{NordBlue}{win}*60n l=100n\\
-        MN2 xn inp nsrc vss nch w=\textcolor{NordBlue}{win}*60n l=100n\\
-        MN3 nsrc clk vss vss nch w=\textcolor{NordBlue}{wtail}*60n l=\textcolor{NordBlue}{ltail}*100n\\
+        .param \textcolor{AdwBlue}{win}=8 \textcolor{AdwBlue}{wtop}=2 \textcolor{AdwBlue}{wtail}=4 \textcolor{AdwBlue}{ltail}=2\\
+        MP1 xp clk vdd vdd pch w=\textcolor{AdwBlue}{wtop}*60n l=100n\\
+        MP2 xn clk vdd vdd pch w=\textcolor{AdwBlue}{wtop}*60n l=100n\\
+        MN1 xp inn nsrc vss nch w=\textcolor{AdwBlue}{win}*60n l=100n\\
+        MN2 xn inp nsrc vss nch w=\textcolor{AdwBlue}{win}*60n l=100n\\
+        MN3 nsrc clk vss vss nch w=\textcolor{AdwBlue}{wtail}*60n l=\textcolor{AdwBlue}{ltail}*100n\\
         .ends preamp
       }
     };
@@ -304,9 +304,9 @@
   \end{tikzpicture}
   \end{center}
   \begin{tikzpicture}[remember picture, overlay]
-    \node[anchor=south west, text width=0.28\linewidth, align=right, text=NordBody]
+    \node[anchor=south west, text width=0.28\linewidth, align=right, text=AdwInk]
       at ([xshift=0.55cm,yshift=0.63cm]current page.south west) {
-        \scriptsize Tip: {\setlength{\fboxsep}{1.2pt}\colorbox{NordPanel}{\texttt{netlistsvg}}} is the best existing option for automatic schematic visualization
+        \scriptsize Tip: {\setlength{\fboxsep}{1.2pt}\colorbox{AdwPanel}{\texttt{netlistsvg}}} is the best existing option for automatic schematic visualization
       };
     \node[anchor=south west, inner sep=0pt]
       at ([xshift=4.75cm,yshift=0.25cm]current page.south west) {
@@ -327,12 +327,12 @@
     \node[flowinput, text width=\FlowInputW, anchor=west] (params) at (\FlowLeftX,0.95) {
       \FlowTitle{Params}
       \FlowCodeBlock{\FlowCodeFont}{
-        [\textcolor{NordBlue}{win}=8, \textcolor{NordBlue}{wtop}=2,\\
-        \textcolor{NordBlue}{wtail}=4, \textcolor{NordBlue}{ltail}=2,\\
-        \textcolor{NordBlue}{topo\_in}=nmos,\\
-        \textcolor{NordBlue}{topo\_pow}=dyn,\\
-        \textcolor{NordBlue}{tech}=65,\\
-        \textcolor{NordBlue}{format}=spice]
+        [\textcolor{AdwBlue}{win}=8, \textcolor{AdwBlue}{wtop}=2,\\
+        \textcolor{AdwBlue}{wtail}=4, \textcolor{AdwBlue}{ltail}=2,\\
+        \textcolor{AdwBlue}{topo\_in}=nmos,\\
+        \textcolor{AdwBlue}{topo\_pow}=dyn,\\
+        \textcolor{AdwBlue}{tech}=65,\\
+        \textcolor{AdwBlue}{format}=spice]
       }
     };
     \node[flowinput, text width=\FlowInputW, anchor=west] (tech) at (\FlowLeftX,-1.15) {
@@ -340,16 +340,16 @@
       \FlowCodeBlock{\FlowCodeFont}{
         SPICE deck\\
         device flavors\\
-        \textcolor{NordGreen!55!black}{$\lambda$-dimensions}
+        \textcolor{AdwGreen!55!black}{$\lambda$-dimensions}
       }
     };
 
     \node[flowengine, text width=\FlowEngineW, anchor=west] (gen) at (\FlowMidX,0) {
       \FlowTitle{Generator (e.g. Hdl21)}
       \FlowCodeBlock{\FlowCodeFont}{
-        \textcolor{NordBlue}{def} build\_preamp(module, param):\\
-        \ \ \textcolor{NordBody}{[...impl...]}\\
-        \ \ \textcolor{NordPurple}{return} module
+        \textcolor{AdwBlue}{def} build\_preamp(module, param):\\
+        \ \ \textcolor{AdwInk}{[...impl...]}\\
+        \ \ \textcolor{AdwPurple}{return} module
       }
     };
 
@@ -377,7 +377,7 @@
   \end{tikzpicture}
   \end{center}
   \begin{tikzpicture}[remember picture, overlay]
-    \node[anchor=south, text width=0.88\linewidth, align=center, text=NordBody]
+    \node[anchor=south, text width=0.88\linewidth, align=center, text=AdwInk]
       at ([yshift=0.34cm]current page.south) {
         \scriptsize Tip: Some tools for netlist generation include Hdl21 \href{https://wiki.f-si.org/index.php?title=Open_(and_Closed)_Source_Analog_Design_with_Hdl21_\%26_VLSIR}{[FSiC 23]},\\
         Substrate \href{https://fossi-foundation.org/latch-up/2026\#substrate-a-statically-typed-framework-for-designing-highly-configurable-analog-and-mixed-signal-circuit-generators}{[Latch-Up 26]}, BAG \href{https://doi.org/10.1109/OJCAS.2024.3502641}{[OJCAS 25]}, and ORDec \href{https://wiki.f-si.org/index.php?title=ORDeC:_Progress_in_text-driven_analog_IC_design_from_schematic_to_layout}{[FSiC 26]}.
@@ -401,12 +401,12 @@
     \node[flowinput, text width=\FlowInputW, anchor=west] (params) at (\FlowLeftX,0.95) {
       \FlowTitle{Params}
       \FlowCodeBlock{\FlowCodeFont}{
-        [\textcolor{NordBlue}{win}=8, \textcolor{NordBlue}{wtop}=2,\\
-        \textcolor{NordBlue}{wtail}=4, \textcolor{NordBlue}{ltail}=2,\\
-        \textcolor{NordBlue}{topo\_in}=pmos,\\
-        \textcolor{NordBlue}{topo\_pow}=stat,\\
-        \textcolor{NordBlue}{tech}=28,\\
-        \textcolor{NordBlue}{format}=spice]
+        [\textcolor{AdwBlue}{win}=8, \textcolor{AdwBlue}{wtop}=2,\\
+        \textcolor{AdwBlue}{wtail}=4, \textcolor{AdwBlue}{ltail}=2,\\
+        \textcolor{AdwBlue}{topo\_in}=pmos,\\
+        \textcolor{AdwBlue}{topo\_pow}=stat,\\
+        \textcolor{AdwBlue}{tech}=28,\\
+        \textcolor{AdwBlue}{format}=spice]
       }
     };
     \node[flowinput, text width=\FlowInputW, anchor=west] (tech) at (\FlowLeftX,-1.15) {
@@ -414,16 +414,16 @@
       \FlowCodeBlock{\FlowCodeFont}{
         SPICE deck\\
         device flavors\\
-        \textcolor{NordGreen!55!black}{$\lambda$-dimensions}
+        \textcolor{AdwGreen!55!black}{$\lambda$-dimensions}
       }
     };
 
     \node[flowengine, text width=\FlowEngineW, anchor=west] (gen) at (\FlowMidX,0) {
       \FlowTitle{Generator (e.g. Hdl21)}
       \FlowCodeBlock{\FlowCodeFont}{
-        \textcolor{NordBlue}{def} build\_preamp(module, param):\\
-        \ \ \textcolor{NordBody}{[...impl...]}\\
-        \ \ \textcolor{NordPurple}{return} module
+        \textcolor{AdwBlue}{def} build\_preamp(module, param):\\
+        \ \ \textcolor{AdwInk}{[...impl...]}\\
+        \ \ \textcolor{AdwPurple}{return} module
       }
     };
 
@@ -463,19 +463,19 @@
   \frametitle{Netlist generation: User interface}
   \begin{center}
   \begin{tikzpicture}[
-    terminal/.style={draw=NordBody, rounded corners=4pt, line width=0.9pt, fill=NordBody!7, inner sep=0pt},
-    titlebar/.style={fill=NordBody, rounded corners=4pt},
+    terminal/.style={draw=AdwInk, rounded corners=4pt, line width=0.9pt, fill=AdwInk!7, inner sep=0pt},
+    titlebar/.style={fill=AdwInk, rounded corners=4pt},
     termtext/.style={font=\ttfamily\fontsize{6.0}{6.4}\selectfont, text=black, anchor=north west},
   ]
     \node[terminal, minimum width=0.78\linewidth, minimum height=0.56\textheight, anchor=north west] (term) at (0,0) {};
     \path[titlebar] (term.north west) rectangle ([yshift=-0.50cm]term.north east);
-    \fill[NordRed]    ([xshift=0.28cm,yshift=-0.25cm]term.north west) circle[radius=3pt];
-    \fill[NordOrange] ([xshift=0.52cm,yshift=-0.25cm]term.north west) circle[radius=3pt];
-    \fill[NordGreen]  ([xshift=0.76cm,yshift=-0.25cm]term.north west) circle[radius=3pt];
+    \fill[AdwRed]    ([xshift=0.28cm,yshift=-0.25cm]term.north west) circle[radius=3pt];
+    \fill[AdwOrange] ([xshift=0.52cm,yshift=-0.25cm]term.north west) circle[radius=3pt];
+    \fill[AdwGreen]  ([xshift=0.76cm,yshift=-0.25cm]term.north west) circle[radius=3pt];
     \node[font=\ttfamily\scriptsize, text=white, anchor=west] at ([xshift=1.05cm,yshift=-0.25cm]term.north west) {kcaisley@asiclab:\textasciitilde/frida};
 
     \node[termtext] at ([xshift=0.38cm,yshift=-0.78cm]term.north west) {\begin{tabular}{@{}l@{}}
-      \textcolor{NordGreen!55!black}{(.venv) \$} python -m flow.comp.subckt \textbackslash{}\\
+      \textcolor{AdwGreen!55!black}{(.venv) \$} python -m flow.comp.subckt \textbackslash{}\\
       \quad {-}{-}pdks \{ihp130,tsmc65,tsmc28\} {-}{-}format \{spectre\} \textbackslash{}\\
       \quad {-}{-}stages \{single,double\} {-}{-}input \{nmos,pmos\} {-}{-}bias \{dyn,sw\} \textbackslash{}\\
       \quad {-}{-}latch \{omit,clk,sig\} {-}{-}init \{omit,clk,sig\} {-}{-}diff\_w \{40,80\}\\[3pt]
@@ -486,15 +486,15 @@
       ------------------------------------------------------------\\
       Generated netlists: \textasciitilde/frida/build/\\
       ------------------------------------------------------------\\
-      \textcolor{NordBlue}{ihp130}    296 variants written\\
-      \textcolor{NordBlue}{tsmc65}    296 variants written\\
-      \textcolor{NordBlue}{tsmc28}    296 variants written
+      \textcolor{AdwBlue}{ihp130}    296 variants written\\
+      \textcolor{AdwBlue}{tsmc65}    296 variants written\\
+      \textcolor{AdwBlue}{tsmc28}    296 variants written
     \end{tabular}};
   \end{tikzpicture}
 
   \vspace{0.4ex}
-  {\footnotesize\textcolor{NordBody}{An actual example: }\href{https://github.com/kcaisley/frida/blob/main/flow/comp/subckt.py}{comp/subckt.py}\par
-  \scriptsize\textcolor{NordBody}{(\textasciitilde400 line generator script)}}
+  {\footnotesize\textcolor{AdwInk}{An actual example: }\href{https://github.com/kcaisley/frida/blob/main/flow/comp/subckt.py}{comp/subckt.py}\par
+  \scriptsize\textcolor{AdwInk}{(\textasciitilde400 line generator script)}}
   \end{center}
 \end{frame}
 
@@ -510,8 +510,8 @@
     y=1cm,
     font=\scriptsize,
     smallflowtext/.style={font=\ttfamily\tiny},
-    greyblock/.style={draw=NordBody!80, rounded corners=2pt, line width=0.8pt, fill=NordBody!10, align=center, inner sep=5pt},
-    tbflow/.style={-{Stealth[length=2.3mm]}, line width=0.8pt, draw=NordBody}
+    greyblock/.style={draw=AdwInk!80, rounded corners=2pt, line width=0.8pt, fill=AdwInk!10, align=center, inner sep=5pt},
+    tbflow/.style={-{Stealth[length=2.3mm]}, line width=0.8pt, draw=AdwInk}
   ]
     \node[flowinput, text width=0.08\linewidth, minimum height=1.65cm, anchor=west, align=center] (params) at (0.02,0) {
       \ttfamily\tiny params
@@ -563,8 +563,8 @@
     y=1cm,
     font=\scriptsize,
     smallflowtext/.style={font=\ttfamily\tiny},
-    greyblock/.style={draw=NordBody!80, rounded corners=2pt, line width=0.8pt, fill=NordBody!10, align=center, inner sep=5pt},
-    tbflow/.style={-{Stealth[length=2.3mm]}, line width=0.8pt, draw=NordBody}
+    greyblock/.style={draw=AdwInk!80, rounded corners=2pt, line width=0.8pt, fill=AdwInk!10, align=center, inner sep=5pt},
+    tbflow/.style={-{Stealth[length=2.3mm]}, line width=0.8pt, draw=AdwInk}
   ]
     \node[flowinput, text width=0.08\linewidth, minimum height=1.65cm, anchor=west, align=center] (params) at (0.02,0) {
       \ttfamily\tiny params
@@ -607,7 +607,7 @@
   \end{tikzpicture}
   \end{center}
   \begin{tikzpicture}[remember picture, overlay]
-    \node[anchor=south west, text width=0.42\linewidth, align=left, text=NordBody]
+    \node[anchor=south west, text width=0.42\linewidth, align=left, text=AdwInk]
       at ([xshift=0.55cm,yshift=0.45cm]current page.south west) {
         \scriptsize Tip: Convert outputs from all three experiment modalities to the same format, and reuse analysis and plotting code!
       };
@@ -632,7 +632,7 @@
     \makebox[\linewidth][c]{\includegraphics[width=1.18\linewidth,height=0.86\textheight,keepaspectratio]{images/frida_status.pdf}}
   \end{center}
   \begin{tikzpicture}[remember picture, overlay]
-    \node[anchor=north west, fill=white, inner sep=1pt, text=NordBlue, font=\Large]
+    \node[anchor=north west, fill=white, inner sep=1pt, text=AdwBlue, font=\Large]
       at ([xshift=0.30cm,yshift=-0.23cm]current page.north west) {Layout workflow: Klayout and OpenROAD};
   \end{tikzpicture}
   \note{\begin{itemize}
@@ -651,18 +651,18 @@
   \begin{columns}[T,onlytextwidth]
     \begin{column}{0.50\textwidth}
       \centering
-      {\normalsize\textcolor{NordBody}{ADC Core}\par}\vspace{0.8ex}
+      {\normalsize\textcolor{AdwInk}{ADC Core}\par}\vspace{0.8ex}
       \begin{tikzpicture}
         \node[inner sep=0pt] (adc) {\includegraphics[width=0.86\linewidth,height=0.66\textheight,keepaspectratio]{images/frida_adc.png}};
-        \draw[{Stealth[length=2mm]}-{Stealth[length=2mm]}, line width=0.7pt, draw=NordBlue]
-          ([yshift=-0.16cm]adc.south west) -- node[below,font=\scriptsize,text=NordBody]{60 µm} ([yshift=-0.16cm]adc.south east);
-        \draw[{Stealth[length=2mm]}-{Stealth[length=2mm]}, line width=0.7pt, draw=NordBlue]
-          ([xshift=-0.16cm]adc.south west) -- node[left,font=\scriptsize,text=NordBody]{60 µm} ([xshift=-0.16cm]adc.north west);
+        \draw[{Stealth[length=2mm]}-{Stealth[length=2mm]}, line width=0.7pt, draw=AdwBlue]
+          ([yshift=-0.16cm]adc.south west) -- node[below,font=\scriptsize,text=AdwInk]{60 µm} ([yshift=-0.16cm]adc.south east);
+        \draw[{Stealth[length=2mm]}-{Stealth[length=2mm]}, line width=0.7pt, draw=AdwBlue]
+          ([xshift=-0.16cm]adc.south west) -- node[left,font=\scriptsize,text=AdwInk]{60 µm} ([xshift=-0.16cm]adc.north west);
       \end{tikzpicture}
     \end{column}
     \begin{column}{0.50\textwidth}
       \centering
-      {\normalsize\textcolor{NordBody}{3D Render}\par}\vspace{0.8ex}
+      {\normalsize\textcolor{AdwInk}{3D Render}\par}\vspace{0.8ex}
       \includegraphics[width=0.94\linewidth,height=0.70\textheight,keepaspectratio]{images/frida_adc_3d.png}
     \end{column}
   \end{columns}
@@ -674,19 +674,19 @@
   \begin{columns}[T,onlytextwidth]
     \begin{column}{0.49\textwidth}
       \centering
-      {\large\textcolor{NordRed!85!black}{What NOT to do}\par}\vspace{0.8ex}
+      {\large\textcolor{AdwRed!85!black}{What NOT to do}\par}\vspace{0.8ex}
       \includegraphics[width=\linewidth,height=0.70\textheight,keepaspectratio]{images/comp_pnr_v1.png}
     \end{column}
     \begin{column}{0.48\textwidth}
       {\large OpenROAD wishlist}\vspace{0.8ex}
       \begin{itemize}\scriptsize
-        \item LEF abstract creation and checking: interested parties, but no one has developed it yet {\scriptsize\href{https://github.com/The-OpenROAD-Project/OpenROAD/issues/4872}{\textcolor{NordBlue}{\#4872}}}
+        \item LEF abstract creation and checking: interested parties, but no one has developed it yet {\scriptsize\href{https://github.com/The-OpenROAD-Project/OpenROAD/issues/4872}{\textcolor{AdwBlue}{\#4872}}}
         \item Liberty file generation: needed so \texttt{.sdc} timing constraints can be written
-        \item Multi-domain floorplanning: incomplete support for \texttt{.upf} multiple power domains in cell placement and power-grid generation {\scriptsize\href{https://github.com/The-OpenROAD-Project/OpenROAD/issues/5617}{\textcolor{NordBlue}{\#5617}}}
+        \item Multi-domain floorplanning: incomplete support for \texttt{.upf} multiple power domains in cell placement and power-grid generation {\scriptsize\href{https://github.com/The-OpenROAD-Project/OpenROAD/issues/5617}{\textcolor{AdwBlue}{\#5617}}}
         \item Cover macros: \texttt{COVER} macro placement blocks standard-cell placement, preventing passives over logic
         \item Placement constraints: no native support for cell or pin placement symmetry
         \item Routing constraints: non-default routes (NDRs) lack support for shielding, mirroring, or matching
-        \item Multi-cut vias: detailed routing lacks support, creating EM violations that require manual fixes {\scriptsize\href{https://github.com/The-OpenROAD-Project/OpenROAD/issues/3071}{\textcolor{NordBlue}{\#3071}}}
+        \item Multi-cut vias: detailed routing lacks support, creating EM violations that require manual fixes {\scriptsize\href{https://github.com/The-OpenROAD-Project/OpenROAD/issues/3071}{\textcolor{AdwBlue}{\#3071}}}
       \end{itemize}
     \end{column}
   \end{columns}
@@ -709,12 +709,12 @@
       \centering
       \begin{tikzpicture}
         \node[inner sep=0pt] (chip) {\includegraphics[width=0.88\linewidth,height=0.60\textheight,keepaspectratio]{images/frida_65A.png}};
-        \draw[{Stealth[length=2mm]}-{Stealth[length=2mm]}, line width=0.7pt, draw=NordBlue]
-          ([yshift=-0.18cm]chip.south west) -- node[below,font=\scriptsize,text=NordBody]{1 mm} ([yshift=-0.18cm]chip.south east);
-        \draw[{Stealth[length=2mm]}-{Stealth[length=2mm]}, line width=0.7pt, draw=NordBlue]
-          ([xshift=-0.18cm]chip.south west) -- node[left,font=\scriptsize,text=NordBody]{1 mm} ([xshift=-0.18cm]chip.north west);
+        \draw[{Stealth[length=2mm]}-{Stealth[length=2mm]}, line width=0.7pt, draw=AdwBlue]
+          ([yshift=-0.18cm]chip.south west) -- node[below,font=\scriptsize,text=AdwInk]{1 mm} ([yshift=-0.18cm]chip.south east);
+        \draw[{Stealth[length=2mm]}-{Stealth[length=2mm]}, line width=0.7pt, draw=AdwBlue]
+          ([xshift=-0.18cm]chip.south west) -- node[left,font=\scriptsize,text=AdwInk]{1 mm} ([xshift=-0.18cm]chip.north west);
       \end{tikzpicture}\\[5pt]
-      {\normalsize\textcolor{NordBody}{TSMC 65 nm LP}}
+      {\normalsize\textcolor{AdwInk}{TSMC 65 nm LP}}
     \end{column}
     \begin{column}{0.46\textwidth}
       \small
@@ -744,12 +744,12 @@
     \begin{column}{0.50\textwidth}
       \centering
       \includegraphics[width=\linewidth,height=0.64\textheight,keepaspectratio]{images/frida_65A.png}\\[5pt]
-      {\normalsize\textcolor{NordBody}{TSMC 65 nm}}
+      {\normalsize\textcolor{AdwInk}{TSMC 65 nm}}
     \end{column}
     \begin{column}{0.50\textwidth}
       \centering
       \includegraphics[width=\linewidth,height=0.64\textheight,keepaspectratio]{images/frida_130A.png}\\[5pt]
-      {\normalsize\textcolor{NordBody}{IHP 130 nm}}
+      {\normalsize\textcolor{AdwInk}{IHP 130 nm}}
     \end{column}
   \end{columns}
   \note{\begin{itemize}
@@ -764,12 +764,12 @@
     \begin{column}{0.50\textwidth}
       \centering
       \includegraphics[width=\linewidth,height=0.64\textheight,keepaspectratio]{images/frida_dieshot.png}\\[5pt]
-      {\normalsize\textcolor{NordBody}{Chip micrograph}}
+      {\normalsize\textcolor{AdwInk}{Chip micrograph}}
     \end{column}
     \begin{column}{0.50\textwidth}
       \centering
       \includegraphics[width=\linewidth,height=0.64\textheight,keepaspectratio]{images/fridascc.jpg}\\[5pt]
-      {\normalsize\textcolor{NordBody}{Test system}}
+      {\normalsize\textcolor{AdwInk}{Test system}}
     \end{column}
   \end{columns}
 \end{frame}
