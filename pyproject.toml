@@ -52,7 +52,7 @@ build-backend = "hatchling.build"
 allow-direct-references = true
 
 [tool.hatch.build.targets.wheel]
-packages = ["flow", "pdk"]
+packages = ["flow", "pdk", "frida_core"]
 
 [tool.uv]
 package = true
@@ -69,7 +69,7 @@ basil-daq = { path = "libs/basil", editable = true }
 typeCheckingMode = "recommended"
 # Scan only first-party code. libs/* stays importable via extraPaths;
 # build/ and docs/ are never walked, which keeps remote (Zed SSH) startup fast.
-include = ["flow", "pdk", "test", "design", "phys"]
+include = ["flow", "frida_core", "pdk", "test", "design", "phys"]
 exclude = [
     "**/node_modules",
     "**/__pycache__",
@@ -205,7 +205,7 @@ banned-from = [
 
 [tool.ruff.lint.isort]
 # PDK submodules are intentionally absent from the public Ruff CI checkout.
-known-first-party = ["flow", "pdk"]
+known-first-party = ["flow", "frida_core", "pdk"]
 
 [tool.ruff.lint.per-file-ignores]
 "pdk/**" = ["F401", "F403", "F405"]
@@ -213,7 +213,7 @@ known-first-party = ["flow", "pdk"]
 [tool.importlinter]
 # the pipeline's stage order (docs/pipeline.md), for each block on it (flow/test_pipeline.py: MIGRATED);
 # checked by `tools/check.py import-linter` (a checkout's git hook and CI)
-root_packages = ["flow"]
+root_packages = ["flow", "frida_core"]
 # an import for a type annotation alone (under typing.TYPE_CHECKING) is no dependency at run time
 exclude_type_checking_imports = true
 
@@ -251,8 +251,15 @@ type = "forbidden"
 source_modules = ["flow.circuit", "flow.analysis.io"]
 forbidden_modules = ["flow.adc"]
 
+[[tool.importlinter.contracts]]
+# other projects install the core alone (frida_core/pyproject.toml): it stands without the flow
+name = "the core knows no flow"
+type = "forbidden"
+source_modules = ["frida_core"]
+forbidden_modules = ["flow"]
+
 [tool.pytest.ini_options]
-testpaths = ["flow", "pdk", "test"]
+testpaths = ["flow", "frida_core", "pdk", "test"]
 python_files = ["test_*.py", "test.py", "layout.py"]
 addopts = "-m 'not hw and not site_pdk and not spectre'"
 markers = [
@@ -272,9 +279,10 @@ markers = [
 ruff = "ruff>=0.16.6"
 import-linter = "import-linter>=2.15"
 rumdl = "rumdl>=0.2.55"
-python-files = '^(flow/((analysis|scans|adc|capdac|comp|csa|delay|follower|latch|ota|samp|seqgen|circuit|sweep|web|layout)/.*|[^/]+)|tools/[^/]+)\.py$'
+python-files = '^(flow/((analysis|scans|adc|capdac|comp|csa|delay|follower|latch|ota|samp|seqgen|circuit|sweep|web|layout)/.*|[^/]+)|frida_core/[^/]+|tools/[^/]+)\.py$'
 # ty: these and every migrated block's stages (flow.test_pipeline.typed), the files that pass
 ty-paths = [
+    "frida_core",
     "flow/opt/runner.py",
     "flow/dashboard.py",
     "flow/pipeline.py",
@@ -379,6 +387,7 @@ pytest = [
     "test/test_salogic.py",
     "test/test_spi_register.py",
     "tools/test_verify.py",
+    "frida_core/test_core.py",
 ]
 
 [tool.tex-fmt.install]

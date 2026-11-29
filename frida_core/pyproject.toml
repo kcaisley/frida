@@ -1,0 +1,29 @@
+# FRIDA's core as a package of its own, for a project that needs the figure notation, its renderers,
+# the palette, tables, layout drawings and reports, but none of the flow (no simulators, no PDKs):
+#
+#     frida-core @ https://github.com/kcaisley/frida/archive/<commit>.zip#subdirectory=frida_core
+#
+# (the repository's archive, not its git URL: an archive holds no submodules, so nothing private is
+# fetched). FRIDA itself ships this same folder in its own package (the root pyproject.toml).
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "frida-core"
+version = "0.1.0"
+description = "FRIDA's core: a backend-neutral figure notation drawn as SVG or PDF in one look, a palette, tables, layout drawings and flow reports."
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "matplotlib>=3.11",  # print (frida_core.mpl); a page's SVG needs neither
+]
+
+[project.optional-dependencies]
+gds = ["klayout>=0.30"]  # frida_core.layout.read_gds
+
+# this folder is the package
+[tool.setuptools]
+packages = ["frida_core"]
+package-dir = { "frida_core" = "." }
