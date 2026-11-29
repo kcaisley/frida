@@ -44,7 +44,7 @@ def an_instance(folder: Path) -> dict:
     _mark(folder, "drc", 1021.0, 1.2, violations=2, checker="gdscheck", top="TOP")
     (folder / "drc/drc_violations.json").write_text(json.dumps({"violations": {"M1.a": 2}, "waived": {"LU.b": 1}}))
     (folder / "drc/gdscheck.core.log").write_text(
-        "[M1.a] Checking min_width >= 0.10 µm\n[M2.a] Checking min_width >= 0.10 µm\n[LU.b] Checking tie\n"
+        "[M1.a] Checking width\n[M2.a] Checking width\n[LU.b] Checking tie\n"
     )
     _mark(folder, "lvs", 1022.0, 3.0, lvs_correct=True, lvs_checker="KLayout")
     _mark(
