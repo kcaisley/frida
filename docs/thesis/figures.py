@@ -1,11 +1,28 @@
-"""The thesis's figures: each described once (``Figure``: panels of traces, notes, legends and
-ticks), then drawn twice from that description: by matplotlib into ``figures/<name>.pdf`` for the
-printed thesis (the analysis plots' style, ``flow.analysis.plots``, in the thesis's Latin Modern),
-and as the Plotly JSON the web edition draws (``figures/<name>.json``, embedded by the
-``thesis.lua`` filter for a ``::: {#fig:... plot="<name>"}`` div), with the same colours,
-markers, ticks and labels, plus hover text and links.
+"""The thesis's figures, each written as ``figures/<name>.pdf`` for the printed thesis and as
+``figures/<name>.svg`` for the web edition (no script: the ``thesis.lua`` filter puts it into the
+page for a ``::: {#fig:... plot="<name>"}`` div), all in the one look (``frida_core.style``: a box
+frame, ticks inward on four sides, no grid, frameless legends, the palette's colours, in print the
+thesis's Latin Modern).
+
+Most are described in the core's notation (``frida_core.plot``: a ``Plot``, or a ``Figure`` of
+panels) and drawn by its two renderers (``frida_core.mpl``: a column's size; ``frida_core.svg``:
+the page's colours and font). Eight say more than the notation states yet: kinds told apart by
+marker and by colour at once, each in a legend of its own, axes held to limits and ticks of their
+own, notes set off from their points. These keep the thesis's own model (``_Drawing``: panels of
+traces and notes, below) and are drawn by matplotlib in the same look at the text block's width,
+their SVG matplotlib's with its text left to the page's font and its ink and paper to the page's
+colours.
 
     uv run python docs/thesis/figures.py      # build.py runs this first
+
+In the notation, values are in base units where the renderers scale the unit (V, J, F, Ω:
+"Largest pedestal (V)" is ticked in mV), and in the unit the text uses elsewhere (µm², LSB,
+C·Vref²); a scatter over several kits has a panel to each kit on shared axes. The run records
+(build/) and the survey (libs/ADC-survey) are this checkout's, a worktree's those of its main
+checkout, or those of the checkout ``FRIDA_DATA`` names.
+
+Ref: E. R. Tufte, Envisioning Information, Graphics Press, 1990, ch. 4 (small multiples: a panel to
+each kind, on shared axes).
 """
 
 from __future__ import annotations
@@ -13,59 +30,40 @@ from __future__ import annotations
 import json
 import math
 import os
+import re
 import subprocess
 import sys
-import textwrap
-from collections.abc import Sequence
-from dataclasses import dataclass, field
+from collections.abc import Callable, Iterable, Sequence
+from dataclasses import dataclass, field, replace
+from enum import Enum
 from pathlib import Path
 
 os.environ.setdefault("MPLBACKEND", "Agg")
-sys.path.insert(0, str(Path(__file__).resolve().parents[2]))  # this checkout's flow and phys
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))  # this checkout's flow, frida_core and phys
 
-import matplotlib as mpl
+import matplotlib
 import matplotlib.pyplot as plt
 import numpy as np
-from matplotlib import font_manager
+from matplotlib.axes import Axes
 from matplotlib.lines import Line2D
 from matplotlib.ticker import FixedLocator, NullFormatter
 
-from flow.analysis.plots import PLOT_STYLE
-from frida_core import palette
+from flow import comp
+from frida_core import mpl, palette, plot, style, svg
 from frida_core.palette import Scheme
+from frida_core.plot import Figure, Note, Plot, Points
 from phys import adc_survey, model
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "figures"
 FONTS = HERE / "fonts"
-FONT_STACK = ["Latin Modern Roman", "DejaVu Serif"]  # DejaVu for the few glyphs LM lacks (≤ ≥)
-WEB_FONT = '"Latin Modern Roman", "DejaVu Serif", Georgia, serif'
-TEXT_WIDTH_IN = 5.9  # the thesis's text block
-FONT_PT = 9.0
 
-# matplotlib's marker codes and the Plotly symbols drawn for them
-SYMBOLS = {
-    "o": "circle",
-    "s": "square",
-    "v": "triangle-down",
-    "^": "triangle-up",
-    "D": "diamond",
-    "X": "x",
-    "P": "cross",
-    "h": "hexagon",
-    "*": "star",
-}
-# a legend's corner in its panel, as matplotlib names it, and Plotly's anchors for it
-CORNERS = {
-    "upper left": (0.01, 0.99, "left", "top"),
-    "upper right": (0.99, 0.99, "right", "top"),
-    "lower left": (0.01, 0.01, "left", "bottom"),
-    "lower right": (0.99, 0.01, "right", "bottom"),
-}
+
+# ---------------------------------------------------------------- the thesis's own figure model
 
 
 @dataclass
-class Axis:
+class _Axis:
     label: str
     log: bool = False
     limits: tuple[float, float] | None = None
@@ -73,25 +71,23 @@ class Axis:
 
 
 @dataclass
-class Trace:
+class _Trace:
     name: str
     x: Sequence[float]
     y: Sequence[float]
     color: str | Sequence[str] = palette.curves(Scheme.LIGHT)[0]
-    symbol: str | Sequence[str] = "o"  # matplotlib marker codes (SYMBOLS)
+    symbol: str | Sequence[str] = "o"  # matplotlib marker codes: one, or one to each point
     lines: bool = False
     dash: bool = False
     size: float = 5.0
     edge: str = palette.guide(Scheme.LIGHT)
     edge_width: float = 0.45
     legend: int = 1  # 1 or 2: which legend lists it; 0: none
-    hover: Sequence[str] | None = None
-    links: Sequence[str] | None = None
     order: int = 3
 
 
 @dataclass
-class Note:
+class _Note:
     x: float
     y: float
     text: str
@@ -100,74 +96,75 @@ class Note:
     rotation: float = 0.0
     color: str = palette.ink(Scheme.LIGHT)
     axes_y: bool = False  # y in axes fraction (0 bottom, 1 top), not data
-    box: bool = False  # a white backing, over busy data
+    box: bool = False  # a backing in the paper's colour, over busy data
 
 
 @dataclass
-class Panel:
-    x: Axis
-    y: Axis
-    traces: list[Trace]
-    notes: list[Note] = field(default_factory=list)
+class _Panel:
+    x: _Axis
+    y: _Axis
+    traces: list[_Trace]
+    notes: list[_Note] = field(default_factory=list)
     title: str = ""
     legend: tuple[str, str] = ("", "upper left")  # title, corner
     legend2: tuple[str, str] | None = None
 
 
 @dataclass
-class Figure:
+class _Drawing:
+    """A figure in the thesis's own model: panels side by side, the text block wide."""
+
     name: str
-    panels: list[Panel]
+    panels: list[_Panel]
     height_in: float = 3.7
     share_y: bool = False
 
 
-def decades(low: int, high: int, text=None) -> list[tuple[float, str]]:
-    """Ticks at each power of ten from 10^low to 10^high, labelled by ``text`` (SI by default)."""
-    return [(10.0**n, (text or si)(10.0**n)) for n in range(low, high + 1)]
-
-
-def si(value: float) -> str:
+def _si(value: float) -> str:
     for exponent, prefix in ((9, "G"), (6, "M"), (3, "k"), (0, "")):
         if abs(value) >= 10**exponent:
             return f"{value / 10**exponent:g}{prefix}"
     return f"{value:g}"
 
 
-def plain(value: float) -> str:
+def _plain(value: float) -> str:
     return f"{value:g}"
 
 
-# ---------------------------------------------------------------- matplotlib (the printed thesis)
+def _power(value: float) -> str:
+    return f"10^{round(math.log10(value))}"
 
 
-def draw_pdf(figure: Figure, path: Path) -> Path:
-    for font in sorted(FONTS.glob("LM-*.ttf")):
-        font_manager.fontManager.addfont(str(font))
-    style = {
-        **PLOT_STYLE,
-        "font.family": FONT_STACK,
-        "mathtext.fontset": "cm",
-        "font.size": FONT_PT,
-        "axes.labelsize": FONT_PT,
-        "axes.titlesize": FONT_PT + 1,
-        "xtick.labelsize": FONT_PT,
-        "ytick.labelsize": FONT_PT,
-        "legend.fontsize": FONT_PT - 1,
-        "legend.title_fontsize": FONT_PT - 1,
-        "figure.figsize": (TEXT_WIDTH_IN, figure.height_in),
-    }
-    with mpl.rc_context(style):
-        fig, axes = plt.subplots(1, len(figure.panels), sharey=figure.share_y, squeeze=False)
-        for panel, ax in zip(figure.panels, axes[0], strict=True):
-            _panel_pdf(ax, panel)
-        fig.savefig(path, metadata={"CreationDate": None, "Creator": "docs/thesis/figures.py"})
-        plt.close(fig)
-    return path
+def _decades(low: int, high: int, text: Callable[[float], str] = _si) -> list[tuple[float, str]]:
+    """Ticks at each power of ten from 10^low to 10^high, labelled by ``text`` (SI by default)."""
+    return [(10.0**n, text(10.0**n)) for n in range(low, high + 1)]
 
 
-def _panel_pdf(ax, panel: Panel) -> None:
-    handles: dict[int, list] = {1: [], 2: []}
+def _each(value: str | Sequence[str], count: int) -> list[str]:
+    return [value] * count if isinstance(value, str) else list(value)
+
+
+def _first(value: str | Sequence[str]) -> str:
+    return value if isinstance(value, str) else value[0]
+
+
+def _minor_ticks(ticks: Sequence[tuple[float, str]]) -> list[float]:
+    """A log axis's minor ticks, 2–9 in each decade around its major ticks."""
+    low, high = ticks[0][0], ticks[-1][0]
+    decades = range(math.floor(math.log10(low)) - 1, math.ceil(math.log10(high)) + 1)
+    return [m * 10.0**n for n in decades for m in range(2, 10)]
+
+
+def _tick(text: str) -> str:
+    """A tick's text for matplotlib: ``10^n`` as mathtext."""
+    return f"$10^{{{text[3:]}}}$" if text.startswith("10^") else text
+
+
+def _draw_panel(ax: Axes, panel: _Panel) -> None:
+    """One panel on its axes: each trace a line or a scatter (a marker to each point where the
+    trace names several), the notes set off from their points, the axes' limits and ticks, and one
+    or two legends, each in its corner."""
+    handles: dict[int, list[Line2D]] = {1: [], 2: []}
     for trace in panel.traces:
         colors = _each(trace.color, len(trace.x))
         symbols = _each(trace.symbol, len(trace.x))
@@ -214,8 +211,12 @@ def _panel_pdf(ax, panel: Panel) -> None:
             va="bottom" if note.offset[1] >= 0 else "top",
             rotation=note.rotation,
             color=note.color,
-            fontsize=FONT_PT - 1,
-            bbox={"boxstyle": "round,pad=0.2", "fc": "white", "ec": "none", "alpha": 0.85} if note.box else None,
+            size=matplotlib.rcParams["font.size"] - 1,  # a point under the text, as these figures always set them
+            bbox=(
+                {"boxstyle": "round,pad=0.2", "fc": palette.paper(Scheme.LIGHT), "ec": "none", "alpha": 0.85}
+                if note.box
+                else None
+            ),
             zorder=8,
         )
     for axis, spec in ((ax.xaxis, panel.x), (ax.yaxis, panel.y)):
@@ -225,253 +226,125 @@ def _panel_pdf(ax, panel: Panel) -> None:
             (ax.set_xlim if axis is ax.xaxis else ax.set_ylim)(*spec.limits)
         if spec.ticks:
             axis.set_major_locator(FixedLocator([value for value, _ in spec.ticks]))
-            axis.set_ticklabels([_tick(text, web=False) for _, text in spec.ticks])
+            axis.set_ticklabels([_tick(text) for _, text in spec.ticks])
             if spec.log:
-                axis.set_minor_locator(FixedLocator(_minor_ticks(spec)))
+                axis.set_minor_locator(FixedLocator(_minor_ticks(spec.ticks)))
                 axis.set_minor_formatter(NullFormatter())
     ax.set_xlabel(panel.x.label)
     if panel.y.label:
         ax.set_ylabel(panel.y.label)
     if panel.title:
         ax.set_title(panel.title)
-    ax.set_axisbelow(True)
-    ax.grid(True, which="major", color=palette.quiet(Scheme.LIGHT), linewidth=0.8)
-    ax.grid(True, which="minor", color=palette.quiet(Scheme.LIGHT), linewidth=0.5)
     first = None
     for number, spec in ((1, panel.legend), (2, panel.legend2)):
         if spec is None or not handles[number]:
             continue
         title, corner = spec
-        legend = ax.legend(handles=handles[number], title=title or None, loc=corner)
+        # no frame, as every figure's legend, but the paper behind it: a scatter's points do not cross its names
+        legend = ax.legend(
+            handles=handles[number],
+            title=title or None,
+            loc=corner,
+            frameon=True,
+            facecolor=palette.paper(Scheme.LIGHT),
+            edgecolor="none",
+            framealpha=0.85,
+        )
         if number == 1:
             first = legend
     if first is not None and panel.legend2 is not None and handles[2]:
         ax.add_artist(first)
 
 
-def _each(value, count: int) -> list:
-    return [value] * count if isinstance(value, str) else list(value)
+def _page_colours() -> dict[str, str]:
+    """What each of the palette's light colours becomes in a drawing's SVG, by its hex as
+    matplotlib writes it: the page's own property for it (``frida_core.palette.css``, which follows
+    the page's light or dark scheme), with the colour itself where a page has none; the ink the
+    text's colour there, the paper the page's canvas."""
+    light = Scheme.LIGHT
+    colours = {hue.lower(): f"var(--s{index + 1}, {hue.lower()})" for index, hue in enumerate(palette.curves(light))}
+    colours[palette.guide(light).lower()] = f"var(--guide, {palette.guide(light).lower()})"
+    colours[palette.ink(light).lower()] = "var(--ink, currentColor)"
+    colours[palette.paper(light).lower()] = "Canvas"
+    return colours
 
 
-def _minor_ticks(spec: Axis) -> list[float]:
-    """A log axis's minor ticks, 2–9 in each decade around its major ticks."""
-    low, high = spec.ticks[0][0], spec.ticks[-1][0]
-    decades_ = range(math.floor(math.log10(low)) - 1, math.ceil(math.log10(high)) + 1)
-    return [m * 10.0**n for n in decades_ for m in range(2, 10)]
+def _page_svg(text: str, name: str) -> str:
+    """matplotlib's SVG of a drawing as a page holds it. Without its XML head, metadata, comments
+    and style sheet (a rule for every element, which would reach the rest of the page). Its text
+    in the page's font: the faces it names (print's) dropped, the sizes kept. Its colours the
+    page's (``_page_colours``): the ink the page's text colour, the paper (a marker's white face or
+    halo, a note's backing) the page's own, the curves' and the guides' colours the palette's for
+    the page's scheme, so that it reads on a light and on a dark page with no background of its
+    own. Its ids prefixed, so that the drawings of one page cannot collide, and its size left to
+    the page."""
+    text = re.sub(r"<\?xml[^>]*\?>|<!DOCTYPE[^>]*>|<!--.*?-->|<metadata>.*?</metadata>", "", text, flags=re.DOTALL)
+    text = re.sub(r"<defs>\s*<style[^>]*>.*?</style>\s*</defs>", "", text, flags=re.DOTALL)
+    text = re.sub(r"font-family:[^;\"]*;?\s*", "", text)
+    if re.search(r"font(?:-family)?:|<style", text):
+        raise ValueError(f"{name}: matplotlib's SVG names a font or brings a style sheet in a form not handled here")
+    colours = _page_colours()
+    text = re.sub(r"#[0-9a-f]{6}\b", lambda found: colours.get(found[0], found[0]), text)
+    text = re.sub(r'\bid="([^"]+)"', rf'id="{name}-\1"', text)
+    text = re.sub(r"url\(#([^)]+)\)", rf"url(#{name}-\1)", text)
+    text = re.sub(r'(xlink:href)="#([^"]+)"', rf'\1="#{name}-\2"', text)
+    start = text.index("<svg")
+    end = text.index(">", start) + 1
+    root = re.sub(r'\s(?:width|height)="[^"]*"', "", text[start:end])
+    root = root.replace("<svg", f'<svg class="drawn" role="img" aria-label="{name}"', 1)
+    return root + text[end:].strip() + "\n"
 
 
-def _first(value):
-    return value if isinstance(value, str) else value[0]
+def _write(drawing: _Drawing) -> None:
+    """A drawing written as ``figures/<name>.pdf`` and ``figures/<name>.svg``: drawn once by
+    matplotlib in the core's look, the text block (5.9 in) wide and as high as it asks; the SVG
+    with its text as text and no background of its own (``_page_svg``)."""
+    with matplotlib.rc_context({**style.rc(), "svg.fonttype": "none", "svg.hashsalt": drawing.name}):
+        fig, axes = plt.subplots(
+            1, len(drawing.panels), sharey=drawing.share_y, squeeze=False, figsize=(5.9, drawing.height_in)
+        )
+        for panel, ax in zip(drawing.panels, axes[0], strict=True):
+            _draw_panel(ax, panel)
+        fig.savefig(OUT / f"{drawing.name}.pdf", metadata={"CreationDate": None, "Creator": "docs/thesis/figures.py"})
+        page = OUT / f"{drawing.name}.svg"
+        fig.savefig(page, transparent=True, metadata={"Date": None, "Creator": "docs/thesis/figures.py"})
+        plt.close(fig)
+    page.write_text(_page_svg(page.read_text(), drawing.name))
 
 
-def _tick(text: str, web: bool) -> str:
-    """A tick's text: ``10^n`` as mathtext for matplotlib, a superscript for Plotly."""
-    if not text.startswith("10^"):
-        return text
-    return f"10<sup>{text[3:]}</sup>" if web else f"$10^{{{text[3:]}}}$"
+# ---------------------------------------------------------------- the notation's helpers
 
 
-# ---------------------------------------------------------------- Plotly (the web edition)
+def _sampled(low: float, high: float, *, log: bool = False) -> np.ndarray:
+    """An analytic curve's x from ``low`` to ``high``, evenly spaced or by decade: 201 samples
+    (over 100, which the renderers draw as a plain line without points)."""
+    return np.logspace(math.log10(low), math.log10(high), 201) if log else np.linspace(low, high, 201)
 
 
-def plotly_spec(figure: Figure) -> dict:
-    count = len(figure.panels)
-    gap = 0.06
-    width = (1.0 - gap * (count - 1)) / count
-    data, layout = (
-        [],
-        {
-            "font": {"family": WEB_FONT, "size": 14, "color": palette.ink(Scheme.LIGHT)},
-            "paper_bgcolor": "white",
-            "plot_bgcolor": "white",
-            "margin": {"l": 64, "r": 16, "t": 28 if any(p.title for p in figure.panels) else 10, "b": 52},
-            "hovermode": "closest",
-            "hoverlabel": {
-                "font": {"family": WEB_FONT, "size": 13},
-                "bgcolor": "white",
-                "bordercolor": palette.guide(Scheme.LIGHT),
-                "align": "left",
-            },
-            "annotations": [],
-            "height": round(figure.height_in / TEXT_WIDTH_IN * 760),
-        },
-    )
-    for index, panel in enumerate(figure.panels):
-        n = "" if index == 0 else str(index + 1)
-        left = index * (width + gap)
-        layout[f"xaxis{n}"] = _axis(panel.x, (left, left + width), f"y{n}")
-        y_axis = _axis(panel.y, (0, 1), f"x{n}")
-        if figure.share_y and index:
-            y_axis["matches"] = "y"
-            y_axis["showticklabels"] = False
-        layout[f"yaxis{n}"] = y_axis
-        legends = {}
-        for number, spec in ((1, panel.legend), (2, panel.legend2)):
-            if spec is None:
-                continue
-            key = "legend" if number == 1 and index == 0 else f"legend{index * 2 + number}"
-            x, y, xanchor, yanchor = CORNERS[spec[1]]
-            layout[key] = {
-                "x": left + x * width,
-                "y": y,
-                "xanchor": xanchor,
-                "yanchor": yanchor,
-                "bgcolor": "rgba(236,239,244,0.9)",
-                "bordercolor": palette.guide(Scheme.LIGHT),
-                "borderwidth": 0.8,
-                "font": {"size": 12},
-                "title": {"text": spec[0], "font": {"size": 12}},
-                "itemclick": "toggle" if number == 1 else False,
-                "itemdoubleclick": "toggleothers" if number == 1 else False,
-            }
-            legends[number] = key
-        if panel.title:
-            layout["annotations"].append(
-                {
-                    "text": panel.title,
-                    "xref": "paper",
-                    "yref": "paper",
-                    "x": left + width / 2,
-                    "y": 1.0,
-                    "xanchor": "center",
-                    "yanchor": "bottom",
-                    "showarrow": False,
-                    "font": {"size": 15},
-                }
-            )
-        for trace in panel.traces:
-            data.append(_trace(trace, n, legends))
-            if trace.legend and not trace.lines and not isinstance(trace.symbol, str):
-                # listed by a plain dot that toggles the whole group
-                data[-1]["showlegend"] = False
-                data[-1]["legendgroup"] = trace.name
-                data.append(
-                    {
-                        "type": "scatter",
-                        "mode": "markers",
-                        "name": trace.name,
-                        "x": [None],
-                        "y": [None],
-                        "xaxis": f"x{n}",
-                        "yaxis": f"y{n}",
-                        "legend": legends.get(trace.legend, "legend"),
-                        "legendgroup": trace.name,
-                        "marker": {
-                            "color": _first(trace.color),
-                            "symbol": "circle",
-                            "size": 8,
-                            "line": {"color": trace.edge, "width": 0.7},
-                        },
-                        "hoverinfo": "skip",
-                    }
-                )
-        for note in panel.notes:
-            layout["annotations"].append(
-                {
-                    "text": note.text.replace("\n", "<br>"),
-                    "x": math.log10(note.x) if panel.x.log else note.x,
-                    "y": note.y if note.axes_y else (math.log10(note.y) if panel.y.log else note.y),
-                    "xref": f"x{n}",
-                    "yref": f"y{n} domain" if note.axes_y else f"y{n}",
-                    "xshift": note.offset[0] * 1.4,
-                    "yshift": note.offset[1] * 1.4,
-                    "xanchor": {"center": "center", "left": "left", "right": "right"}[note.align],
-                    "yanchor": "bottom" if note.offset[1] >= 0 else "top",
-                    "textangle": -note.rotation,
-                    "showarrow": False,
-                    "font": {"size": 12, "color": note.color},
-                    **({"bgcolor": "rgba(255,255,255,0.85)"} if note.box else {}),
-                }
-            )
-    return {
-        "data": data,
-        "layout": layout,
-        "config": {"responsive": True, "displaylogo": False, "modeBarButtonsToRemove": ["lasso2d", "select2d"]},
-    }
+def _room(values: Iterable[float], above: float) -> tuple[float, float]:
+    """A log axis's extent with room over its curves for their legend (``Plot.y_range``): the
+    values' own, up to ``above`` times their greatest."""
+    finite = [value for value in values if math.isfinite(value)]
+    return min(finite), above * max(finite)
 
 
-def _axis(spec: Axis, domain: tuple[float, float], anchor: str) -> dict:
-    axis = {
-        "title": {"text": spec.label, "standoff": 6},
-        "type": "log" if spec.log else "linear",
-        "domain": list(domain),
-        "anchor": anchor,
-        "showline": True,
-        "mirror": "ticks",
-        "linecolor": palette.guide(Scheme.LIGHT),
-        "linewidth": 0.8,
-        "ticks": "inside",
-        "ticklen": 4,
-        "tickcolor": palette.guide(Scheme.LIGHT),
-        "gridcolor": palette.quiet(Scheme.LIGHT),
-        "zeroline": False,
-    }
-    if spec.log:
-        # explicit, as matplotlib draws them: Plotly's own minor step beside fixed ticks is linear
-        axis["minor"] = {"ticks": "inside", "ticklen": 2, "showgrid": True, "gridcolor": palette.quiet(Scheme.LIGHT)}
-        if spec.ticks:
-            axis["minor"]["tickvals"] = _minor_ticks(spec)
-    if spec.limits:
-        axis["range"] = [math.log10(v) for v in spec.limits] if spec.log else list(spec.limits)
-    if spec.ticks:
-        axis["tickvals"] = [value for value, _ in spec.ticks]
-        axis["ticktext"] = [_tick(text, web=True) for _, text in spec.ticks]
-    return axis
+# ---------------------------------------------------------------- the applications and the survey
 
 
-def _trace(trace: Trace, n: str, legends: dict[int, str]) -> dict:
-    colors = _each(trace.color, len(trace.x))
-    symbols = [SYMBOLS[s] for s in _each(trace.symbol, len(trace.x))]
-    out = {
-        "type": "scatter",
-        "name": trace.name,
-        # a legend-only trace holds one empty point: Plotly drops the legends of a trace with none
-        "x": list(trace.x) or [None],
-        "y": list(trace.y) or [None],
-        "xaxis": f"x{n}",
-        "yaxis": f"y{n}",
-        "showlegend": bool(trace.legend),
-        "cliponaxis": False,
-    }
-    if trace.legend:
-        out["legend"] = legends.get(trace.legend, "legend")
-    if trace.lines:
-        out["mode"] = "lines"
-        out["line"] = {"color": colors[0], "width": 2, "dash": "dash" if trace.dash else "solid"}
-    else:
-        out["mode"] = "markers"
-        out["marker"] = {
-            "color": colors if len(set(colors)) > 1 else _first(trace.color),
-            "symbol": symbols if len(set(symbols)) > 1 else SYMBOLS[_first(trace.symbol)],
-            "size": trace.size * 1.6,
-            "line": {"color": trace.edge, "width": trace.edge_width * 1.6},
-        }
-    if trace.hover is not None:
-        out["text"] = list(trace.hover)
-        out["hovertemplate"] = "%{text}<extra></extra>"
-    else:
-        out["hoverinfo"] = "skip" if not trace.lines else "x+y+name"
-    if trace.links is not None:
-        out["customdata"] = list(trace.links)
-    return out
-
-
-# ---------------------------------------------------------------- the figures
-
-
-def hit_rate() -> Figure:
-    """Per-pixel hit rate against incident fluence, for pixel pitches from 100 µm to 10 µm."""
+def hit_rate() -> _Drawing:
+    """Per-pixel hit rate against incident fluence, for pixel pitches from 100 µm to 10 µm, with
+    the beam sources' fluences marked along the axis (photon sources squares, electron sources
+    circles)."""
     fluence = np.logspace(6, 11, 120)
-    pitches_um = (100, 75, 50, 30, 15, 10)
     traces = [
-        Trace(
+        _Trace(
             f"{pitch} µm",
             fluence.tolist(),
             [model.hit_rate_per_pixel_per_second(f * 1e6, pitch * 1e-6) for f in fluence],
             color=palette.curves(Scheme.LIGHT)[i],
             lines=True,
         )
-        for i, pitch in enumerate(pitches_um)
+        for i, pitch in enumerate((100, 75, 50, 30, 15, 10))
     ]
     notes = []
     for sources, color, symbol, kind in (
@@ -479,30 +352,29 @@ def hit_rate() -> Figure:
         (model.electron_sources, palette.curves(Scheme.LIGHT)[5], "o", "Electron source"),
     ):
         traces.append(
-            Trace(
+            _Trace(
                 kind,
                 [f for _, f, _ in sources],
                 [1.35e4] * len(sources),
                 color=color,
                 symbol=symbol,
-                edge="white",
+                edge=palette.paper(Scheme.LIGHT),
                 size=6,
-                hover=[
-                    f"<b>{name}</b><br>{f:.2g} cps/mm² ≈ {float(model.fluence_to_current_density_pa_mm2(f)):.3g} pA/mm²"
-                    for name, f, _ in sources
-                ],
                 order=5,
             )
         )
-        notes += [Note(f, 1.9e4, name, offset=(offset, 4), rotation=90, color=color) for name, f, offset in sources]
-    return Figure(
+        notes += [_Note(f, 1.9e4, name, offset=(offset, 4), rotation=90, color=color) for name, f, offset in sources]
+    return _Drawing(
         "hit_rate_vs_fluence",
         [
-            Panel(
-                Axis(
-                    "Incident particle fluence (cps/mm²)", log=True, limits=(1e6, 2.5e11), ticks=decades(6, 11, _power)
+            _Panel(
+                _Axis(
+                    "Incident particle fluence (cps/mm²)",
+                    log=True,
+                    limits=(1e6, 2.5e11),
+                    ticks=_decades(6, 11, _power),
                 ),
-                Axis("Hit rate per pixel (cps)", log=True, limits=(1e4, 1e9), ticks=decades(4, 9)),
+                _Axis("Hit rate per pixel (cps)", log=True, limits=(1e4, 1e9), ticks=_decades(4, 9)),
                 traces,
                 notes,
                 legend=("Pixel pitch / source", "upper left"),
@@ -512,16 +384,12 @@ def hit_rate() -> Figure:
     )
 
 
-def _power(value: float) -> str:
-    return f"10^{round(math.log10(value))}"
-
-
-def counting_rate() -> Figure:
+def counting_rate() -> _Drawing:
     """The highest hit rate per pixel an integrating pixel can count (its ADC's levels per frame)
     and a counting pixel can count (10 % pile-up for its dead time), with reported chips."""
     frame_us = np.linspace(5, 100, 96)
     integrating = [
-        Trace(
+        _Trace(
             f"{bits}-bit",
             frame_us.tolist(),
             [model.max_counting_rate_per_pixel_per_second(bits, t * 1e-6) for t in frame_us],
@@ -532,24 +400,20 @@ def counting_rate() -> Figure:
     ]
     dead_ns = np.linspace(5, 400, 120)
     counting = [
-        Trace(
+        _Trace(
             "10 % pile-up limit",
             dead_ns.tolist(),
             [float(model.max_rate(t * 1e-9)) for t in dead_ns],
             lines=True,
             dash=True,
         ),
-        Trace(
+        _Trace(
             "Reported chips",
             [t for _, t, _ in model.counting_chips],
             [r for _, _, r in model.counting_chips],
             color=palette.curves(Scheme.LIGHT)[1],
-            edge="white",
+            edge=palette.paper(Scheme.LIGHT),
             size=6,
-            hover=[
-                f"<b>{name}</b><br>dead time {t:g} ns<br>{r / 1e6:.3g} Mcps per pixel"
-                for name, t, r in model.counting_chips
-            ],
             legend=0,
         ),
     ]
@@ -561,23 +425,23 @@ def counting_rate() -> Figure:
         "MPX3": ((-4, 6), "right"),
     }
     notes = [
-        Note(t, r, name, offset=places.get(name, ((6, 3), "left"))[0], align=places.get(name, ((6, 3), "left"))[1])
+        _Note(t, r, name, offset=places.get(name, ((6, 3), "left"))[0], align=places.get(name, ((6, 3), "left"))[1])
         for name, t, r in model.counting_chips
     ]
-    rate = Axis("Max hit rate per pixel (cps)", log=True, limits=(1e4, 1e9), ticks=decades(4, 9))
-    return Figure(
+    rate = _Axis("Max hit rate per pixel (cps)", log=True, limits=(1e4, 1e9), ticks=_decades(4, 9))
+    return _Drawing(
         "counting_rate_limits",
         [
-            Panel(
-                Axis("Frame time (µs)"),
+            _Panel(
+                _Axis("Frame time (µs)"),
                 rate,
                 integrating,
                 title="Integrating (frame-based)",
                 legend=("ADC resolution", "upper right"),
             ),
-            Panel(
-                Axis("Front-end dead time (ns)"),
-                Axis("", log=True, limits=(1e4, 1e9), ticks=decades(4, 9)),
+            _Panel(
+                _Axis("Front-end dead time (ns)"),
+                _Axis("", log=True, limits=(1e4, 1e9), ticks=_decades(4, 9)),
                 counting,
                 notes,
                 title="Discriminating (counting)",
@@ -589,45 +453,48 @@ def counting_rate() -> Figure:
     )
 
 
-def _authors(text: str) -> str:
-    names = [name.strip() for name in text.split(",") if name.strip()]
-    return ", ".join(names[:3]) + (" et al." if len(names) > 3 else "")
+def survey_workbook() -> Path:
+    """The survey's workbook: this checkout's (the libs/ADC-survey submodule), else the data
+    checkout's."""
+    own = adc_survey.DEFAULT_WORKBOOK
+    return own if own.exists() else data_root() / own.relative_to(adc_survey.ROOT)
+
+
+Design = adc_survey.AdcSurveyPoint
 
 
 def survey(
     name: str,
-    x_axis: Axis,
-    y_axis: Axis,
-    x_of,
-    y_of,
+    x_axis: _Axis,
+    y_axis: _Axis,
+    x_of: Callable[[Design], float],
+    y_of: Callable[[Design], float],
     target: tuple[float, float],
-    legends=("upper left", "lower right"),
-) -> Figure:
+    legends: tuple[str, str] = ("upper left", "lower right"),
+) -> _Drawing:
     """Survey designs (``phys.adc_survey``'s cuts) coloured by process node, marked by architecture,
-    with the FRIDA design goal; each design's paper on hover, its DOI on click."""
-    points = adc_survey.load_filtered_points()
+    with the FRIDA design goal."""
+    designs = adc_survey.load_filtered_points(survey_workbook())
     traces = []
     for category, color in adc_survey.TECHNOLOGY_COLORS.items():
-        chosen = [p for p in points if adc_survey.technology_category(p.technology_nm) == category]
+        chosen = [p for p in designs if adc_survey.technology_category(p.technology_nm) == category]
         if not chosen:
             continue
         traces.append(
-            Trace(
+            _Trace(
                 category,
                 [x_of(p) for p in chosen],
                 [y_of(p) for p in chosen],
                 color=color,
                 symbol=[adc_survey.ARCHITECTURE_MARKERS[p.architecture_family] for p in chosen],
-                hover=[_survey_hover(p) for p in chosen],
-                links=[f"https://doi.org/{p.doi}" if p.doi else "" for p in chosen],
             )
         )
     for family, marker in adc_survey.ARCHITECTURE_MARKERS.items():
-        if any(p.architecture_family == family for p in points):
-            traces.append(Trace(family, [], [], color="white", symbol=marker, legend=2))
+        if any(p.architecture_family == family for p in designs):
+            traces.append(_Trace(family, [], [], color=palette.paper(Scheme.LIGHT), symbol=marker, legend=2))
     goal_color = adc_survey.TECHNOLOGY_COLORS[adc_survey.technology_category(adc_survey.FRIDA_TARGET_TECHNOLOGY_NM)]
     traces.append(
-        Trace(
+        _Trace(
             "FRIDA design goal",
             [target[0]],
             [target[1]],
@@ -637,24 +504,16 @@ def survey(
             edge_width=1.2,
             legend=0,
             order=7,
-            hover=[
-                (
-                    "<b>FRIDA design goal</b><br>"
-                    f"{adc_survey.FRIDA_TARGET_DESIGN_BITS}-bit SAR, {adc_survey.FRIDA_TARGET_TECHNOLOGY_NM:g} nm<br>"
-                    f"ENOB {adc_survey.FRIDA_TARGET_ENOB:g} at {adc_survey.FRIDA_TARGET_SAMPLING_RATE_HZ / 1e6:g} MS/s, "
-                    f"{adc_survey.FRIDA_TARGET_POWER_W * 1e6:g} µW, {adc_survey.FRIDA_TARGET_AREA_UM2:g} µm²"
-                )
-            ],
         )
     )
-    return Figure(
+    return _Drawing(
         name,
         [
-            Panel(
+            _Panel(
                 x_axis,
                 y_axis,
                 traces,
-                [Note(*target, "Design goal", offset=(0, 9), box=True)],
+                [_Note(*target, "Design goal", offset=(0, 9), box=True)],
                 legend=("Process node", legends[1]),
                 legend2=("Architecture", legends[0]),
             )
@@ -663,27 +522,8 @@ def survey(
     )
 
 
-def _survey_hover(p: adc_survey.AdcSurveyPoint) -> str:
-    title = "<br>".join(textwrap.wrap(p.title, 64)) or "(untitled)"
-    return (
-        f"<b>{title}</b><br>{_authors(p.authors)}<br>"
-        f"{p.conference} {p.year}, paper {p.paper_id} · {p.architecture} · {p.technology_nm:g} nm<br>"
-        f"ENOB {p.enob:.1f} · {p.nyquist_rate_hz / 1e6:.3g} MS/s · {p.power_w * 1e6:.3g} µW<br>"
-        f"{p.conversion_energy_pj:.3g} pJ/conv · FoM<sub>W</sub> {p.walden_fom_fj:.3g} fJ/step · {p.area_mm2 * 1e6:.3g} µm²"
-    )
-
-
 # ---------------------------------------------------------------- the blocks, from the pipeline's records
 
-LATCH_SYMBOLS = {
-    "STRONGARM": "o",
-    "DOUBLE_TAIL": "s",
-    "DOUBLE_TAIL_SELF_TIMED": "v",
-    "MODIFIED_DOUBLE_TAIL": "^",
-    "MODIFIED_SELF_TIMED": "D",
-    "TRIPLE_TAIL": "X",
-}
-PDK_ORDER = ("tsmc28", "tsmc65", "tpsc65", "ihp130", "lf150", "tower180", "sky130", "gf180")
 PDK_LABELS = {
     "tsmc28": "TSMC 28",
     "tsmc65": "TSMC 65",
@@ -698,15 +538,25 @@ PDK_LABELS = {
 RUNS = {"samp": "20261101_015731", "comp": "20261101_015731", "capdac": "20261105_191300"}
 
 
-def build_dir() -> Path:
-    """The repository's build/ (a worktree has none of its own: the main checkout's, through git)."""
+def data_root() -> Path:
+    """The checkout whose data the figures read (its build/ run records, its libs/ survey): the one
+    ``FRIDA_DATA`` names; else this checkout where it holds the sweeps, else a worktree's main
+    checkout (through git: a worktree has neither the records nor the submodules)."""
+    given = os.environ.get("FRIDA_DATA")
+    if given:
+        return Path(given).resolve()
     root = HERE.parents[1]
-    if (root / "build").is_dir():
-        return root / "build"
+    if any((root / "build" / block / run).is_dir() for block, run in RUNS.items()):
+        return root
     common = subprocess.run(
-        ["git", "rev-parse", "--git-common-dir"], check=True, cwd=root, capture_output=True, text=True
-    ).stdout.strip()
-    return (root / common).resolve().parent / "build"
+        ["git", "rev-parse", "--git-common-dir"], check=False, cwd=root, capture_output=True, text=True
+    )
+    return (root / common.stdout.strip()).resolve().parent if common.returncode == 0 else root
+
+
+def build_dir() -> Path:
+    """The build/ the figures read (``data_root``'s)."""
+    return data_root() / "build"
 
 
 def records(block: str) -> list[dict]:
@@ -719,139 +569,114 @@ def records(block: str) -> list[dict]:
     return rows
 
 
-def _frida1(x: float, y: float, text: str) -> Trace:
+def _processes(rows: Iterable[dict]) -> dict[str, str]:
+    """The kits ``rows`` hold, each with its name, in the thesis's order."""
+    held = {row["pdk"] for row in rows}
+    return {pdk: label for pdk, label in PDK_LABELS.items() if pdk in held}
+
+
+def _pdk_color(pdk: str) -> str:
+    """A kit's colour in the figures that tell the kits apart by colour, by its place in the thesis's order."""
+    colors = palette.curves(Scheme.LIGHT)
+    return colors[list(PDK_LABELS).index(pdk) % len(colors)]
+
+
+def _marks(rows: Iterable[dict], parameter: str, kind: type[Enum]) -> dict[str, str]:
+    """A marker to each value of one parameter: the Enum's members in their order (the flow's
+    latches), then any other value a record names, so that none takes another's marker by default
+    (one past the twelve markers has none, and fails where it is looked up)."""
+    names = [member.name for member in kind]
+    names += sorted({row["params"][parameter] for row in rows} - set(names))
+    return dict(zip(names, "osv^DXPh<>dp", strict=False))
+
+
+def _frida1(x: float, y: float) -> _Trace:
     """FRIDA-1's fabricated design in a design-space figure: a large outlined marker."""
-    return Trace(
+    return _Trace(
         "FRIDA-1",
         [x],
         [y],
-        color="white",
+        color=palette.paper(Scheme.LIGHT),
         symbol="*",
         size=11,
         edge=palette.ink(Scheme.LIGHT),
         edge_width=1.0,
         order=8,
-        hover=[text],
     )
 
 
-def _pdk_color(pdk: str) -> str:
-    return palette.curves(Scheme.LIGHT)[PDK_ORDER.index(pdk) % len(palette.curves(Scheme.LIGHT))]
-
-
-def samp_ron_width(rows: list[dict]) -> Figure:
+def samp_ron_width(rows: list[dict]) -> Plot:
     """Transmission-gate on-resistance against width in every PDK, against the triode rule R ∝ 1/W."""
-    traces = []
-    widths = []
-    for pdk in PDK_ORDER:
-        pick = sorted(
-            (
-                r
-                for r in rows
-                if r["pdk"] == pdk
-                and r["params"]["switch_type"] == "TGATE"
-                and r["params"]["mos_l"] == 1
-                and not r["params"]["dummy"]
-                and r["metrics"].get("ron_ohm")
-            ),
-            key=lambda r: r["params"]["mos_w"],
-        )
-        if not pick:
-            continue
-        widths += [r["params"]["mos_w"] for r in pick]
-        traces.append(
-            Trace(
-                PDK_LABELS[pdk],
-                [r["params"]["mos_w"] for r in pick],
-                [r["metrics"]["ron_ohm"] for r in pick],
-                color=_pdk_color(pdk),
-                hover=[
-                    f"<b>{PDK_LABELS[pdk]}</b><br>{r['label']}<br>R_on {r['metrics']['ron_ohm']:.0f} Ω" for r in pick
-                ],
-            )
-        )
-    for r in rows:
-        p = r["params"]
-        if (
-            r["pdk"] == "tsmc65"
-            and p["switch_type"] == "TGATE"
-            and p["mos_w"] == 32
-            and p["mos_l"] == 1
-            and not p["dummy"]
-        ):
-            traces.append(
-                _frida1(
-                    32, r["metrics"]["ron_ohm"], f"<b>FRIDA-1</b> (TSMC 65)<br>R_on {r['metrics']['ron_ohm']:.0f} Ω"
-                )
-            )
-    lo, hi = min(widths), max(widths)
-    guide = [lo, hi]
-    first = next(t for t in traces)
-    k = first.y[0] * first.x[0]
-    traces.append(
-        Trace("∝ 1/W", guide, [k / w for w in guide], color=palette.guide(Scheme.LIGHT), lines=True, dash=True)
-    )
-    return Figure(
-        "samp_ron_width",
-        [
-            Panel(
-                Axis("Switch width (unit widths)", log=True, ticks=[(w, f"{w:g}") for w in (8, 16, 32, 64, 128)]),
-                Axis("On-resistance at mid-supply (Ω)", log=True, ticks=decades(2, 4, plain)),
-                traces,
-                legend=("Process", "upper right"),
-            )
-        ],
-        height_in=3.4,
+    gates = [
+        r
+        for r in rows
+        if r["params"]["switch_type"] == "TGATE"
+        and r["params"]["mos_l"] == 1
+        and not r["params"]["dummy"]
+        and r["metrics"].get("ron_ohm")
+    ]
+    widths = sorted({r["params"]["mos_w"] for r in gates})
+    series: dict[str, list[float]] = {}
+    for pdk, label in _processes(gates).items():
+        by_width = {r["params"]["mos_w"]: r["metrics"]["ron_ohm"] for r in gates if r["pdk"] == pdk}
+        series[label] = [by_width.get(width, math.nan) for width in widths]
+    first = next(iter(series.values()))
+    at = next(i for i, value in enumerate(first) if not math.isnan(value))
+    k = first[at] * widths[at]  # the rule through the first kit's narrowest switch
+    series["∝ 1/W"] = [k / width for width in widths]
+    frida1 = [r for r in gates if r["pdk"] == "tsmc65" and r["params"]["mos_w"] == 32]
+    return Plot(
+        name="samp_ron_width",
+        title="",
+        x_label="Switch width (unit widths)",
+        y_label="On-resistance at mid-supply (Ω)",
+        x=[float(width) for width in widths],
+        series=series,
+        x_log=True,
+        y_log=True,
+        y_range=_room((ohms for values in series.values() for ohms in values), 6),
+        dashed=["∝ 1/W"],
+        notes=[Note(32, r["metrics"]["ron_ohm"], "FRIDA-1") for r in frida1],
     )
 
 
 def samp_boost_pedestal(rows: list[dict]) -> Figure:
-    """Bootstrapped switches: lower on-resistance bought with a larger pedestal (charge injection)."""
-    traces = []
-    for pdk in PDK_ORDER:
-        pick = sorted(
-            (
-                r
-                for r in rows
-                if r["pdk"] == pdk
-                and r["params"]["switch_type"] == "BOOTSTRAP"
-                and r["metrics"].get("ron_ohm")
-                and r["metrics"].get("pedestal_max_v") is not None
-            ),
-            key=lambda r: r["metrics"]["ron_ohm"],
-        )
-        if not pick:
-            continue
-        traces.append(
-            Trace(
-                PDK_LABELS[pdk],
-                [r["metrics"]["ron_ohm"] for r in pick],
-                [abs(r["metrics"]["pedestal_max_v"]) * 1e3 for r in pick],
-                color=_pdk_color(pdk),
-                hover=[
-                    f"<b>{PDK_LABELS[pdk]}</b><br>{r['label']}<br>R_on {r['metrics']['ron_ohm']:.0f} Ω, pedestal {abs(r['metrics']['pedestal_max_v']) * 1e3:.2f} mV"
-                    for r in pick
+    """Bootstrapped switches: lower on-resistance bought with a larger pedestal (charge injection),
+    a panel to each PDK."""
+    boosted = [
+        r
+        for r in rows
+        if r["params"]["switch_type"] == "BOOTSTRAP"
+        and r["metrics"].get("ron_ohm")
+        and r["metrics"].get("pedestal_max_v") is not None
+    ]
+    panels = []
+    for pdk, label in _processes(boosted).items():
+        pick = [r for r in boosted if r["pdk"] == pdk]
+        panels.append(
+            Plot(
+                name=f"samp_boost_pedestal_{pdk}",
+                title=label,
+                x_label="On-resistance at mid-supply (Ω)",
+                y_label="Largest pedestal (V)",
+                x=[],
+                series={},
+                x_log=True,
+                y_log=True,
+                points=[
+                    Points([r["metrics"]["ron_ohm"] for r in pick], [abs(r["metrics"]["pedestal_max_v"]) for r in pick])
                 ],
             )
         )
-    return Figure(
-        "samp_boost_pedestal",
-        [
-            Panel(
-                Axis("On-resistance at mid-supply (Ω)", log=True, ticks=decades(1, 3, plain)),
-                Axis("Largest pedestal (mV)", log=True, ticks=decades(-2, 2, plain)),
-                traces,
-                legend=("Process", "upper right"),
-            )
-        ],
-        height_in=3.4,
-    )
+    return Figure("samp_boost_pedestal", "", panels, columns=2, share_x=True, share_y=True)
 
 
-def comp_energy_noise(rows: list[dict]) -> Figure:
-    """Every comparator: energy per decision against input-referred noise, with lines of constant E·σ²."""
+def comp_energy_noise(rows: list[dict]) -> _Drawing:
+    """Every comparator: energy per decision against input-referred noise, coloured by process and
+    marked by latch, with lines of constant E·σ²."""
+    marks = _marks(rows, "latch", comp.Latch)
     traces = []
-    for pdk in PDK_ORDER:
+    for pdk, label in PDK_LABELS.items():
         pick = [
             r
             for r in rows
@@ -863,35 +688,26 @@ def comp_energy_noise(rows: list[dict]) -> Figure:
         if not pick:
             continue
         traces.append(
-            Trace(
-                PDK_LABELS[pdk],
+            _Trace(
+                label,
                 [r["metrics"]["noise_v"] * 1e6 for r in pick],
                 [r["metrics"]["energy_0p5mv_j"] * 1e15 for r in pick],
                 color=_pdk_color(pdk),
-                symbol=[LATCH_SYMBOLS.get(r["params"]["latch"], "o") for r in pick],
-                hover=[
-                    f"<b>{PDK_LABELS[pdk]}</b><br>{r['label']}<br>{r['metrics']['noise_v'] * 1e6:.0f} µV, "
-                    f"{r['metrics']['energy_0p5mv_j'] * 1e15:.0f} fJ, E·σ² {r['metrics']['energy_0p5mv_j'] * 1e15 * (r['metrics']['noise_v'] * 1e3) ** 2:.1f} fJ·mV²"
-                    for r in pick
-                ],
+                symbol=[marks[r["params"]["latch"]] for r in pick],
             )
         )
-    for latch, marker in LATCH_SYMBOLS.items():
-        traces.append(Trace(latch.replace("_", " ").title(), [], [], color="white", symbol=marker, legend=2))
+    for latch, marker in marks.items():
+        traces.append(
+            _Trace(latch.replace("_", " ").title(), [], [], color=palette.paper(Scheme.LIGHT), symbol=marker, legend=2)
+        )
     for r in rows:
         m = r["metrics"]
         if r["pdk"] == "tsmc65" and r["label"] == "frida1" and m.get("noise_v") and m.get("energy_0p5mv_j"):
-            traces.append(
-                _frida1(
-                    m["noise_v"] * 1e6,
-                    m["energy_0p5mv_j"] * 1e15,
-                    f"<b>FRIDA-1</b> (TSMC 65)<br>{m['noise_v'] * 1e6:.0f} µV, {m['energy_0p5mv_j'] * 1e15:.0f} fJ",
-                )
-            )
+            traces.append(_frida1(m["noise_v"] * 1e6, m["energy_0p5mv_j"] * 1e15))
     sigma = [20.0, 2000.0]
     for product in (3.0, 30.0):  # fJ·mV²: E = product / σ²
         traces.append(
-            Trace(
+            _Trace(
                 f"E·σ² = {product:g} fJ·mV²",
                 sigma,
                 [product / (s * 1e-3) ** 2 for s in sigma],
@@ -901,12 +717,12 @@ def comp_energy_noise(rows: list[dict]) -> Figure:
                 legend=0,
             )
         )
-    return Figure(
+    return _Drawing(
         "comp_energy_noise",
         [
-            Panel(
-                Axis("Input-referred noise (µV)", log=True, limits=(20, 2000), ticks=decades(2, 3, plain)),
-                Axis("Energy per decision (fJ)", log=True, limits=(5, 2e4), ticks=decades(1, 4, plain)),
+            _Panel(
+                _Axis("Input-referred noise (µV)", log=True, limits=(20, 2000), ticks=_decades(2, 3, _plain)),
+                _Axis("Energy per decision (fJ)", log=True, limits=(5, 2e4), ticks=_decades(1, 4, _plain)),
                 traces,
                 legend=("Process", "upper right"),
                 legend2=("Latch", "lower left"),
@@ -916,71 +732,46 @@ def comp_energy_noise(rows: list[dict]) -> Figure:
     )
 
 
-def capdac_area_bits(rows: list[dict]) -> Figure:
+def capdac_area_bits(rows: list[dict]) -> Plot:
     """CDAC layout area against resolution, against the kT/C rule (area ∝ capacitance ∝ 4^N)."""
-    traces = []
-    for impl, color in (
-        ("DIFFERENCE_CAPS", palette.curves(Scheme.LIGHT)[0]),
-        ("UNIT_CAPS", palette.curves(Scheme.LIGHT)[1]),
-    ):
-        for scale, symbol in ((1, "o"), (2, "s")):
-            pick = [
-                r
-                for r in rows
-                if r["params"]["weight_impl"] == impl
-                and r["params"]["scale"] == scale
-                and r["metrics"].get("layout_area_um2")
-            ]
-            if not pick:
-                continue
-            traces.append(
-                Trace(
-                    f"{impl.replace('_', ' ').lower()}, {scale}× kT/C",
-                    [r["params"]["bits"] + (0.08 if impl == "UNIT_CAPS" else -0.08) for r in pick],
-                    [r["metrics"]["layout_area_um2"] for r in pick],
-                    color=color,
-                    symbol=symbol,
-                    hover=[f"{r['label']}<br>{r['metrics']['layout_area_um2']:.0f} µm²" for r in pick],
+    drawn = [r for r in rows if r["metrics"].get("layout_area_um2")]
+    points = []
+    for impl, shift in (("DIFFERENCE_CAPS", -0.08), ("UNIT_CAPS", 0.08)):  # the two builds side by side
+        for scale in (1, 2):
+            pick = [r for r in drawn if r["params"]["weight_impl"] == impl and r["params"]["scale"] == scale]
+            if pick:
+                points.append(
+                    Points(
+                        [r["params"]["bits"] + shift for r in pick],
+                        [r["metrics"]["layout_area_um2"] for r in pick],
+                        f"{impl.replace('_', ' ').lower()}, {scale}× kT/C",
+                    )
                 )
-            )
-    for r in rows:
-        if r["label"] == "frida1" and r["metrics"].get("layout_area_um2"):
-            traces.append(
-                _frida1(
-                    12, r["metrics"]["layout_area_um2"], f"<b>FRIDA-1</b><br>{r['metrics']['layout_area_um2']:.0f} µm²"
-                )
-            )
     anchor = sorted(
-        r["metrics"]["layout_area_um2"] for r in rows if r["params"]["bits"] == 12 and r["params"]["scale"] == 2
+        r["metrics"]["layout_area_um2"] for r in drawn if r["params"]["bits"] == 12 and r["params"]["scale"] == 2
     )
     middle = anchor[len(anchor) // 2]
-    bits = [10, 12, 14]
-    traces.append(
-        Trace(
-            "∝ 4^N",
-            bits,
-            [middle * 4.0 ** (b - 12) for b in bits],
-            color=palette.guide(Scheme.LIGHT),
-            lines=True,
-            dash=True,
-        )
-    )
-    return Figure(
-        "capdac_area_bits",
-        [
-            Panel(
-                Axis("Resolution (bits)", limits=(9.5, 14.5), ticks=[(b, str(b)) for b in bits]),
-                Axis("Layout area per side (µm²)", log=True, ticks=decades(1, 5, plain)),
-                traces,
-                legend=("Weight build", "upper left"),
-            )
-        ],
-        height_in=3.4,
+    bits = _sampled(10, 14)
+    frida1 = [r for r in drawn if r["label"] == "frida1"]
+    return Plot(
+        name="capdac_area_bits",
+        title="",
+        x_label="Resolution (bits)",
+        y_label="Layout area per side (µm²)",
+        x=bits.tolist(),
+        series={"∝ 4^N": [middle * 4.0 ** (b - 12) for b in bits]},
+        y_log=True,
+        x_ticks="integer",
+        legend_title="Weight build",
+        dashed=["∝ 4^N"],
+        points=points,
+        notes=[Note(12, r["metrics"]["layout_area_um2"], "FRIDA-1") for r in frida1],
     )
 
 
-def capdac_gap_redundancy(rows: list[dict]) -> Figure:
-    """The 95th-percentile missing level no calibration recovers, at 1 % mismatch, against redundant cycles."""
+def capdac_gap_redundancy(rows: list[dict]) -> _Drawing:
+    """The 95th-percentile missing level no calibration recovers, at 1 % mismatch, against redundant
+    cycles, coloured by resolution and marked by scheme."""
     traces = []
     schemes = (("BINARY", "o"), ("MSB_SPLIT", "s"), ("LSB_SPLIT", "v"), ("MSB_REDIST", "^"))
     for bits, color in (
@@ -999,36 +790,31 @@ def capdac_gap_redundancy(rows: list[dict]) -> Figure:
             if not pick:
                 continue
             traces.append(
-                Trace(
+                _Trace(
                     f"{bits} bit",
                     [r["params"]["extra"] for r in pick],
                     [r["metrics"]["mc_a10_gap_p95_lsb"] for r in pick],
                     color=color,
                     symbol=symbol,
                     legend=1 if scheme == "BINARY" else 0,
-                    hover=[f"{r['label']}<br>gap p95 {r['metrics']['mc_a10_gap_p95_lsb']:.2f} LSB" for r in pick],
                 )
             )
     for r in rows:
         if r["label"] == "frida1" and r["metrics"].get("mc_a10_gap_p95_lsb") is not None:
-            traces.append(
-                _frida1(
-                    r["params"]["extra"],
-                    r["metrics"]["mc_a10_gap_p95_lsb"],
-                    f"<b>FRIDA-1</b><br>gap p95 {r['metrics']['mc_a10_gap_p95_lsb']:.2f} LSB",
-                )
-            )
+            traces.append(_frida1(r["params"]["extra"], r["metrics"]["mc_a10_gap_p95_lsb"]))
     for scheme, symbol in schemes:
-        traces.append(Trace(scheme.replace("_", " ").title(), [], [], color="white", symbol=symbol, legend=2))
+        traces.append(
+            _Trace(scheme.replace("_", " ").title(), [], [], color=palette.paper(Scheme.LIGHT), symbol=symbol, legend=2)
+        )
     traces.append(
-        Trace("1 LSB", [-0.5, 6.5], [1.0, 1.0], color=palette.guide(Scheme.LIGHT), lines=True, dash=True, legend=0)
+        _Trace("1 LSB", [-0.5, 6.5], [1.0, 1.0], color=palette.guide(Scheme.LIGHT), lines=True, dash=True, legend=0)
     )
-    return Figure(
+    return _Drawing(
         "capdac_gap_redundancy",
         [
-            Panel(
-                Axis("Redundant decisions", limits=(-0.5, 6.5), ticks=[(e, str(e)) for e in range(7)]),
-                Axis("Uncalibratable gap, 95th percentile (LSB)", limits=(0, 4)),
+            _Panel(
+                _Axis("Redundant decisions", limits=(-0.5, 6.5), ticks=[(e, str(e)) for e in range(7)]),
+                _Axis("Uncalibratable gap, 95th percentile (LSB)", limits=(0, 4)),
                 traces,
                 legend=("Resolution", "upper right"),
                 legend2=("Scheme", "upper left"),
@@ -1038,55 +824,41 @@ def capdac_gap_redundancy(rows: list[dict]) -> Figure:
     )
 
 
-def enob_ctot() -> Figure:
+def enob_ctot() -> Plot:
     """ENOB with quantization and kT/C noise only, against the capacitance per side, for 10, 12 and
-    14 bits on a 1.2 V differential full scale; the marker is the kT/C minimum, 2kT/C = LSB²/12."""
+    14 bits on a 1.2 V differential full scale; each point is the kT/C minimum, 2kT/C = LSB²/12."""
     k_t = 1.380649e-23 * 300.0
     full_scale = 1.2
-    cap = np.logspace(-15, -10, 200)
-    traces = []
-    for bits, color in (
-        (10, palette.curves(Scheme.LIGHT)[0]),
-        (12, palette.curves(Scheme.LIGHT)[1]),
-        (14, palette.curves(Scheme.LIGHT)[2]),
-    ):
+    cap = _sampled(1e-15, 1e-10, log=True)
+    series, least = {}, []
+    for bits in (10, 12, 14):
         lsb = full_scale / 2**bits
         q = lsb**2 / 12
-        enob = [bits - 0.5 * math.log2(1 + (2 * k_t / c) / q) for c in cap]
-        traces.append(Trace(f"{bits} bit", (cap * 1e15).tolist(), enob, color=color, lines=True))
-        c_min = 24 * k_t / lsb**2
-        traces.append(
-            Trace(
-                f"{bits}-bit minimum",
-                [c_min * 1e15],
-                [bits - 0.5],
-                color=color,
-                legend=0,
-                hover=[f"{bits} bit: 2kT/C = LSB²/12 at {c_min * 1e15:.0f} fF per side, ENOB {bits - 0.5:g}"],
-            )
-        )
-    return Figure(
-        "enob_ctot",
-        [
-            Panel(
-                Axis("Capacitance per side (fF)", log=True, limits=(1, 1e5), ticks=decades(0, 5, plain)),
-                Axis("ENOB (quantization and kT/C)", limits=(6, 14.5), ticks=[(v, str(v)) for v in range(6, 15, 2)]),
-                traces,
-                legend=("Resolution", "lower right"),
-            )
-        ],
-        height_in=3.2,
+        series[f"{bits} bit"] = [bits - 0.5 * math.log2(1 + (2 * k_t / c) / q) for c in cap]
+        least.append((24 * k_t / lsb**2, bits - 0.5))
+    return Plot(
+        name="enob_ctot",
+        title="",
+        x_label="Capacitance per side (F)",
+        y_label="ENOB (quantization and kT/C)",
+        x=cap.tolist(),
+        series=series,
+        x_log=True,
+        y_range=(6.0, 14.5),
+        legend_title="Resolution",
+        points=[Points([c for c, _ in least], [enob for _, enob in least], "2kT/C = LSB²/12")],
     )
 
 
 SWITCH_SYMBOLS = {"TGATE": "o", "NMOS": "s", "PMOS": "v", "BOOTSTRAP": "^"}
 
 
-def top_level(samp_rows: list[dict], comp_rows: list[dict]) -> Figure:
+def top_level(samp_rows: list[dict], comp_rows: list[dict]) -> _Drawing:
     """Each block's figure of merit against its layout area, coloured by process and marked by
     topology: the switch's on-resistance, the comparator's E·σ²."""
+    marks = _marks(comp_rows, "latch", comp.Latch)
     samp_traces, comp_traces = [], []
-    for pdk in PDK_ORDER:
+    for pdk, label in PDK_LABELS.items():
         pick = [
             r
             for r in samp_rows
@@ -1094,16 +866,12 @@ def top_level(samp_rows: list[dict], comp_rows: list[dict]) -> Figure:
         ]
         if pick:
             samp_traces.append(
-                Trace(
-                    PDK_LABELS[pdk],
+                _Trace(
+                    label,
                     [r["metrics"]["layout_area_um2"] for r in pick],
                     [r["metrics"]["ron_ohm"] for r in pick],
                     color=_pdk_color(pdk),
                     symbol=[SWITCH_SYMBOLS.get(r["params"]["switch_type"], "o") for r in pick],
-                    hover=[
-                        f"<b>{PDK_LABELS[pdk]}</b><br>{r['label']}<br>{r['metrics']['ron_ohm']:.0f} Ω, {r['metrics']['layout_area_um2']:.0f} µm²"
-                        for r in pick
-                    ],
                 )
             )
         pick = [
@@ -1117,45 +885,40 @@ def top_level(samp_rows: list[dict], comp_rows: list[dict]) -> Figure:
         ]
         if pick:
             comp_traces.append(
-                Trace(
-                    PDK_LABELS[pdk],
+                _Trace(
+                    label,
                     [r["metrics"]["layout_area_um2"] for r in pick],
                     [r["metrics"]["energy_0p5mv_j"] * 1e15 * (r["metrics"]["noise_v"] * 1e3) ** 2 for r in pick],
                     color=_pdk_color(pdk),
-                    symbol=[LATCH_SYMBOLS.get(r["params"]["latch"], "o") for r in pick],
+                    symbol=[marks[r["params"]["latch"]] for r in pick],
                     legend=0,
-                    hover=[
-                        f"<b>{PDK_LABELS[pdk]}</b><br>{r['label']}<br>E·σ² "
-                        f"{r['metrics']['energy_0p5mv_j'] * 1e15 * (r['metrics']['noise_v'] * 1e3) ** 2:.1f} fJ·mV², {r['metrics']['layout_area_um2']:.0f} µm²"
-                        for r in pick
-                    ],
                 )
             )
     for kind, marker in SWITCH_SYMBOLS.items():
         samp_traces.append(
-            Trace(
+            _Trace(
                 kind.title() if kind != "TGATE" else "Transmission gate",
                 [],
                 [],
-                color="white",
+                color=palette.paper(Scheme.LIGHT),
                 symbol=marker,
                 legend=2,
             )
         )
-    return Figure(
+    return _Drawing(
         "top_level",
         [
-            Panel(
-                Axis("Layout area (µm²)", log=True, ticks=decades(0, 3, plain)),
-                Axis("On-resistance (Ω)", log=True, ticks=decades(1, 4, plain)),
+            _Panel(
+                _Axis("Layout area (µm²)", log=True, ticks=_decades(0, 3, _plain)),
+                _Axis("On-resistance (Ω)", log=True, ticks=_decades(1, 4, _plain)),
                 samp_traces,
                 title="Sampling switch",
                 legend=("Process", "upper right"),
                 legend2=("Switch", "lower left"),
             ),
-            Panel(
-                Axis("Layout area (µm²)", log=True, ticks=decades(1, 4, plain)),
-                Axis("E·σ² (fJ·mV²)", log=True, ticks=decades(0, 3, plain)),
+            _Panel(
+                _Axis("Layout area (µm²)", log=True, ticks=_decades(1, 4, _plain)),
+                _Axis("E·σ² (fJ·mV²)", log=True, ticks=_decades(0, 3, _plain)),
                 comp_traces,
                 title="Comparator",
                 legend=("", "upper right"),
@@ -1237,180 +1000,82 @@ def _codes(bits: int, points: int = 1024) -> np.ndarray:
     return -1 + (codes + 0.5) * 2 / 2**bits
 
 
-def switching_energy_code() -> Figure:
+def switching_energy_code() -> Plot:
     """Each scheme's reference energy over the output code of a 10-bit converter."""
     bits = 10
     vins = _codes(bits)
-    codes = ((vins + 1) / 2 * 2**bits - 0.5).tolist()
-    traces = []
-    for (scheme, label), color in zip(SWITCHING_SCHEMES, palette.curves(Scheme.LIGHT), strict=False):
+    series = {}
+    for scheme, label in SWITCHING_SCHEMES:
         energy = [switching_energy(scheme, bits, v) for v in vins]
-        traces.append(Trace(f"{label} (mean {np.mean(energy):.1f})", codes, energy, color=color, lines=True))
-    return Figure(
-        "switching_energy_code",
-        [
-            Panel(
-                Axis("Output code", limits=(0, 2**bits), ticks=[(c, str(c)) for c in range(0, 2**bits + 1, 256)]),
-                Axis("Reference energy (C·Vref²)", limits=(0, 1600)),
-                traces,
-                legend=("Switching", "upper right"),
-            )
-        ],
-        height_in=3.2,
+        series[f"{label} (mean {np.mean(energy):.1f})"] = energy
+    return Plot(
+        name="switching_energy_code",
+        title="",
+        x_label="Output code",
+        y_label="Reference energy (C·Vref²)",
+        x=((vins + 1) / 2 * 2**bits - 0.5).tolist(),
+        series=series,
+        y_range=(0.0, 2300.0),  # room over the curves for their legend
+        x_ticks="code",
     )
 
 
-def switching_energy_bits() -> Figure:
+def switching_energy_bits() -> Plot:
     """Each scheme's mean reference energy per conversion over the resolution."""
     resolutions = list(range(6, 15))
-    traces = []
-    for (scheme, label), color in zip(SWITCHING_SCHEMES, palette.curves(Scheme.LIGHT), strict=False):
-        mean = [float(np.mean([switching_energy(scheme, n, v) for v in _codes(n, 256)])) for n in resolutions]
-        traces.append(Trace(label, resolutions, mean, color=color, lines=True))
-        traces.append(Trace(label, resolutions, mean, color=color, legend=0, size=4))
-    return Figure(
-        "switching_energy_bits",
-        [
-            Panel(
-                Axis("Resolution (bits)", limits=(6, 14), ticks=[(n, str(n)) for n in range(6, 15, 2)]),
-                Axis("Mean reference energy (C·Vref²)", log=True, ticks=decades(1, 5, plain)),
-                traces,
-                legend=("Switching", "upper left"),
-            )
-        ],
-        height_in=3.2,
+    return Plot(
+        name="switching_energy_bits",
+        title="",
+        x_label="Resolution (bits)",
+        y_label="Mean reference energy (C·Vref²)",
+        x=[float(n) for n in resolutions],
+        series={
+            label: [float(np.mean([switching_energy(scheme, n, v) for v in _codes(n, 256)])) for n in resolutions]
+            for scheme, label in SWITCHING_SCHEMES
+        },
+        y_log=True,
+        x_ticks="integer",
     )
 
 
-def cdac_limits() -> Figure:
+def cdac_limits() -> Plot:
     """The least capacitance per side for noise (2kT/C = LSB²/12, @eq:cmin-noise) and for matching
     (the mid-code transition at a quarter LSB, @eq:cmin-matching), over the resolution, for a
     top-plate-sampled array of N - 1 bits per side, at published single-capacitor coefficients."""
     k_t = 1.380649e-23 * 300.0
     full_scale = 1.2
     bits = list(range(8, 17))
-    noise = [24 * k_t / (full_scale / 2**n) ** 2 * 1e15 for n in bits]
-    traces = [Trace("Noise, 2kT/C = LSB²/12", bits, noise, color=palette.curves(Scheme.LIGHT)[0], lines=True)]
-    for coefficient, color, source in (
-        (0.0022, palette.curves(Scheme.LIGHT)[1], "0.22"),
-        (0.0085, palette.curves(Scheme.LIGHT)[3], "0.85"),
-    ):
+    series = {"Noise, 2kT/C = LSB²/12": [24 * k_t / (full_scale / 2**n) ** 2 for n in bits]}
+    for coefficient, source in ((0.0022, "0.22"), (0.0085, "0.85")):
         sigma = 0.25  # LSB at the mid-code transition
         dac = [n - 1 for n in bits]  # top-plate sampling: an (N-1)-bit array per side
-        matching = [2**m * (2**m - 1) * (coefficient / sigma) ** 2 for m in dac]
-        traces.append(Trace(f"Matching, A_C = {source} %·√fF", bits, matching, color=color, lines=True, dash=True))
-    return Figure(
-        "cdac_limits",
-        [
-            Panel(
-                Axis("Resolution (bits)", limits=(8, 16), ticks=[(n, str(n)) for n in range(8, 17, 2)]),
-                Axis("Least capacitance per side (fF)", log=True, ticks=decades(0, 7, plain)),
-                traces,
-                legend=("Limit", "upper left"),
-            )
-        ],
-        height_in=3.2,
-    )
-
-
-def adc_ladder() -> Figure | None:
-    """The generated FRIDA design's ENOB as impairments are added (its behavioral record's ladder)."""
-    path = build_dir() / "adc" / "e2e_adc_gen" / "tsmc65" / "frida1" / "instance.json"
-    if not path.exists():
-        return None
-    detail = next(d for d in json.loads(path.read_text())["details"] if d["name"] == "enob_ladder")
-    labels = detail["x_labels"]
-    values = detail["series"]["ENOB"]
-    xs = list(range(len(values)))
-    return Figure(
-        "adc_ladder",
-        [
-            Panel(
-                Axis("Impairment added", limits=(-0.4, len(xs) - 0.6), ticks=list(zip(xs, labels, strict=True))),
-                Axis("ENOB (bits)", limits=(9.5, 12.2)),
-                [
-                    Trace("ENOB", xs, values, color=palette.curves(Scheme.LIGHT)[0], lines=True, legend=0),
-                    Trace(
-                        "ENOB",
-                        xs,
-                        values,
-                        color=palette.curves(Scheme.LIGHT)[0],
-                        legend=0,
-                        hover=[f"{lab}: {v:.2f} bits" for lab, v in zip(labels, values, strict=True)],
-                    ),
-                ],
-                legend=("", "upper right"),
-            )
-        ],
-        height_in=3.0,
+        series[f"Matching, A_C = {source} %·√fF"] = [
+            2**m * (2**m - 1) * (coefficient / sigma) ** 2 * 1e-15 for m in dac
+        ]
+    return Plot(
+        name="cdac_limits",
+        title="",
+        x_label="Resolution (bits)",
+        y_label="Least capacitance per side (F)",
+        x=[float(n) for n in bits],
+        series=series,
+        y_log=True,
+        y_range=_room((c for values in series.values() for c in values), 100),
+        x_ticks="integer",
+        dashed=[label for label in series if label.startswith("Matching")],
     )
 
 
 # ---------------------------------------------------------------- a record's own figures (the pipeline's Plot specs)
 
 
-# a record figure's own spec: its PDF is the pipeline's (flow.plot.render), its page our Plotly
-RECORD_SPECS: dict[str, dict] = {}
-
-
-def record_detail(record: Path, detail: str, name: str, height_in: float = 3.0) -> Figure | None:
-    """One of a record's figures (its stored `frida_core.plot.Plot` spec, `details`), as a thesis
-    figure: each series a curve (scaled to its SI prefix as the viewer and flow.plot scale it),
-    decision paths as thin lines, a categorical axis ticked by name."""
-    from frida_core.axes import scaled
-
+def record_detail(record: Path, detail: str, name: str) -> Plot | Figure | None:
+    """One of a record's figures (its stored spec, ``details``) as the thesis figure ``name``; None
+    where the record or the figure is not there."""
     if not record.exists():
         return None
     spec = next((d for d in json.loads(record.read_text()).get("details", []) if d["name"] == detail), None)
-    if spec is None:
-        return None
-    RECORD_SPECS[name] = spec
-    x = [float("nan") if v is None else float(v) for v in spec["x"]]
-    values = [v for series in spec["series"].values() for v in series if v is not None]
-    values += [v for path in spec.get("paths") or [] for v in path.get("y", []) if v is not None]
-    x_label, x_factor = (spec["x_label"], 1.0) if spec.get("x_labels") else scaled(spec["x_label"], x)
-    y_label, y_factor = scaled(spec["y_label"], values)
-    traces = []
-    for i, (label, series) in enumerate(spec["series"].items()):
-        ys = [None if v is None else v * y_factor for v in series]
-        xs = [v * x_factor for v in x]
-        color = palette.curves(Scheme.LIGHT)[i % len(palette.curves(Scheme.LIGHT))]
-        traces.append(Trace(label, xs, ys, color=color, lines=True, legend=1 if len(spec["series"]) > 1 else 0))
-        if len(xs) <= 40:
-            traces.append(
-                Trace(
-                    label,
-                    xs,
-                    ys,
-                    color=color,
-                    size=4,
-                    legend=0,
-                    hover=[
-                        f"{label}: {xv:.4g}, {yv:.4g}" if yv is not None else "" for xv, yv in zip(xs, ys, strict=True)
-                    ],
-                )
-            )
-    for path in (spec.get("paths") or [])[:80]:
-        traces.append(
-            Trace(
-                "path",
-                [v * x_factor for v in x[: len(path["y"])]],
-                [v * y_factor for v in path["y"]],
-                color=palette.curves(Scheme.LIGHT)[0],
-                lines=True,
-                legend=0,
-            )
-        )
-    ticks = None
-    if spec.get("x_labels"):
-        ticks = list(zip(x, spec["x_labels"], strict=False))
-    x_axis = Axis(x_label, log=bool(spec.get("x_log")), ticks=ticks)
-    y_axis = Axis(y_label, log=bool(spec.get("y_log")))
-    return Figure(
-        name,
-        [Panel(x_axis, y_axis, traces, legend=(spec.get("legend_title") or "", "upper right"))],
-        height_in=height_in,
-    )
+    return None if spec is None else replace(plot.read(spec), name=name)
 
 
 def _record(block: str, run: str, pdk: str, label: str) -> Path:
@@ -1450,54 +1115,60 @@ ADC_FIGURES = (
 )
 
 
-def record_figures() -> list[Figure]:
+def adc_record() -> Path:
+    block, run, pdk, label = ADC_RECORD
+    return build_dir() / block / run / pdk / label / "instance.json"
+
+
+def adc_ladder() -> Plot | Figure | None:
+    """The generated FRIDA design's ENOB as impairments are added (its behavioral record's ladder),
+    over at least 9.5 to 12.2 bits."""
+    ladder = record_detail(adc_record(), "enob_ladder", "adc_ladder")
+    return replace(ladder, title="", y_range=(9.5, 12.2)) if isinstance(ladder, Plot) else ladder
+
+
+def record_figures() -> list[Plot | Figure]:
     out = []
     for block, run, pdk, label, details in RECORD_FIGURES:
         path = _record(block, run, pdk, label)
-        for detail in details:
-            figure = record_detail(path, detail, f"rec_{block}_{detail}")
-            if figure is not None:
-                out.append(figure)
-    adc = build_dir() / ADC_RECORD[0] / ADC_RECORD[1] / ADC_RECORD[2] / ADC_RECORD[3] / "instance.json"
-    for detail in ADC_FIGURES:
-        figure = record_detail(adc, detail, f"rec_adc_{detail}")
-        if figure is not None:
-            out.append(figure)
-    return out
+        out += [record_detail(path, detail, f"rec_{block}_{detail}") for detail in details]
+    out += [record_detail(adc_record(), detail, f"rec_adc_{detail}") for detail in ADC_FIGURES]
+    return [figure for figure in out if figure is not None]
 
 
-def block_figures() -> list[Figure]:
+def block_figures() -> list[Plot | Figure | _Drawing]:
     """The block chapters' figures, where the pipeline's records are present (skipped otherwise)."""
-    out = [enob_ctot(), cdac_limits(), switching_energy_code(), switching_energy_bits()]
+    out: list[Plot | Figure | _Drawing] = [enob_ctot(), cdac_limits(), switching_energy_code(), switching_energy_bits()]
     ladder = adc_ladder()
     if ladder is not None:
         out.append(ladder)
     samp_rows, comp_rows = records("samp"), records("comp")
     if samp_rows and comp_rows:
         out.append(top_level(samp_rows, comp_rows))
-    for block, makers in (
+    makers: Sequence[tuple[str, Sequence[Callable[[list[dict]], Plot | Figure | _Drawing]]]] = (
         ("samp", (samp_ron_width, samp_boost_pedestal)),
         ("comp", (comp_energy_noise,)),
         ("capdac", (capdac_area_bits, capdac_gap_redundancy)),
-    ):
+    )
+    for block, make in makers:
         rows = records(block)
         if not rows:
             print(f"figures: no {block} records under {build_dir()}; its figures are skipped")
             continue
-        out += [make(rows) for make in makers]
+        out += [maker(rows) for maker in make]
     return out + record_figures()
 
 
-def figures() -> list[Figure]:
+def figures() -> list[Plot | Figure | _Drawing]:
     s = adc_survey
-    enob = Axis("Effective number of bits (ENOB)", limits=(5.6, 16.4), ticks=[(v, f"{v}") for v in range(6, 17, 2)])
-    area = Axis("ADC area (µm²)", log=True, limits=(2e2, 3e5), ticks=decades(3, 5, plain))
+    enob = _Axis("Effective number of bits (ENOB)", limits=(5.6, 16.4), ticks=[(v, f"{v}") for v in range(6, 17, 2)])
+    area = _Axis("ADC area (µm²)", log=True, limits=(2e2, 3e5), ticks=_decades(3, 5, _plain))
     return [
         hit_rate(),
         counting_rate(),
         survey(
             "survey_enob_vs_rate",
-            Axis("Nyquist conversion rate (MS/s)", log=True, ticks=decades(-1, 4, plain)),
+            _Axis("Nyquist conversion rate (MS/s)", log=True, ticks=_decades(-1, 4, _plain)),
             enob,
             lambda p: p.nyquist_rate_hz / 1e6,
             lambda p: p.enob,
@@ -1505,7 +1176,7 @@ def figures() -> list[Figure]:
         ),
         survey(
             "survey_enob_vs_energy",
-            Axis("Energy per conversion (pJ)", log=True, ticks=decades(-1, 3, plain)),
+            _Axis("Energy per conversion (pJ)", log=True, ticks=_decades(-1, 3, _plain)),
             enob,
             lambda p: p.conversion_energy_pj,
             lambda p: p.enob,
@@ -1515,7 +1186,7 @@ def figures() -> list[Figure]:
         survey(
             "survey_fomw_vs_area",
             area,
-            Axis("Walden FoM (fJ/conversion-step)", log=True, ticks=decades(-1, 3, plain)),
+            _Axis("Walden FoM (fJ/conversion-step)", log=True, ticks=_decades(-1, 3, _plain)),
             lambda p: p.area_mm2 * 1e6,
             lambda p: p.walden_fom_fj,
             (s.FRIDA_TARGET_AREA_UM2, s.FRIDA_TARGET_WALDEN_FOM_FJ),
@@ -1526,17 +1197,17 @@ def figures() -> list[Figure]:
 
 
 def main() -> None:
+    """Every figure written into figures/: ``<name>.pdf`` and ``<name>.svg``."""
     OUT.mkdir(exist_ok=True)
-    for figure in figures():
-        if figure.name in RECORD_SPECS:
-            from flow.plot import render
-            from frida_core.plot import Plot
-
-            render(Plot.from_json(RECORD_SPECS[figure.name]), OUT / figure.name)
-        else:
-            draw_pdf(figure, OUT / f"{figure.name}.pdf")
-        (OUT / f"{figure.name}.json").write_text(json.dumps(plotly_spec(figure), ensure_ascii=False))
-        print(OUT / figure.name)
+    style.register_fonts(FONTS)
+    with matplotlib.rc_context(style.rc()):  # the look at saving too: the tight box, the embedded fonts
+        for spec in figures():
+            if isinstance(spec, _Drawing):
+                _write(spec)
+            else:
+                mpl.render(spec, OUT / spec.name)
+                (OUT / f"{spec.name}.svg").write_text(svg.svg(spec))
+            print(OUT / spec.name)
 
 
 if __name__ == "__main__":

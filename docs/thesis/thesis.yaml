@@ -32,5 +32,7 @@ eqnPrefixTemplate: "$$i$$"
 refIndexTemplate:
   eq: "($$i$$)$$suf$$"
   default: "$$i$$$$suf$$"
-eqnIndexTemplate: "$$i$$"
-equationNumberTeX: '\\tag'  # metadata is read as Markdown: the backslash escaped
+# an HTML equation's number stands after it, inside its MathML ("\qquad (3.11)": the conversion to
+# MathML drops a \tag); metadata is read as Markdown: the backslash escaped
+eqnIndexTemplate: "($$i$$)"
+equationNumberTeX: '\\qquad'
