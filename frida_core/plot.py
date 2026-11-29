@@ -49,6 +49,10 @@ class Heatmap:
     label: str  # the colour bar's title, with its unit where it has one: "Conversions"
     log: bool = False  # the colours by decade (counts over decades): a cell at or under 0 holds nothing
     annotate: bool = False  # each cell's value written in it (a small matrix: a capacitance between each pair)
+    # outlines in the axes' units, each a ring of corners (a hole a ring inside another): the map shows
+    # inside them alone and its cells' values run smoothly into each other, so that it takes the
+    # form of what it is a map of (a board's copper, a layout's metal) and not of its grid
+    outline: list[list[tuple[float, float]]] = field(default_factory=list)
 
     def __post_init__(self) -> None:
         columns, rows = len(self.x) - 1, len(self.y) - 1

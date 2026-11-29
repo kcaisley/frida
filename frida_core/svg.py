@@ -223,10 +223,11 @@ def _even(places: Sequence[float]) -> bool:
     return all(abs(step - steps[0]) <= 1e-6 * max(1.0, abs(steps[0])) for step in steps)
 
 
-def _map(heatmap: Heatmap, box: _Box, scale: Scale) -> str:
+def _map(heatmap: Heatmap, box: _Box, scale: Scale, name: str) -> str:
     """A map as one image over its cells (a pixel to a cell where they are all one size on the
     page, else sampled onto a grid of the frame's pixels), an empty cell clear; each cell's value
-    written in it where the map asks."""
+    written in it where the map asks. Where the map has outlines, the image shows inside them
+    alone (a clip path named after ``name``) and is drawn smooth, not cell by cell."""
     xs = [box.px(box.x.of(edge)) for edge in heatmap.x]
     ys = [box.py(box.y.of(edge)) for edge in heatmap.y]
 
@@ -252,13 +253,20 @@ def _map(heatmap: Heatmap, box: _Box, scale: Scale) -> str:
             for j in range(height)
         ]
         rows = [[pixel(heatmap.z[line][column]) for column in columns] for line in lines]
-    out = [
-        (
-            f'<image x="{_number(xs[0])}" y="{_number(ys[-1])}" width="{_number(xs[-1] - xs[0])}" '
-            f'height="{_number(ys[0] - ys[-1])}" preserveAspectRatio="none" style="image-rendering: pixelated" '
-            f'href="{_png(rows)}"/>'
+    out, clip, look = [], "", "pixelated"
+    rings = [ring for ring in heatmap.outline if len(ring) >= 3]
+    if rings:
+        path = "".join(
+            "M" + "L".join(f"{_number(box.px(box.x.of(px)))} {_number(box.py(box.y.of(py)))}" for px, py in ring) + "Z"
+            for ring in rings
         )
-    ]
+        out.append(f'<clipPath id="{name}-clip"><path clip-rule="evenodd" d="{path}"/></clipPath>')
+        clip, look = f' clip-path="url(#{name}-clip)"', "auto"
+    out.append(
+        f'<image x="{_number(xs[0])}" y="{_number(ys[-1])}" width="{_number(xs[-1] - xs[0])}" '
+        f'height="{_number(ys[0] - ys[-1])}" preserveAspectRatio="none" style="image-rendering: {look}"{clip} '
+        f'href="{_png(rows)}"/>'
+    )
     if heatmap.annotate:
         for j, row in enumerate(heatmap.z):
             for i, value in enumerate(row):
@@ -355,7 +363,7 @@ def _panel(plot: Plot, box: _Box, name: str, *, x_labels: bool = True, y_labels:
     x, y = box.x, box.y
     top = axes.second_axis(x, plot.x2) if plot.x2 is not None else None
     if plot.heatmap is not None:
-        out.append(_map(plot.heatmap, box, axes.heatmap_scale(plot.heatmap)))
+        out.append(_map(plot.heatmap, box, axes.heatmap_scale(plot.heatmap), name))
     for band in plot.x_bands:
         low, high = box.px(x.of(band.low)), box.px(x.of(band.high))
         if math.isnan(low) or math.isnan(high):

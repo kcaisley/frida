@@ -21,6 +21,7 @@ import numpy as np
 from matplotlib.axes import Axes
 from matplotlib.colors import LinearSegmentedColormap, LogNorm, Normalize
 from matplotlib.figure import Figure as Drawn
+from matplotlib.path import Path as MplPath
 from matplotlib.ticker import FixedFormatter, FixedLocator, NullFormatter
 
 from frida_core import axes, palette, style
@@ -58,6 +59,23 @@ def _bar(fig: Drawn, ax: Axes, mapped, scale: Scale) -> None:
     bar.outline.set_linewidth(0.5)
 
 
+def _wound(rings: Sequence[Sequence[tuple[float, float]]]) -> list[list[tuple[float, float]]]:
+    """Outlines wound so that a path of them all fills as a page's even-odd rule does (a ring inside
+    an odd number of the others is a hole): each ring counter-clockwise, a hole clockwise."""
+
+    def area(ring: Sequence[tuple[float, float]]) -> float:
+        return sum(x0 * y1 - x1 * y0 for (x0, y0), (x1, y1) in zip(ring, [*ring[1:], ring[0]], strict=True)) / 2
+
+    out = []
+    for index, ring in enumerate(rings):
+        inside = sum(
+            MplPath([*other, other[0]]).contains_point(ring[0]) for at, other in enumerate(rings) if at != index
+        )
+        forward = area(ring) > 0
+        out.append(list(ring) if forward != bool(inside % 2) else list(reversed(ring)))
+    return out
+
+
 def _heatmap(fig: Drawn, ax: Axes, heatmap: Heatmap, x: Axis, y: Axis, scheme: Scheme) -> None:
     """``heatmap`` on its cells' edges in the density colours, its colour bar beside the plot (by
     decade on a log scale), an empty cell (NaN or None, on a log scale one at or under 0 as well)
@@ -69,9 +87,29 @@ def _heatmap(fig: Drawn, ax: Axes, heatmap: Heatmap, x: Axis, y: Axis, scheme: S
         with np.errstate(invalid="ignore"):
             z[~(z > 0)] = math.nan
     xs, ys = np.asarray(heatmap.x, dtype=np.float64) * x.factor, np.asarray(heatmap.y, dtype=np.float64) * y.factor
-    mesh = ax.pcolormesh(
-        xs, ys, np.ma.masked_invalid(z), cmap=density_map(), norm=_norm(scale), shading="flat", rasterized=True
-    )
+    rings = [ring for ring in heatmap.outline if len(ring) >= 3]
+    even = np.allclose(np.diff(xs), np.diff(xs)[0]) and np.allclose(np.diff(ys), np.diff(ys)[0])
+    if rings and even:  # inside its outlines alone, its cells' values run into each other
+        mesh = ax.imshow(
+            np.ma.masked_invalid(z),
+            extent=(xs[0], xs[-1], ys[0], ys[-1]),
+            origin="lower",
+            aspect="auto",
+            interpolation="bilinear",
+            cmap=density_map(),
+            norm=_norm(scale),
+        )
+    else:
+        mesh = ax.pcolormesh(
+            xs, ys, np.ma.masked_invalid(z), cmap=density_map(), norm=_norm(scale), shading="flat", rasterized=True
+        )
+    if rings:
+        rings = _wound(rings)
+        corners = [(px * x.factor, py * y.factor) for ring in rings for px, py in [*ring, ring[0]]]
+        codes = [
+            code for ring in rings for code in (MplPath.MOVETO, *[MplPath.LINETO] * (len(ring) - 1), MplPath.CLOSEPOLY)
+        ]
+        mesh.set_clip_path(MplPath(corners, codes), transform=ax.transData)
     _bar(fig, ax, mesh, scale)
     if heatmap.annotate:
         for j, row in enumerate(z):

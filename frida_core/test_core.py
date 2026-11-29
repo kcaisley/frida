@@ -315,6 +315,41 @@ def test_a_map_is_one_image_with_its_colour_bar_and_values_where_asked() -> None
     plt.close(fig)
 
 
+def test_a_map_takes_the_form_of_its_outlines_and_runs_smooth_inside_them(tmp_path: Path) -> None:
+    """A map with outlines (a board's copper: a strip with a hole) shows inside them alone, its
+    cells' values smoothed, on a page (a clip path named after the plot) and in print; and reads
+    back from its JSON."""
+    strip = [(0.0, 0.0), (4e-3, 0.0), (4e-3, 1e-3), (0.0, 1e-3)]
+    hole = [(1e-3, 0.25e-3), (2e-3, 0.25e-3), (2e-3, 0.75e-3), (1e-3, 0.75e-3)]
+    spec = Plot(
+        name="drop",
+        title="",
+        x_label="x (m)",
+        y_label="y (m)",
+        x=[],
+        series={},
+        heatmap=Heatmap(
+            [0.0, 1e-3, 2e-3, 3e-3, 4e-3],
+            [0.0, 0.5e-3, 1e-3],
+            [[1.0, 2.0, 3.0, 4.0], [2.0, 3.0, 4.0, 5.0]],
+            "Drop (V)",
+            outline=[strip, hole],
+        ),
+        equal=True,
+    )
+    text = svg.svg(spec)
+    parsed(text)
+    assert '<clipPath id="drop-clip"><path clip-rule="evenodd" d="M' in text and text.count("Z") >= 2
+    assert 'style="image-rendering: auto" clip-path="url(#drop-clip)"' in text
+    assert "image-rendering: pixelated" in svg.svg(
+        Plot("m", "", "x", "y", [], {}, heatmap=Heatmap([0.0, 1.0], [0.0, 1.0], [[1.0]], "n"))
+    )
+    (pdf,) = mpl.render(spec, tmp_path / "drop")
+    assert pdf.stat().st_size > 1000
+    again = read(spec.to_json())
+    assert isinstance(again, Plot) and again.heatmap is not None and len(again.heatmap.outline) == 2
+
+
 def test_a_figure_stacks_its_panels_and_labels_a_shared_axis_once(tmp_path: Path) -> None:
     upper = Plot(
         name="a", title="", x_label="Time (s)", y_label="In (V)", x=[0.0, 1e-9, 2e-9], series={"a": [0.0, 1.0, 1.0]}
