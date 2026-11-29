@@ -222,8 +222,8 @@ def _panel(
         ax.set_aspect("equal", adjustable="box")
     if edge:
         ax.set_xlabel(x.label)
-    ax.set_ylabel(y.label)
-    ax.set_title(plot.title)
+    ax.set_ylabel("\n".join(axes.wrapped(y.label, upright=True)))
+    ax.set_title("\n".join(axes.wrapped(plot.title)))
     if axes.legend_entries(plot):
         corner = axes.legend_corner(plot, x, y)
         ax.legend(title=plot.legend_title, loc=corner.name.lower().replace("_", " "))
@@ -259,7 +259,7 @@ def draw(spec: Plot | Figure, scheme: Scheme = Scheme.LIGHT) -> Drawn:
             if spec.share_y and index % columns:
                 ax.set_ylabel("")
         if spec.title:
-            fig.suptitle(spec.title)
+            fig.suptitle("\n".join(axes.wrapped(spec.title)))
         return fig
 
 

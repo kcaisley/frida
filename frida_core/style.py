@@ -53,13 +53,19 @@ def register_fonts(folder: Path) -> None:
         font_manager.fontManager.addfont(str(path))
 
 
-def _modern() -> bool:
-    """Whether matplotlib knows a Latin Modern or Computer Modern serif (its math then Computer
-    Modern's, else STIX's beside a Times)."""
+def known_faces() -> list[str]:
+    """The serif faces matplotlib knows here, in order: the first sets the text, each later one a
+    glyph the ones before it lack (a symbol a text face has not)."""
     from matplotlib import font_manager
 
     known = {font.name for font in font_manager.fontManager.ttflist}
-    return any(face in known for face in serif_faces()[:3])
+    return [face for face in serif_faces() if face in known]
+
+
+def _modern() -> bool:
+    """Whether matplotlib knows a Latin Modern or Computer Modern serif (its math then Computer
+    Modern's, else STIX's beside a Times)."""
+    return any(face in known_faces() for face in serif_faces()[:3])
 
 
 def rc(scheme: Scheme = Scheme.LIGHT) -> dict[str, Any]:
@@ -77,8 +83,7 @@ def rc(scheme: Scheme = Scheme.LIGHT) -> dict[str, Any]:
         "savefig.bbox": "tight",
         "savefig.pad_inches": 0.05,
         "savefig.dpi": 600,
-        "font.family": "serif",
-        "font.serif": list(serif_faces()),
+        "font.family": known_faces() or ["serif"],
         "mathtext.fontset": "cm" if _modern() else "stix",
         "text.usetex": False,
         "font.size": size,

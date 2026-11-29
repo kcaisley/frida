@@ -11,6 +11,7 @@ step (``ticker.AutoMinorLocator``).
 from __future__ import annotations
 
 import math
+import textwrap
 from collections.abc import Iterable, Sequence
 from dataclasses import dataclass
 from enum import Enum, auto
@@ -120,6 +121,13 @@ class Axis:
     def of(self, value: float | None) -> float:
         """A spec's value on this axis, in its prefixed unit (NaN for none)."""
         return math.nan if value is None else value * self.factor
+
+
+def wrapped(text: str, upright: bool = False) -> list[str]:
+    """A title's or a label's lines, broken at spaces to what a figure holds at the text's size (56
+    characters across a column's width; 36 up its height, a y label's): the same on a page and in
+    print; none for no text."""
+    return textwrap.wrap(text, 36 if upright else 56)
 
 
 def nice(rough: float) -> float:

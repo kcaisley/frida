@@ -169,10 +169,13 @@ def _frame(box: _Box, *, x_labels: bool, y_labels: bool, top: Axis | None) -> st
                 f'<text x="{_number(left - 8)}" y="{_number(box.py(tick) + 5)}" text-anchor="end">{_label(label)}</text>'
             )
         width = max((len(label.replace("^{", "").replace("}", "")) for label in box.y.labels), default=1) * 7.6
-        out.append(
-            f'<text transform="translate({_number(left - 18 - width)} {_number((top_y + bottom) / 2)}) rotate(-90)" '
-            f'text-anchor="middle">{escape(box.y.label)}</text>'
-        )
+        lines = axes.wrapped(box.y.label, upright=True)
+        for index, line in enumerate(lines):
+            across = left - 18 - width - 17 * (len(lines) - 1 - index)
+            out.append(
+                f'<text transform="translate({_number(across)} {_number((top_y + bottom) / 2)}) rotate(-90)" '
+                f'text-anchor="middle">{escape(line)}</text>'
+            )
     if top is not None:
         for tick, label in zip(top.ticks, top.labels, strict=True):
             at = left + top.at(tick) * (right - left)
@@ -456,10 +459,11 @@ def _panel(plot: Plot, box: _Box, name: str, *, x_labels: bool = True, y_labels:
                 f"{escape(marker.label)}</text>"
             )
     out.append(_frame(box, x_labels=x_labels, y_labels=y_labels, top=top))
-    if plot.title:
-        over = box.top - (46 if top is not None else 8)
+    lines = axes.wrapped(plot.title)
+    for index, line in enumerate(lines):
+        over = box.top - (46 if top is not None else 8) - 18 * (len(lines) - 1 - index)
         out.append(
-            f'<text class="title" x="{_number((box.left + box.right) / 2)}" y="{_number(over)}">{escape(plot.title)}</text>'
+            f'<text class="title" x="{_number((box.left + box.right) / 2)}" y="{_number(over)}">{escape(line)}</text>'
         )
     if legend and plot.legend_title:
         out.append(
@@ -517,8 +521,9 @@ def _margins(
     for its title and second axis, right for its colour bar, bottom for the x ticks' labels and
     the x label."""
     widest = max((len(label.replace("^{", "").replace("}", "")) for label in y.labels), default=1)
-    left = (34 + widest * 7.6) if y_labels else 14
-    top = 12 + (22 if plot.title else 0) + (40 if plot.x2 is not None else 0)
+    left = (34 + widest * 7.6 + 17 * (len(axes.wrapped(y.label, upright=True)) - 1)) if y_labels else 14
+    lines = len(axes.wrapped(plot.title))
+    top = 12 + (4 + 18 * lines if lines else 0) + (40 if plot.x2 is not None else 0)
     barred = plot.heatmap is not None or any(points.values is not None for points in plot.points)
     right = 16.0
     if barred:
@@ -565,7 +570,7 @@ def svg(spec: Plot | Figure, *, standalone: bool = True, ident: str | None = Non
         rows = math.ceil(len(spec.panels) / columns)
         shared_x = axes.shared_x_axis(spec.panels) if spec.share_x else None
         shared_y = axes.shared_y_axis(spec.panels) if spec.share_y else None
-        head = 26.0 if spec.title else 0.0
+        head = 8.0 + 18.0 * len(axes.wrapped(spec.title)) if spec.title else 0.0
         parts, tops = [], [head]
         resolved = [(shared_x or axes.x_axis(panel), shared_y or axes.y_axis(panel)) for panel in spec.panels]
         # every panel of a row as high as the row's tallest, every panel of a column as wide
@@ -602,8 +607,9 @@ def svg(spec: Plot | Figure, *, standalone: bool = True, ident: str | None = Non
                 )
             tops.append(tops[-1] + top + frame + bottom)
         height = tops[-1]
-        heading = (
-            f'<text class="title" x="{_number(width / 2)}" y="18">{escape(spec.title)}</text>' if spec.title else ""
+        heading = "".join(
+            f'<text class="title" x="{_number(width / 2)}" y="{18 + 18 * index}">{escape(line)}</text>'
+            for index, line in enumerate(axes.wrapped(spec.title))
         )
         body, title = heading + "".join(parts), spec.title or spec.name
     style = f"<style>{palette.css()}\n{css()}.plot text {{ font-family: serif; }}</style>" if standalone else ""

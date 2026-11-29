@@ -108,6 +108,11 @@ def line(hue: Hue, scheme: Scheme) -> str:
     return fill(hue, scheme)
 
 
+def printed(hue: Hue) -> str:
+    """A hue's shade for a curve in print (a light page's)."""
+    return line(hue, Scheme.LIGHT)
+
+
 def series_hues() -> tuple[Hue, ...]:
     """The hues curves and bars take, in order (a ninth series takes the first again)."""
     return (Hue.BLUE, Hue.RED, Hue.GREEN, Hue.ORANGE, Hue.PURPLE, Hue.BROWN, Hue.YELLOW, Hue.DARK)
