@@ -1,16 +1,19 @@
-"""Build the thesis from its Markdown chapters with pandoc: a web edition (one HTML page, Plotly
-figures and MathJax) and a PDF (LuaLaTeX, the ubonn-thesis package), into docs/thesis/_build.
+"""Build the thesis from its Markdown chapters with pandoc: a web edition (one plain HTML page: no
+script, its plots SVG, its equations MathML, the browser's own fonts and its light or dark scheme)
+and a PDF (LuaLaTeX, the ubonn-thesis package), into docs/thesis/_build.
 
     uv run python docs/thesis/build.py              # figures, HTML and PDF
     uv run python docs/thesis/build.py html         # the web edition only
-    uv run python docs/thesis/build.py html --embed # with the fonts inside the page, to share it
+    uv run python docs/thesis/build.py html --embed # with the images inside the page, to share it
 
 The chapters (CHAPTERS, in order) are pandoc Markdown with pandoc-crossref's labels ({#fig:x},
 @eq:x, ...): the thesis.lua filter turns the thesis's own figure kinds into figures, pandoc-crossref
 numbers sections, figures, tables and equations (thesis.yaml configures it), and citeproc the
 citations. pandoc and pandoc-crossref are the versions pinned in pyproject.toml, fetched on first
-use by tools/check.py. figures.py draws each plot for both editions first, and each Inkscape
-drawing in drawings/ goes into the page as SVG and into the PDF through rsvg-convert (or Inkscape).
+use by tools/check.py. figures.py draws each plot for both editions first (an SVG and a PDF, from
+one description in the core's notation; ``FRIDA_DATA`` names the checkout whose run records it
+reads), and each Inkscape drawing in drawings/ goes into the page as SVG and into the PDF through
+rsvg-convert (or Inkscape).
 """
 
 from __future__ import annotations
@@ -192,14 +195,16 @@ def hidden_layers_dropped(svg: str) -> str:
 
 
 def inline_svg(name: str) -> str:
-    """A drawing's SVG for inline use in the page: Inkscape's editor state dropped, its ids
-    prefixed so that drawings on one page cannot collide, and its size left to the page."""
+    """A drawing's SVG for inline use in the page: Inkscape's editor state dropped, its text left
+    to the page's font (the face a drawing names is not the reader's), its ids prefixed so that
+    drawings on one page cannot collide, and its size left to the page."""
     source = HERE / "drawings" / f"{name}.svg"
     svg = (source if source.exists() else figures.OUT / f"{name}.svg").read_text()
     svg = re.sub(r"<\?xml[^>]*\?>|<!--.*?-->", "", svg, flags=re.DOTALL)
     svg = re.sub(
         r"<sodipodi:namedview\b.*?(/>|</sodipodi:namedview>)|<metadata\b.*?</metadata>", "", svg, flags=re.DOTALL
     )
+    svg = re.sub(r"(?:-inkscape-font-specification|font-family):[^;\"}<]*;?", "", svg)
     svg = hidden_layers_dropped(svg)
     svg = re.sub(r'\bid="([^"]+)"', rf'id="{name}-\1"', svg)
     svg = re.sub(r"url\(#([^)]+)\)", rf"url(#{name}-\1)", svg)
@@ -248,15 +253,25 @@ def web_image(path: Path, embed: bool) -> str:
     return f"data:image/{kind};base64," + base64.b64encode(data).decode()
 
 
+def plot_css() -> str:
+    """The plots' colours and rules, which the page states once for all of them (thesis.lua puts
+    each plot's SVG into it without its own): the core's palette as CSS properties that follow the
+    page's light or dark scheme, and its SVG renderer's rules."""
+    from frida_core import palette, svg
+
+    return f"{palette.css()}\n{svg.css()}"
+
+
 def html(embed: bool) -> Path:
     out = BUILD / "thesis.html"
     pandoc(
         "--to=html5",
         "--template=template.html",
-        "--math-method=mathjax",
+        "--math-method=mathml",  # equations the browser sets itself: no script
         "--metadata=numberSections:true",  # pandoc-crossref numbers the headings in HTML
         "--toc",
         "--section-divs",
+        f"--variable=plot-css={plot_css()}",
         f"--output={out}",
     )
     page = re.sub(
@@ -271,21 +286,14 @@ def html(embed: bool) -> Path:
         page,
     )
     out.write_text(page)
-    if embed:
-        page = out.read_text()
-        page = re.sub(
-            r'url\("fonts/(LM-[\w-]+\.woff2)"\)',
-            lambda m: (
-                "url(data:font/woff2;base64,"
-                + base64.b64encode((HERE / "fonts" / m.group(1)).read_bytes()).decode()
-                + ")"
-            ),
-            page,
-        )
-        out.write_text(page)
-    else:
-        shutil.copytree(HERE / "fonts", BUILD / "fonts", dirs_exist_ok=True)
     return out
+
+
+def submodule(name: str) -> Path:
+    """A submodule under libs/ (the thesis class): this checkout's where it is checked out, else
+    the data checkout's (``figures.data_root``: a worktree's main checkout)."""
+    own = ROOT / "libs" / name
+    return own if own.is_dir() and any(own.iterdir()) else figures.data_root() / "libs" / name
 
 
 def pdf() -> Path:
@@ -307,7 +315,7 @@ def pdf() -> Path:
     if template_line not in text:
         raise SystemExit("build: pandoc's LaTeX template changed; unicode-math is not where expected")
     tex.write_text(text.replace(template_line, "\\usepackage{fontspec} % unicode-math: ubonn-thesis loads it"))
-    env = tex_env(HERE, ROOT / "libs" / "ubonn-thesis")
+    env = tex_env(HERE, submodule("ubonn-thesis"))
     for _ in range(2):  # the second pass resolves the references
         subprocess.run(
             ["lualatex", "-interaction=nonstopmode", "-halt-on-error", tex.name],
@@ -321,18 +329,20 @@ def pdf() -> Path:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("targets", nargs="*", choices=["html", "pdf"], default=["html", "pdf"])
-    parser.add_argument("--embed", action="store_true", help="the fonts inside the HTML page")
+    # no default list here: argparse checks a "*" positional's default against the choices as one value
+    parser.add_argument("targets", nargs="*", choices=["html", "pdf"], help="the editions to build (both)")
+    parser.add_argument("--embed", action="store_true", help="the images inside the HTML page")
     args = parser.parse_args()
+    targets = args.targets or ["html", "pdf"]
     BUILD.mkdir(exist_ok=True)
     figures.main()
     layout_renders()
     stackup_renders()
     drawing_pdfs()
     tikz_drawings()
-    if "html" in args.targets:
+    if "html" in targets:
         print(html(args.embed))
-    if "pdf" in args.targets:
+    if "pdf" in targets:
         print(pdf())
 
 

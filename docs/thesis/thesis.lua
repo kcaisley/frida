@@ -2,7 +2,7 @@
 figures, tables and equations and resolves references to them, as thesis.yaml configures it).
 This filter turns the thesis's own figure kinds into pandoc figures for pandoc-crossref to number:
 
-  ::: {#fig:name plot="file"}          figures/<file>.json drawn by Plotly in HTML,
+  ::: {#fig:name plot="file"}          figures/<file>.svg inside the page in HTML (no script),
   Caption text.                        figures/<file>.pdf in LaTeX; the div's text is the caption
   :::
   ::: {#fig:name image="a b" cols="2"} drawings/<name>.svg (Inkscape) inline in HTML, their PDFs
@@ -203,6 +203,15 @@ local function latex_text(text)
   return (text:gsub("[\\%%&#_{}%$^~]", escapes))
 end
 
+-- a plot's SVG (figures.py, frida_core.svg) as the page holds it: without an XML declaration and
+-- without its own style, since the page carries the palette and the plots' rules once (build.py)
+local function plot_svg(name)
+  local svg = read("figures/" .. name .. ".svg")
+  svg = svg:gsub("^%s*<%?xml.-%?>%s*", "")
+  svg = svg:gsub("<style>.-</style>", "", 1)
+  return svg
+end
+
 -- a figure div's body: what the figure shows, in the output's own terms
 local function body(div)
   local attrs = div.attributes
@@ -220,15 +229,10 @@ local function body(div)
   end
   local name = attrs.plot
   if latex then
-    return pandoc.RawBlock("latex", "\\includegraphics[width=\\linewidth]{figures/" .. name .. ".pdf}")
+    -- at its own size (a column's, its text the core's 8 pt), narrowed only to fit the line
+    return pandoc.RawBlock("latex", "\\adjustbox{max width=\\linewidth}{\\includegraphics{figures/" .. name .. ".pdf}}")
   end
-  local spec = read("figures/" .. name .. ".json"):gsub("</", "<\\/")
-  return pandoc.RawBlock(
-    "html",
-    '<div class="plot" id="plot-' .. name .. '"></div>\n'
-      .. '<script type="application/json" class="plotly-spec" data-target="plot-' .. name .. '">' .. spec .. "</script>\n"
-      .. '<p class="picked" id="picked-' .. name .. '" hidden></p>'
-  )
+  return pandoc.RawBlock("html", plot_svg(name))
 end
 
 -- a display equation followed by {#eq:name}, anywhere in a paragraph: its label noted
