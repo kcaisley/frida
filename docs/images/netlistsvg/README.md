@@ -31,11 +31,13 @@ The preamp uses its analog path, which normalizes MOS devices and renders with `
 
 The handwritten `preamp_test.tex` and `preamp_pmos.tex` figures remain separate Circuitikz sources, built by the documentation makefile.
 
-Regenerate the skins from the bundled font and symbol geometry.
+Regenerate the skins from the symbol geometry.
 
 ```bash
 python3 docs/images/netlistsvg/generate_circuitikz_skins.py
 ```
+
+The skins set text in `serif` and hold no font, as the plots do: an SVG takes the reader's serif. `render.py` converts each SVG to PDF with `FONTCONFIG_FILE` set to `fonts.conf`, which names that serif as Latin Modern Roman from [`docs/thesis/fonts`](../../thesis/fonts), the documents' face.
 
 Requires Yosys, Node/npm, netlistsvg 1.0.2 through npx, `rsvg-convert`, and `pdftocairo`; DAQ also requires the Basil submodule.
 

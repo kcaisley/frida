@@ -10,17 +10,19 @@ follow Circuitikz's American logic-port geometry. Digital cell names and pins
 follow OpenROAD's openroad_skin.svg
 (https://github.com/The-OpenROAD-Project/OpenROAD/blob/master/src/web/src/openroad_skin.svg).
 This file does not require OpenROAD or TeX to regenerate the standalone skins.
+
+The text is the plots': the reader's serif (``font: 10px serif``, no font file and no web font in
+the SVG). Where an SVG becomes a PDF, ``fonts.conf`` beside this file names that serif: Latin
+Modern Roman, the document's.
 """
 
 from __future__ import annotations
 
-import base64
 from html import escape
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 S = "https://github.com/nturley/netlistsvg"
-FONT_PATH = HERE / "latin_modern_mono_subset.woff"
 
 
 def num(value: float) -> str:
@@ -28,7 +30,6 @@ def num(value: float) -> str:
 
 
 def svg_header(*, analog: bool) -> list[str]:
-    font_data = base64.b64encode(FONT_PATH.read_bytes()).decode("ascii")
     properties = (
         '<s:properties constants="false" splitsAndJoins="false" genericsLaterals="true">'
         if analog
@@ -46,7 +47,7 @@ def svg_header(*, analog: bool) -> list[str]:
     return [
         (
             f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:s="{S}" '
-            f'width="{560 if analog else 900}" height="{350 if analog else 820}">'
+            f'width="{760 if analog else 900}" height="{350 if analog else 820}">'
         ),
         "<!-- Experimental Circuitikz-style netlistsvg skin for FRIDA. -->",
         properties,
@@ -54,12 +55,8 @@ def svg_header(*, analog: bool) -> list[str]:
         '  <s:low_priority_alias val="$dff"/>',
         "</s:properties>",
         "<style>",
-        (
-            '@font-face { font-family: "FRIDA Latin Modern Mono"; '
-            f'src: url("data:font/woff;base64,{font_data}") format("woff"); }}'
-        ),
         "svg { stroke: #000; fill: none; stroke-width: 1.1; stroke-linecap: square; stroke-linejoin: miter; }",
-        'text { fill: #000; stroke: none; font: 10px "FRIDA Latin Modern Mono", "Latin Modern Mono", monospace; }',
+        "text { fill: #000; stroke: none; font: 10px serif; }",
         ".nodelabel { text-anchor: middle; }",
         ".inputPortLabel { text-anchor: end; }",
         ".gatebubble { fill: white; }",
@@ -538,33 +535,33 @@ def analog_skin() -> str:
     lines += moscap("p", 670, 185)
     lines += template(
         "vcc",
-        32,
         16,
+        10,
         ["vcc", "vdd"],
-        ['<path d="M4,0 H28 M16,0 V16" class="symbol $cell_id"/>'],
-        [("A", 16, 16, "bottom")],
+        ['<path d="M2,0 H14 M8,0 V10" class="symbol $cell_id"/>'],
+        [("A", 8, 10, "bottom")],
         x=20,
         y=185,
         label=False,
     )
     lines += template(
         "vee",
-        32,
         16,
+        10,
         ["vee", "vss"],
-        ['<path d="M16,0 V16 M4,16 H28" class="symbol $cell_id"/>'],
-        [("A", 16, 0, "top")],
+        ['<path d="M8,0 V10 M2,10 H14" class="symbol $cell_id"/>'],
+        [("A", 8, 0, "top")],
         x=90,
         y=185,
         label=False,
     )
     lines += template(
         "gnd",
-        32,
         16,
+        10,
         ["gnd", "ground"],
-        ['<path d="M16,0 V8 M4,8 H28 M8,12 H24 M12,16 H20" class="symbol $cell_id"/>'],
-        [("A", 16, 0, "top")],
+        ['<path d="M8,0 V4 M2,4 H14 M4.5,7 H11.5 M6.5,10 H9.5" class="symbol $cell_id"/>'],
+        [("A", 8, 0, "top")],
         x=160,
         y=185,
         label=False,
