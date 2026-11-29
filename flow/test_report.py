@@ -5,10 +5,14 @@ and Markdown beside it."""
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
+
+import pytest
 
 from flow import report, steps
 from flow.steps import Step
+from flow.web import server
 from flow.web.test_story import NETLIST, _mark
 from frida_core.plot import Plot
 from frida_core.report import Status
@@ -119,3 +123,25 @@ def test_the_report_step_writes_a_page_and_markdown(tmp_path: Path) -> None:
             tmp_path, json.loads((tmp_path / "instance.json").read_text()), tmp_path / "report", root=tmp_path
         ).steps
     }
+
+
+def test_the_viewer_serves_an_instances_report(tmp_path: Path, monkeypatch) -> None:
+    """The server's report of an instance: written on its first request, kept until a step runs
+    again, and of nothing that is not an instance under ``build/``."""
+    monkeypatch.setattr(server, "BUILD_DIR", tmp_path / "build")
+    folder = tmp_path / "build/toy/one/20260101_000000/nokit/one"
+    folder.mkdir(parents=True)
+    an_instance(folder)
+    body = server.report_body("build/toy/one/20260101_000000/nokit/one")
+    assert b"<h1>toy one</h1>" in body and b"<script" not in body
+    page = folder / "report/report.html"
+    written = page.stat().st_mtime_ns
+    assert server.report_body("build/toy/one/20260101_000000/nokit/one") == body and page.stat().st_mtime_ns == written
+    later = page.stat().st_mtime + 60
+    os.utime(folder / "drc/step.json", (later, later))  # DRC ran again
+    server.report_body("build/toy/one/20260101_000000/nokit/one")
+    assert page.stat().st_mtime_ns != written
+    (tmp_path / "instance.json").write_text("{}")
+    for path in ("build/toy/one", "build/../", "build/toy/one/20260101_000000/nokit/one/report"):
+        with pytest.raises(ValueError):
+            server.report_body(path)

@@ -2,8 +2,9 @@
 ``/api/wave?path=<measurement>&record=<n>`` with one record of a cached measurement's waveforms
 (read from its HDF5 file, under ``build/``), ``/api/figure?path=<svg>`` with an instance's
 figure (an SVG under a block's run, ``build/<block>/``, drawn by its analysis plots), ``/api/gds?path=<gds>``
-with a layout's GDS (under ``build/``) as a download and ``/api/log?path=<log>`` with a step's log (a
-``.log`` under ``build/``, its last ``MAX_LOG`` bytes) as text. A block's tables are files under
+with a layout's GDS (under ``build/``) as a download, ``/api/log?path=<log>`` with a step's log (a
+``.log`` under ``build/``, its last ``MAX_LOG`` bytes) as text and ``/api/report?path=<instance>`` with an
+instance's report (``flow.report``: one page, no script; written where a step ran since). A block's tables are files under
 ``/data/sweep/``: its runs' own (``<block>/runs/<run>/<stamp>.json``) and its newest records'
 (``<block>.json``), which ``flow.sweep.runner.table`` writes. The layout compiler (``compile.html``) has
 ``/api/compile/...`` (``flow/web/jobs.py``) and its jobs' files under ``/data/compile/``.
@@ -53,6 +54,22 @@ def log_body(path: str) -> bytes:
         return file.read()
 
 
+def report_body(path: str) -> bytes:
+    """An instance's report page (``flow.report``): only of an instance under ``build/`` (a folder
+    with its record, ``instance.json``); written where it is absent or a step ran since."""
+    folder = (BUILD_DIR.parent / path).resolve()
+    record = folder / "instance.json"
+    if not folder.is_relative_to(BUILD_DIR.resolve()) or not record.is_file():
+        raise ValueError(f"not an instance: {path}")
+    page = folder / "report" / "report.html"
+    newest = max(entry.stat().st_mtime for entry in (record, *folder.glob("*/step.json")))
+    if not page.is_file() or page.stat().st_mtime < newest:
+        from flow import report
+
+        report.write(folder, root=BUILD_DIR.parent)
+    return page.read_bytes()
+
+
 def gds_path(path: str) -> Path:
     """A layout's GDS: only a ``.gds`` under ``build/``."""
     gds = (BUILD_DIR.parent / path).resolve()
@@ -63,14 +80,15 @@ def gds_path(path: str) -> Path:
 
 class Handler(SimpleHTTPRequestHandler):
     """Static files from ``flow/web/static``, the exported data under ``/data/``, waveforms
-    under ``/api/wave``, steps' logs under ``/api/log``, the layout compiler under ``/api/compile/``."""
+    under ``/api/wave``, steps' logs under ``/api/log``, instances' reports under ``/api/report``, the
+    layout compiler under ``/api/compile/``."""
 
     def do_GET(self) -> None:
         url = urlsplit(self.path)
         if url.path.startswith("/api/compile/"):
             self.compile_api("GET", url.path.removeprefix("/api/compile/"))
             return
-        if url.path not in ("/api/wave", "/api/figure", "/api/gds", "/api/log"):
+        if url.path not in ("/api/wave", "/api/figure", "/api/gds", "/api/log", "/api/report"):
             super().do_GET()
             return
         query = parse_qs(url.query)
@@ -78,6 +96,8 @@ class Handler(SimpleHTTPRequestHandler):
         try:
             if url.path == "/api/log":
                 body, kind = log_body(query["path"][0]), "text/plain; charset=utf-8"
+            elif url.path == "/api/report":
+                body, kind = report_body(query["path"][0]), "text/html; charset=utf-8"
             elif url.path == "/api/figure":
                 body, kind = figure_body(query["path"][0]), "image/svg+xml"
             elif url.path == "/api/gds":
