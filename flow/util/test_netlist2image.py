@@ -87,6 +87,22 @@ def test_a_label_is_given_the_room_its_widest_face_takes() -> None:
 
 
 # A CML latch: the input and hold pairs both on the clock pair's drains, side by side.
+def test_a_schematic_names_its_devices_and_nets_for_a_page_to_pick(tmp_path: Path) -> None:
+    """Each device's symbol and each net's wires are a group named by its key (a device by its
+    name, a net by ``frida_core.code.net_key``, whatever their case), which a page's netlist picks
+    (``frida_core.pick``); a device's whole cell takes the pointer."""
+    netlist = tmp_path / "sa.sp"
+    netlist.write_text(NETLIST)
+    svg = tmp_path / "sa.svg"
+    render(netlist, svg)
+    ns = "{http://www.w3.org/2000/svg}"
+    parts = {g.get("data-key"): g for g in ET.parse(svg).getroot().findall(f"{ns}g") if g.get("data-key")}
+    assert {"mdiff_p", "mdiff_n", "net:tail", "net:vdd", "net:vss", "net:outp"} <= set(parts)
+    assert parts["mdiff_p"].get("class") == "sch sch-mdiff_p" and parts["net:tail"].get("class") == "sch sch-net-tail"
+    assert parts["mdiff_p"].find(f"{ns}rect").get("pointer-events") == "all"
+    assert parts["net:tail"].findall(f"{ns}path")  # the net's trunk and drops
+
+
 CML_LATCH = """
 .subckt latch inp inn clkp clkn outp outn vbn vbp vdd vss
 Mtail tail vbn vss vss nmos
@@ -161,8 +177,11 @@ def test_cml_xor_breaks_a_wire_where_the_other_output_crosses(tmp_path: Path) ->
     _junctions_apart(svg)
     # the outputs must cross (loads above and branches below in interleaved order): each crossing
     # a break in the wire, a move within its path, so it does not read as a second junction
-    # wires are the drawing's own paths; the symbols' sit in groups of their own
-    wires = [e.get("d") for e in ET.parse(svg).getroot().findall("{http://www.w3.org/2000/svg}path")]
+    # wires are the paths of the nets' parts (each net a group named by its key); the symbols' sit
+    # in groups of their own
+    ns = "{http://www.w3.org/2000/svg}"
+    nets = [g for g in ET.parse(svg).getroot().findall(f"{ns}g") if (g.get("data-key") or "").startswith("net:")]
+    wires = [e.get("d") for g in nets for e in g.findall(f"{ns}path")]
     broken = [d for d in wires if " M" in d]
     assert len(broken) >= 2
 

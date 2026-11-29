@@ -34,7 +34,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from flow.util.mos_models import polarity
-from frida_core import palette
+from frida_core import code, palette, pick
 
 SUPPLY = {"vdd": "vdd", "vss": "vss"}
 SKIN = Path(__file__).resolve().parents[2] / "docs/images/netlistsvg/circuitikz_analog.svg"
@@ -874,28 +874,44 @@ def render(netlist: Path, out: Path, const_path=None, skin_path: Path = SKIN) ->
         ys, height = place_rows(chans)
         _, plan, tracks, chans = route(ys)
 
+    def part(key: str, pieces: list[str]) -> list[str]:
+        """Pieces of the drawing under the name a page's netlist picks them by (``frida_core.pick``,
+        the key kept beside it): a device by its name, a net's wires, flags and supply symbols by
+        its net's."""
+        return [f'<g class="sch sch-{pick.name(key)}" data-key="{key}">' + "".join(pieces) + "</g>"]
+
     svg: list[str] = []  # the stages side by side, no outline around each
     for n, d in devs.items():
         px, r = pos[n]
         crowded = slot[n] == 0 and any(slot[m] == 1 and row[m] == r and stage[m] == stage[n] for m in devs)
-        svg += symbol(skin, d, px, ys[r], n in mirrored, n, raised=crowded)  # clear of the mirrored neighbour's name
+        # the device: its symbol and name, and its cell's whole area under the pointer
+        area = f'<rect x="{px:g}" y="{ys[r]:g}" width="{DEV_W}" height="{DEV_H}" fill="none" stroke="none" pointer-events="all"/>'
+        svg += part(
+            code.device_key(n),
+            [
+                area,
+                *symbol(skin, d, px, ys[r], n in mirrored, n, raised=crowded),
+            ],  # clear of the mirrored neighbour's name
+        )
         for pin, (x, y) in pins(skin, d, px, ys[r], n in mirrored).items():
             net = d[pin.lower()]
             if net in SUPPLY and pin != "G":
-                svg += supply(skin, net, x, y)
+                svg += part(code.net_key(net), supply(skin, net, x, y))
             elif (net in beside or net in as_label) and not upright(d):
                 # a pass device's or a capacitor's gate: a stub out of it (down from a pass NMOS's,
                 # else up), its flag or label to the left
                 end = y + (14 if "pass" in d and d["pol"] == "n" else -14)
-                svg += [f'<path d="M{x},{y} V{end}"/>']
-                svg += flag(skin, net, x, end, "left") if net in beside else label(net, x, end, "left")
+                stub = [f'<path d="M{x},{y} V{end}"/>']
+                stub += flag(skin, net, x, end, "left") if net in beside else label(net, x, end, "left")
+                svg += part(code.net_key(net), stub)
             elif net in beside or net in as_label:
                 side = "right" if n in mirrored else "left"
                 if net in beside:
-                    svg += [f'<path d="M{x},{y} H{x + (20 if side == "right" else -20)}"/>']
-                    svg += flag(skin, net, x + (20 if side == "right" else -20), y, side)
+                    stub = [f'<path d="M{x},{y} H{x + (20 if side == "right" else -20)}"/>']
+                    stub += flag(skin, net, x + (20 if side == "right" else -20), y, side)
+                    svg += part(code.net_key(net), stub)
                 else:
-                    svg += label(net, x, y, side)
+                    svg += part(code.net_key(net), label(net, x, y, side))
 
     def outward(ps) -> str | None:
         """The side a port's flag points to where the port reaches only pass devices' drains and
@@ -929,25 +945,26 @@ def render(netlist: Path, out: Path, const_path=None, skin_path: Path = SKIN) ->
 
     for net, (ch, ps, xs) in plan.items():
         ty, a, b = spans[net]
-        svg.append(f'<path d="M{a},{ty} H{b}"/>')
+        wire = [f'<path d="M{a},{ty} H{b}"/>']  # the net's trunk, flag, drops and junctions: one part
         flagged = net in ports and net not in SUPPLY
         if flagged:
-            svg += flag(skin, net, a, ty, "left") if outward(ps) == "left" else flag(skin, net, b, ty, "right")
+            wire += flag(skin, net, a, ty, "left") if outward(ps) == "left" else flag(skin, net, b, ty, "right")
         drops = defaultdict(set)  # x on the trunk -> the sides (above/below) wires drop from
         for (_n, pin, x, y, r), sx in zip(ps, xs, strict=True):
             if pin == "G":
-                svg.append(f'<path d="M{x},{y} H{sx}{down(net, sx, y, ty)}"/>')
+                wire.append(f'<path d="M{x},{y} H{sx}{down(net, sx, y, ty)}"/>')
             elif sx != x:  # jog: out of the pin, across, then to the trunk
                 yy = y + (10 if y > ys[r] + DEV_H / 2 else -10)
-                svg.append(f'<path d="M{x},{y} V{yy} H{sx}{down(net, sx, yy, ty)}"/>')
+                wire.append(f'<path d="M{x},{y} V{yy} H{sx}{down(net, sx, yy, ty)}"/>')
             else:
-                svg.append(f'<path d="M{x},{y}{down(net, x, y, ty)}"/>')
+                wire.append(f'<path d="M{x},{y}{down(net, x, y, ty)}"/>')
             drops[sx].add("above" if y < ty else "below")
         # a junction dot only where three or more wires meet; a trunk end with one drop is a corner
         for sx, sides in drops.items():
             wires = len(sides) + (sx > a) + (sx < b) + (flagged and sx in (a, b))
             if wires >= 3:
-                svg.append(f'<circle cx="{sx}" cy="{ty}" r="2.5" fill="#000"/>')
+                wire.append(f'<circle cx="{sx}" cy="{ty}" r="2.5" fill="#000"/>')
+        svg += part(code.net_key(net), wire)
     out.write_text(
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">'
         f'{skin.style}<rect width="100%" height="100%" fill="white" stroke="none"/>' + "".join(svg) + "</svg>"
