@@ -21,7 +21,7 @@ from html import escape
 from pathlib import Path
 from typing import Any
 
-from frida_core import palette
+from frida_core import palette, pick
 from frida_core.palette import LayerGroup
 
 Ring = list[tuple[float, float]]
@@ -41,11 +41,18 @@ class Label:
 @dataclass
 class Mark:
     """A check's finding on the layout (a DRC rule's violation, an LVS mismatch): its outline, its
-    rule and what became of it ("waived")."""
+    rule and what became of it ("waived"). ``keys`` are what a table's rows name it by
+    (``Table.link``: a row under the pointer lights the marks of its key, and a mark its rows);
+    its rule alone where none are given, several where one mark stands for several findings."""
 
     rule: str
     points: Ring
     note: str = ""
+    keys: tuple[str, ...] = ()
+
+    def names(self) -> tuple[str, ...]:
+        """Its keys as class names (``pick-<name>`` on a table's row, ``mark-<name>`` on the mark)."""
+        return tuple(dict.fromkeys(pick.name(key) for key in (self.keys or (self.rule,)) if key))
 
 
 @dataclass
@@ -196,6 +203,10 @@ def css(keys: Sequence[str]) -> str:
         ".layout.faded .ly { opacity: .35; }",
         ".layout .mark path { fill: var(--s2); fill-opacity: .15; stroke: var(--s2); stroke-width: 1.5; vector-effect: non-scaling-stroke; }",
         ".layout .mark text { fill: var(--s2); font-size: 12px; }",
+        # a mark under the pointer, or picked by its table's row (``links``): ringed, its outline heavier
+        ".layout .mark { transition: opacity .15s; }",
+        ".layout .mark .halo { fill: none; stroke: var(--s2); stroke-width: 2.5; visibility: hidden; vector-effect: non-scaling-stroke; }",
+        ".layout .mark:hover .halo { visibility: visible; } .layout .mark:hover path { stroke-width: 3; fill-opacity: .4; }",
         # a solid's face: its layer's colour mixed toward the page as the top view's half-clear fill is, then shaded
         (
             ".layout .solid path { fill: color-mix(in srgb, color-mix(in srgb, var(--c) 55%, Canvas) var(--l), black); "
@@ -222,6 +233,18 @@ def css(keys: Sequence[str]) -> str:
         )
         rules.append(f"svg:has(.ly-{name}:hover) .named-{name} {{ visibility: visible; }}")
     return "\n".join(rules)
+
+
+def links(marks: Sequence[Mark]) -> str:
+    """The rules that tie a table's rows to a drawing's marks inside one row of a report
+    (``frida_core.pick``; no script): while a row of the table is under the pointer or holds the
+    focus, the marks of its key are ringed and the others fade; a mark under the pointer tints
+    its rows."""
+    return pick.rules(
+        (name for mark in marks for name in mark.names()),
+        "mark",
+        " .halo { visibility: visible; }\n path { stroke-width: 3; fill-opacity: .4; }",
+    )
 
 
 def _style(keys: Sequence[str], standalone: bool) -> str:
@@ -294,13 +317,20 @@ def top(
     for mark in marks:
         ring = [at(x, y) for x, y in mark.points]
         mx, my = min(x for x, _ in ring), min(y for _, y in ring)
+        wide, tall = max(x for x, _ in ring) - mx, max(y for _, y in ring) - my
+        cx, cy, reach = mx + wide / 2, my + tall / 2, math.hypot(wide, tall) / 2
         text = f"{mark.rule}, {mark.note}" if mark.note else mark.rule
+        classes = " ".join(["mark", *(f"mark-{name}" for name in mark.names())])
+        # a small mark is found by more than its own outline: a clear disc takes the pointer, a ring shows it
         found.append(
-            f'<g class="mark"><path d="{_path(ring)}"/><text x="{_n(mx)}" y="{_n(my - 4)}">{escape(text)}</text></g>'
+            f'<g class="{classes}"><circle class="hit" cx="{_n(cx)}" cy="{_n(cy)}" r="{_n(max(reach, 9))}"/>'
+            f'<path d="{_path(ring)}"/><circle class="halo" cx="{_n(cx)}" cy="{_n(cy)}" r="{_n(max(reach + 6, 14))}"/>'
+            f'<text x="{_n(mx)}" y="{_n(my - 4)}">{escape(text)}</text></g>'
         )
+    tied = f"<style>{links(marks)}</style>" if marks else ""
     return (
         f'<svg class="layout{" faded" if faded else ""}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 {_n(height)}" '
-        f'role="img" aria-label="layout, top view">{_style(keys, standalone)}{"".join(groups)}'
+        f'role="img" aria-label="layout, top view">{_style(keys, standalone)}{tied}{"".join(groups)}'
         f'<path class="bnd" d="{frame}"/>{"".join(found)}{"".join(pins)}{_named(keys, pad, height - 8)}</svg>'
     )
 

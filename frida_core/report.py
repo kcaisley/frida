@@ -12,12 +12,14 @@ inside it, no script, the browser's own fonts, following its light or dark schem
 from __future__ import annotations
 
 import re
+from collections.abc import Collection
 from dataclasses import dataclass, field
 from enum import Enum, auto
 from html import escape
 from pathlib import Path
 
-from frida_core import layout, palette, svg
+from frida_core import code, layout, palette, pick, svg
+from frida_core.code import Language
 from frida_core.plot import Figure, Plot
 from frida_core.table import Table
 
@@ -39,21 +41,27 @@ class Status(Enum):
 
 @dataclass
 class Code:
-    """A text shown as it is (a netlist)."""
+    """A text shown as it is (a netlist), its parts told apart where its language is known
+    (``frida_core.code``: a SPICE netlist's statements, instances and parameters; its instances'
+    lines and nets then pick the parts of the step's drawings that carry their names)."""
 
     text: str
+    language: Language = Language.PLAIN
 
 
 @dataclass
 class Drawing:
     """A figure drawn elsewhere (a layout's views, a schematic): ``page`` what an HTML page holds
     (a fragment: one SVG or several behind a switch), ``file`` the SVG a Markdown page shows, under
-    ``name``; ``about`` what it is, for a reader who cannot see it."""
+    ``name``; ``about`` what it is, for a reader who cannot see it; ``keys`` what it marks by name (a
+    check's rules, ``frida_core.layout.Mark.keys``), which the step's tables' rows can then pick
+    (``Table.link``)."""
 
     name: str
     about: str
     page: str
     file: str
+    keys: tuple[str, ...] = ()
 
 
 Shown = Plot | Figure | Drawing | Code
@@ -62,7 +70,8 @@ Shown = Plot | Figure | Drawing | Code
 @dataclass
 class Step:
     """One step of a flow: its name, how it ended, its result in a few words and its seconds (the
-    summary's row), its tables and what it made."""
+    summary's row), its tables and what it made: ``shown`` beside the tables, ``wide`` under both
+    across the page's width (a schematic too wide for a column)."""
 
     name: str
     status: Status | None = None
@@ -70,6 +79,11 @@ class Step:
     seconds: float | None = None
     tables: list[Table] = field(default_factory=list)
     shown: list[Shown] = field(default_factory=list)
+    wide: list[Shown] = field(default_factory=list)
+
+    def any(self) -> bool:
+        """Whether it has anything to show under its own heading (one that did not run has not)."""
+        return bool(self.tables or self.shown or self.wide)
 
 
 @dataclass
@@ -110,31 +124,41 @@ def summary(report: Report) -> Table:
 
 
 def page_css() -> str:
-    """The page's own rules: a centred column at most 90rem wide, plain bordered tables, a step's
-    row (tables at the left and figures at the right, two parts to three; one column under 60em),
-    every table of a row its column's width, a plot at most 26rem high."""
+    """The page's own rules: a centred column of two parts, the tables' at the left 30rem wide and
+    the figures' at the right 40rem (a plot's own size: its text the page's); one column under
+    60em, tables first. Every table is its column's width (one too wide for it scrolls inside it),
+    every plot its column's width from the same left edge, a layout at most 32rem high. A step's
+    wide part lies under both across the page."""
     return (
-        "body { max-width: 90rem; margin: 0 auto; padding: 0 1rem 2rem; }\n"
+        "body { max-width: 73rem; margin: 0 auto; padding: 0 1rem 2rem; }\n"
         "img, svg { max-width: 100%; height: auto; }\n"
         "table { border-collapse: collapse; } th, td { border: 1px solid CanvasText; padding: .2em .5em; text-align: left; }\n"
         "th.n, td.n { text-align: right; white-space: nowrap; }\n"
         "td.pass { color: var(--s3); } td.fail { color: var(--s2); } td.held { color: var(--s4); }\n"
-        "pre { overflow-x: auto; }\n"
-        # an image drawn for a white page (a schematic) keeps one on a dark page
+        ".summary td:nth-child(2) { white-space: nowrap; }\n"
+        "pre { overflow-x: auto; margin: 0; }\n"
+        # an image drawn for a white page keeps one on a dark page
         "img.paper { background: #fff; }\n"
-        ".row { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 1em 3em; align-items: start; }\n"
+        ".row { display: grid; grid-template-columns: minmax(0, 30rem) minmax(0, 40rem); gap: 1em 3rem; align-items: start; }\n"
         "@media (max-width: 60em) { .row { grid-template-columns: minmax(0, 1fr); } }\n"
+        ".row > :first-child { position: sticky; top: 1em; overflow-x: auto; }\n"
         ".row > :first-child table { width: 100%; } .row table + table { margin-top: 1em; }\n"
-        # a figure of several rows of panels as much higher (``--rows``, which its SVG states)
-        ".row svg[viewBox] { display: block; width: auto; max-width: 100%; max-height: calc(26rem * (.3 + .7 * var(--rows, 1))); }\n"
-        ".row > :first-child { position: sticky; top: 1em; }\n"
-        ".row > div > svg + svg, .row > div > svg + div, .row > div > div + svg { margin-top: 1em; }\n"
+        ".row svg[viewBox] { display: block; }\n"
+        ".row svg.plot { width: 100%; height: auto; }\n"
+        ".row svg.layout { width: auto; max-width: 100%; max-height: 32rem; }\n"
+        ".row > div > * + * { margin-top: 1em; }\n"
+        # a step's wide part: under its tables and figures across both columns, fitted to the page's
+        # width, or at its own size behind a scroll bar while its box is ticked
+        ".row > .wide { grid-column: 1 / -1; overflow-x: auto; position: static; }\n"
+        ".row > .wide:has(.full:checked) svg[viewBox] { max-width: none; width: auto; }\n" + pick.css() + code.css()
+        # what picks a part of a drawing (a table's row, a listing's line), and a listing's colours
     )
 
 
-def _table_html(table: Table) -> str:
-    """A table as HTML, its numeric columns' headers to the right as their cells."""
-    text = table.html()
+def _table_html(table: Table, picks: Collection[str] = ()) -> str:
+    """A table as HTML, its numeric columns' headers to the right as their cells; its rows that
+    name one of ``picks`` (what the step's drawings mark) can be picked."""
+    text = table.html(picks)
     for column in table.columns:
         if table.numeric(column):
             text = text.replace(f"<th>{escape(column)}</th>", f'<th class="n">{escape(column)}</th>', 1)
@@ -149,13 +173,14 @@ def _status_table(report: Report) -> str:
         colour = {Status.OK: "pass", Status.FAILED: "fail", Status.ERRORS: "fail", Status.REJECTED: "fail"}.get(
             step.status, "held"
         )
+        named = f'<a href="#{slug(step.name)}">{escape(step.name)}</a>' if step.any() else escape(step.name)
         rows.append(
-            f'<tr><td><a href="#{slug(step.name)}">{escape(step.name)}</a></td>'
+            f"<tr><td>{named}</td>"
             f'<td class="{colour if state else ""}">{escape(state)}</td><td>{escape(step.result)}</td>'
             f'<td class="n">{seconds(step.seconds)}</td></tr>'
         )
     head = '<tr><th>step</th><th>status</th><th>result</th><th class="n">time</th></tr>'
-    return f"<table><thead>{head}</thead><tbody>{''.join(rows)}</tbody></table>"
+    return f'<table class="summary"><thead>{head}</thead><tbody>{"".join(rows)}</tbody></table>'
 
 
 def html(report: Report) -> str:
@@ -174,18 +199,32 @@ def html(report: Report) -> str:
         parts.append(f"<p>{escape(report.line)}</p>")
     parts.append(f'<div class="row"><div>{_status_table(report)}</div></div>')
     for step in report.steps:
-        tables = "".join(_table_html(table) for table in step.tables)
-        made = []
-        for index, item in enumerate(step.shown):
-            if isinstance(item, (Plot, Figure)):
-                made.append(svg.svg(item, standalone=False, ident=f"{slug(step.name)}-{index}"))
-            elif isinstance(item, Drawing):
-                made.append(item.page)
-            else:
-                made.append(f"<pre><code>{escape(item.text)}</code></pre>")
-        right = f"<div>{''.join(made)}</div>" if made else ""
+        if not step.any():
+            continue
+        picks = {key for item in (*step.shown, *step.wide) if isinstance(item, Drawing) for key in item.keys}
+        tables = "".join(_table_html(table, picks) for table in step.tables)
+
+        def drawn(items: list[Shown], start: int, picks: set[str] = picks, name: str = step.name) -> str:
+            made = []
+            for index, item in enumerate(items, start):
+                if isinstance(item, (Plot, Figure)):
+                    made.append(svg.svg(item, standalone=False, ident=f"{slug(name)}-{index}"))
+                elif isinstance(item, Drawing):
+                    made.append(item.page)
+                else:
+                    made.append(code.listing(item.text, item.language, picks))
+            return "".join(made)
+
+        right = f"<div>{drawn(step.shown, 0)}</div>" if step.shown or step.wide else ""
+        wide = (
+            f'<div class="wide"><label><input type="checkbox" class="full"> full size</label>'
+            f"{drawn(step.wide, len(step.shown))}</div>"
+            if step.wide
+            else ""
+        )
         parts.append(
-            f'<hr><h2 id="{slug(step.name)}">{escape(step.name)}</h2><div class="row"><div>{tables}</div>{right}</div>'
+            f'<hr><h2 id="{slug(step.name)}">{escape(step.name)}</h2>'
+            f'<div class="row"><div>{tables}</div>{right}{wide}</div>'
         )
     parts.append("</body></html>")
     return "\n".join(parts) + "\n"
@@ -202,18 +241,21 @@ def markdown(report: Report, folder: Path, *, pdf: bool = False) -> str:
         lines += [report.line, ""]
     links = summary(report)
     for row, step in zip(links.rows, report.steps, strict=True):
-        row["step"] = f"[{step.name}](#{slug(step.name)})"
+        row["step"] = f"[{step.name}](#{slug(step.name)})" if step.any() else step.name
     lines += [links.markdown(), ""]
     for step in report.steps:
+        if not step.any():
+            continue
         lines += ["---", "", f"## {step.name}", "", '<div class="row">', "<div>", ""]
         for table in step.tables:
             lines += [table.markdown(), ""]
         lines += ["</div>"]
-        if step.shown:
+        if step.shown or step.wide:
             lines += ["<div>", ""]
-            for index, item in enumerate(step.shown):
+            for index, item in enumerate([*step.shown, *step.wide]):
                 if isinstance(item, Code):
-                    lines += ["```", item.text.rstrip("\n"), "```", ""]
+                    fence = "```spice" if item.language is Language.SPICE else "```"
+                    lines += [fence, item.text.rstrip("\n"), "```", ""]
                     continue
                 stem = f"{slug(step.name)}-{item.name}" if not isinstance(item, Drawing) else item.name
                 if isinstance(item, Drawing):

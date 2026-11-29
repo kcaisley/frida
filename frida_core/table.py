@@ -8,11 +8,13 @@ from __future__ import annotations
 
 import csv
 import io
-from collections.abc import Mapping, Sequence
+from collections.abc import Collection, Mapping, Sequence
 from dataclasses import dataclass, field
 from html import escape
 from pathlib import Path
 from typing import Any
+
+from frida_core import pick
 
 
 def shown(value: Any) -> str:
@@ -33,6 +35,9 @@ class Table:
     columns: list[str]
     rows: list[dict[str, Any]] = field(default_factory=list)
     title: str = ""
+    # the column whose value names what a row points at on a drawing beside the table (a check's
+    # rule: a layout's marks, ``frida_core.layout.Mark.keys``); none where empty
+    link: str = ""
 
     @classmethod
     def of(cls, rows: Sequence[Mapping[str, Any]], title: str = "") -> Table:
@@ -70,8 +75,11 @@ class Table:
         body = ["| " + " | ".join(cell(row.get(column)) for column in self.columns) + " |" for row in self.rows]
         return "\n".join([head, rule, *body])
 
-    def html(self) -> str:
-        """The table as HTML: numbers to the right, a ``pass`` cell classed by what it says."""
+    def html(self, picks: Collection[str] = ()) -> str:
+        """The table as HTML: numbers to the right, a ``pass`` cell classed by what it says. A row
+        whose ``link`` value is one of ``picks`` (what the drawing beside it marks) can be picked:
+        under the pointer, clicked or reached by the Tab key, it lights its marks
+        (``frida_core.pick``)."""
         head = "".join(f"<th>{escape(column)}</th>" for column in self.columns)
         body = []
         for row in self.rows:
@@ -85,7 +93,9 @@ class Table:
                     classes.append("pass" if value is True else "fail" if value is False else "held")
                 attribute = f' class="{" ".join(classes)}"' if classes else ""
                 cells.append(f"<td{attribute}>{escape(shown(value))}</td>")
-            body.append("<tr>" + "".join(cells) + "</tr>")
+            key = str(row.get(self.link)) if self.link and row.get(self.link) is not None else None
+            picked = f' class="pick pick-{pick.name(key)}" tabindex="0"' if key is not None and key in picks else ""
+            body.append(f"<tr{picked}>" + "".join(cells) + "</tr>")
         return f"<table><thead><tr>{head}</tr></thead><tbody>{''.join(body)}</tbody></table>"
 
     def csv(self) -> str:

@@ -10,8 +10,9 @@ from pathlib import Path
 
 import pytest
 
-from frida_core import axes, layout, lyp, mpl, palette, report, svg
+from frida_core import axes, code, layout, lyp, mpl, palette, pick, report, svg
 from frida_core.axes import Corner, Ticks
+from frida_core.code import Language
 from frida_core.palette import Hue, LayerGroup, Scheme
 from frida_core.plot import Band, Figure, Heatmap, Marker, Note, Plot, Points, SecondAxis, Shape, read
 from frida_core.report import Code, Drawing, Report, Status, Step
@@ -436,6 +437,58 @@ def test_a_layout_draws_from_above_layer_by_layer_with_its_marks() -> None:
     assert "<script" not in text and "<title" not in text
 
 
+def test_a_tables_rows_pick_their_marks_on_the_drawing_beside_them() -> None:
+    """A mark carries its keys as classes, a clear disc under the pointer and a ring; the drawing
+    states a rule to each key (other marks fade while a row of the key is under the pointer or
+    holds the focus, its own are ringed; a mark under the pointer tints its rows); a table's row
+    whose ``link`` value the drawing marks carries the key and takes the focus."""
+    box = [(0.0, 500.0), (0.0, 800.0), (100.0, 800.0), (100.0, 500.0)]
+    marks = [layout.Mark("M1.a", box), layout.Mark("", box, keys=("M1.a", "V1.b"))]
+    assert marks[0].names() == ("M1-a",) and marks[1].names() == ("M1-a", "V1-b")
+    text = layout.top(a_cell(), marks=marks, faded=True, standalone=False)
+    parsed(text)
+    assert 'class="mark mark-M1-a mark-V1-b"' in text and text.count('class="halo"') == 2
+    assert ".row:has(.pick:is(:hover, :focus)) .mark { opacity: 0.15; }" in text
+    assert ".row:has(.pick-V1-b:is(:hover, :focus)) .mark-V1-b .halo { visibility: visible; }" in text
+    assert ".row:has(.mark-M1-a:hover) .pick-M1-a {" in text and "<script" not in text
+    assert layout.top(a_cell(), standalone=False).count("<style>") == 0  # no marks: no rules
+    table = Table(
+        ["rule", "violations"],
+        [{"rule": "M1.a", "violations": 2}, {"rule": "other 3 rules", "violations": 0}],
+        link="rule",
+    )
+    rows = table.html({"M1.a", "V1.b"})
+    assert '<tr class="pick pick-M1-a" tabindex="0">' in rows and rows.count("pick-") == 1
+    assert "pick" not in table.html() and pick.rules([], "mark", "") == ""
+
+
+def test_a_spice_listing_tells_its_parts_apart_and_picks_devices_and_nets() -> None:
+    netlist = (
+        "* a comment\n.SUBCKT amp in out vdd vss\n"
+        "Mn out in vss vss nmos_x w=1.2u l=60n $ the driver\n"
+        "Xload out VDD / res_cell\nC1 out vss 2f\n+ m=2\n.ENDS\n"
+    )
+    text = code.spice(netlist, {code.device_key("MN"), code.net_key("out"), code.net_key("vdd")})
+    assert '<span class="c">* a comment</span>' in text and '<span class="c">$ the driver</span>' in text
+    assert (
+        '<span class="k">.SUBCKT</span> <span class="m">amp</span>' in text and '<span class="k">.ENDS</span>' in text
+    )
+    # an instance's line a pick where the drawing has the device; its nets picks, its model and parameters coloured
+    assert '<span class="pick pick-mn" tabindex="0"><span class="i">Mn</span>' in text
+    assert '<span class="pick pick-net-out">out</span> in vss vss <span class="m">nmos_x</span>' in text
+    assert '<span class="p">w</span>=<span class="v">1.2u</span>' in text
+    # whatever its case; a cell's instance and a two-pin element's value; a continuation's parameter
+    assert '<span class="pick pick-net-vdd">VDD</span> / <span class="m">res_cell</span>' in text
+    assert (
+        '<span class="i">C1</span>' in text
+        and '<span class="v">2f</span>' in text
+        and '+ <span class="p">m</span>' in text
+    )
+    assert "pick-xload" not in text and text.count("\n") == netlist.count("\n")
+    assert code.listing("a < b") == "<pre><code>a &lt; b</code></pre>"
+    assert code.listing(netlist, Language.SPICE).startswith('<pre><code><span class="c">')
+
+
 def test_a_layout_draws_as_solids_from_any_side() -> None:
     geometry = a_cell()
     heights = layout.nominal_heights(geometry.ordered())
@@ -514,6 +567,37 @@ def test_a_report_is_one_page_that_needs_nothing_else_and_markdown_beside_it(tmp
     assert "```\n.SUBCKT cell A\n.ENDS\n```" in markdown
     assert (tmp_path / "layout.svg").exists() and "font-family: serif" in (tmp_path / "results-delay.svg").read_text()
     assert report.slug("Against EZ130") == "against-ez130"
+
+
+def test_a_step_lays_a_wide_part_under_its_row_and_one_with_nothing_has_no_section(tmp_path: Path) -> None:
+    """A step's wide part spans both columns under its tables and figures (a box sets it to its own
+    size); a listing in a known language is told apart and picks the step's drawings' parts; a step
+    with nothing to show is a line of the summary alone. The columns are fixed: tables 30rem,
+    figures 40rem."""
+    schematic = Drawing(
+        "schematic", "the schematic", '<svg class="schematic" viewBox="0 0 9 9"></svg>', "<svg/>", ("mn",)
+    )
+    netlist = Step(
+        "netlist",
+        Status.OK,
+        "",
+        0.5,
+        [Table(["netlist", "value"], [{"netlist": "top", "value": "amp"}])],
+        [Code("Mn out in vss vss nmos_x\n", Language.SPICE)],
+        [schematic],
+    )
+    idle = Step("presim", Status.NOT_RUN, "not run in this run")
+    page = report.html(Report("amp", "", [netlist, idle]))
+    assert "minmax(0, 30rem) minmax(0, 40rem)" in page and ".row svg.plot { width: 100%;" in page
+    assert (
+        '<div class="wide"><label><input type="checkbox" class="full"> full size</label><svg class="schematic"' in page
+    )
+    assert '<span class="pick pick-mn" tabindex="0"><span class="i">Mn</span>' in page
+    assert '<a href="#netlist">netlist</a>' in page and "<td>presim</td>" in page and 'id="presim"' not in page
+    assert "<script" not in page and "font-family" not in page
+    text = report.markdown(Report("amp", "", [netlist, idle]), tmp_path)
+    assert "| presim | not run |" in text and "## presim" not in text
+    assert "```spice\nMn out in vss vss nmos_x\n```" in text and "![the schematic](schematic.svg)" in text
 
 
 # ---------------------------------------------------------------- KLayout layer files
