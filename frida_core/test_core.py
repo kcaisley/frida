@@ -342,7 +342,7 @@ def test_a_map_takes_the_form_of_its_outlines_and_runs_smooth_inside_them(tmp_pa
     assert '<clipPath id="drop-clip"><path clip-rule="evenodd" d="M' in text and text.count("Z") >= 2
     assert 'style="image-rendering: auto" clip-path="url(#drop-clip)"' in text
     # a flat board at one scale for x and y: the figure no higher than its frame needs, not a plot's 440
-    assert float(parsed(text).get("viewBox").split()[3]) < 300
+    assert float(parsed(text).attrib["viewBox"].split()[3]) < 300
     assert "image-rendering: pixelated" in svg.svg(
         Plot("m", "", "x", "y", [], {}, heatmap=Heatmap([0.0, 1.0], [0.0, 1.0], [[1.0]], "n"))
     )
@@ -353,7 +353,7 @@ def test_a_map_takes_the_form_of_its_outlines_and_runs_smooth_inside_them(tmp_pa
     # its layers as a figure's panels: each row as high as its flat frame needs, not a row's 300;
     # y ticked as far apart as x, a few on a strip, not eight
     layers = Figure(name="layers", title="", panels=[spec, spec], share_x=True)
-    assert float(parsed(svg.svg(layers)).get("viewBox").split()[3]) < 400
+    assert float(parsed(svg.svg(layers)).attrib["viewBox"].split()[3]) < 400
     assert (
         len(axes.y_axis(spec).ticks)
         <= 3
