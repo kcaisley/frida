@@ -6,13 +6,14 @@
 % Decks are built from docs/slides; figures live beside docs and in docs/images.
 \graphicspath{{../}{./}}
 
-\definecolor{NordBody}{HTML}{4C566A}
-\definecolor{NordBlue}{HTML}{5E81AC}
-\definecolor{NordRed}{HTML}{BF616A}
-\definecolor{NordGreen}{HTML}{A3BE8C}
-\definecolor{NordOrange}{HTML}{D08770}
-\definecolor{NordPurple}{HTML}{B48EAD}
-\definecolor{NordPanel}{HTML}{ECEFF4}
+% GNOME's palette (Adwaita) in a light page's shades, as frida_core/palette.py gives them for print.
+\definecolor{AdwInk}{HTML}{241F31}
+\definecolor{AdwBlue}{HTML}{3584E4}
+\definecolor{AdwRed}{HTML}{E01B24}
+\definecolor{AdwGreen}{HTML}{2EC27E}
+\definecolor{AdwOrange}{HTML}{FF7800}
+\definecolor{AdwPurple}{HTML}{9141AC}
+\definecolor{AdwPanel}{HTML}{F6F5F4}
 
 \newcommand{\framesource}{}
 \BeforeBeginEnvironment{frame}{\gdef\framesource{}}
@@ -33,9 +34,9 @@
 % Opt in for decks with sections; shorter decks keep the full frame height.
 \newcommand{\slideprogressnavigation}{%
   \useoutertheme[subsection=false]{miniframes}
-  \setbeamercolor{section in head/foot}{fg=NordBlue,bg=white}
-  \setbeamercolor{mini frame}{fg=NordBlue,bg=white}
-  \setbeamercolor{lower separation line head}{bg=NordPanel}
+  \setbeamercolor{section in head/foot}{fg=AdwBlue,bg=white}
+  \setbeamercolor{mini frame}{fg=AdwBlue,bg=white}
+  \setbeamercolor{lower separation line head}{bg=AdwPanel}
   \setbeamerfont{section in head/foot}{size=\tiny}
 
   \newif\ifnavbeforecurrent
@@ -72,34 +73,34 @@
 
 \setbeamerfont{frametitle}{size=\large}
 \setbeamerfont{framesubtitle}{size=\small}
-\setbeamercolor{normal text}{fg=NordBody}
-\setbeamercolor{title}{fg=NordBlue}
-\setbeamercolor{frametitle}{fg=NordBlue}
-\setbeamercolor{framesubtitle}{fg=NordBody}
-\setbeamercolor{structure}{fg=NordBlue}
-\setbeamercolor{itemize/enumerate body}{fg=NordBody}
-\setbeamercolor{itemize/enumerate subbody}{fg=NordBody}
-\setbeamercolor{itemize/enumerate subsubbody}{fg=NordBody}
-\setbeamercolor{itemize item}{fg=NordBlue}
-\setbeamercolor{itemize subitem}{fg=NordBlue}
-\setbeamercolor{itemize subsubitem}{fg=NordBlue}
-\setbeamercolor{enumerate item}{fg=NordBlue}
-\setbeamercolor{enumerate subitem}{fg=NordBlue}
-\setbeamercolor{enumerate subsubitem}{fg=NordBlue}
-\setbeamercolor{block title}{fg=NordBlue,bg=NordPanel}
-\setbeamercolor{block body}{fg=NordBody,bg=NordPanel!55}
-\hypersetup{colorlinks=true,allcolors=NordBlue}
+\setbeamercolor{normal text}{fg=AdwInk}
+\setbeamercolor{title}{fg=AdwBlue}
+\setbeamercolor{frametitle}{fg=AdwBlue}
+\setbeamercolor{framesubtitle}{fg=AdwInk}
+\setbeamercolor{structure}{fg=AdwBlue}
+\setbeamercolor{itemize/enumerate body}{fg=AdwInk}
+\setbeamercolor{itemize/enumerate subbody}{fg=AdwInk}
+\setbeamercolor{itemize/enumerate subsubbody}{fg=AdwInk}
+\setbeamercolor{itemize item}{fg=AdwBlue}
+\setbeamercolor{itemize subitem}{fg=AdwBlue}
+\setbeamercolor{itemize subsubitem}{fg=AdwBlue}
+\setbeamercolor{enumerate item}{fg=AdwBlue}
+\setbeamercolor{enumerate subitem}{fg=AdwBlue}
+\setbeamercolor{enumerate subsubitem}{fg=AdwBlue}
+\setbeamercolor{block title}{fg=AdwBlue,bg=AdwPanel}
+\setbeamercolor{block body}{fg=AdwInk,bg=AdwPanel!55}
+\hypersetup{colorlinks=true,allcolors=AdwBlue}
 
 \lstset{%
   basicstyle=\ttfamily\tiny,
-  keywordstyle=\color{NordBlue}\bfseries,
-  commentstyle=\color{NordBody}\itshape,
-  stringstyle=\color{NordOrange},
+  keywordstyle=\color{AdwBlue}\bfseries,
+  commentstyle=\color{AdwInk}\itshape,
+  stringstyle=\color{AdwOrange},
   showstringspaces=false,
   breaklines=true,
   frame=single,
-  backgroundcolor=\color{NordPanel!55},
-  rulecolor=\color{NordBody!50},
+  backgroundcolor=\color{AdwPanel!55},
+  rulecolor=\color{AdwInk!50},
   xleftmargin=2pt,
   xrightmargin=2pt,
   aboveskip=4pt,
@@ -108,7 +109,7 @@
 
 \newcommand{\placeholder}[2]{%
   \begin{tikzpicture}
-    \node[minimum width=#1,minimum height=#2,draw=NordBlue!60,rounded corners=2pt,fill=NordPanel,align=center,text=NordBody]
+    \node[minimum width=#1,minimum height=#2,draw=AdwBlue!60,rounded corners=2pt,fill=AdwPanel,align=center,text=AdwInk]
       {Placeholder\\[-1pt]\scriptsize image not yet available};
   \end{tikzpicture}%
 }

@@ -102,10 +102,10 @@ def tikz_timing_source(sequence: tuple[str, ...]) -> str:
 \usepackage{{tikz-timing}}
 {arrow_styles}
 \usepackage{{xcolor}}
-\definecolor{{NordBlue}}{{HTML}}{{5E81AC}}
-\definecolor{{NordPanel}}{{HTML}}{{ECEFF4}}
-\definecolor{{NordGuide}}{{HTML}}{{D8DEE9}}
-\definecolor{{NordRed}}{{HTML}}{{BF616A}}
+\definecolor{{AdwBlue}}{{HTML}}{{3584E4}}
+\definecolor{{AdwRule}}{{HTML}}{{DEDDDA}}
+\definecolor{{AdwQuiet}}{{HTML}}{{9A9996}}
+\definecolor{{AdwRed}}{{HTML}}{{E01B24}}
 \begin{{document}}
 \begin{{tikztimingtable}}[
   timing/xunit={x_scale:.5f}cm,
@@ -113,7 +113,7 @@ def tikz_timing_source(sequence: tuple[str, ...]) -> str:
   timing/rowdist={row_distance:g},
   timing/coldist=2,
   timing/slope=0,
-  timing/name/.append style={{anchor=east,yshift=0.275cm,font=\ttfamily\small,text=NordBlue}},
+  timing/name/.append style={{anchor=east,yshift=0.275cm,font=\ttfamily\small,text=AdwBlue}},
   draw=black,line width=0.85pt]
 {table_rows}
   \extracode
@@ -122,16 +122,16 @@ def tikz_timing_source(sequence: tuple[str, ...]) -> str:
       \pgfmathsetmacro{{\base}}{{-\row*{row_distance:g}}}
       \foreach \level in {{0,1}} {{
         \pgfmathsetmacro{{\guideheight}}{{\base+\level}}
-        \draw[NordGuide,densely dotted,line width=0.5pt] (0,\guideheight) -- ({end + PRE_SYMBOLS},\guideheight);
+        \draw[AdwQuiet,densely dotted,line width=0.5pt] (0,\guideheight) -- ({end + PRE_SYMBOLS},\guideheight);
       }}
     }}
     \foreach \sym in {{{guide_list}}} {{
       \pgfmathsetmacro{{\pos}}{{{PRE_SYMBOLS}+\sym}}
-      \draw[NordPanel,line width=0.35pt] (\pos,1.2) -- (\pos,-5.65);
+      \draw[AdwRule,line width=0.35pt] (\pos,1.2) -- (\pos,-5.65);
     }}
   \end{{pgfonlayer}}
-  \draw[NordRed,dashed,line width=0.8pt] ({PRE_SYMBOLS},1.2) -- ({PRE_SYMBOLS},-5.65);
-  \draw[NordRed,dashed,line width=0.8pt] ({PRE_SYMBOLS + period},1.2) -- ({PRE_SYMBOLS + period},-5.65);
+  \draw[AdwRed,dashed,line width=0.8pt] ({PRE_SYMBOLS},1.2) -- ({PRE_SYMBOLS},-5.65);
+  \draw[AdwRed,dashed,line width=0.8pt] ({PRE_SYMBOLS + period},1.2) -- ({PRE_SYMBOLS + period},-5.65);
 {arrows}
   \foreach \sym in {{{tick_list}}} {{
     \pgfmathsetmacro{{\pos}}{{{PRE_SYMBOLS}+\sym}}

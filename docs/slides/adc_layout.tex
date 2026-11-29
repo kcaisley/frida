@@ -9,13 +9,13 @@
     \centering
     \begin{tikzpicture}
       \node[inner sep=0pt] (layout) {\includegraphics[height=#5\textheight,keepaspectratio]{#2}};
-      \draw[{Stealth[length=2mm]}-{Stealth[length=2mm]},line width=0.7pt,draw=NordBlue]
+      \draw[{Stealth[length=2mm]}-{Stealth[length=2mm]},line width=0.7pt,draw=AdwBlue]
         ([yshift=-0.22cm]layout.south west) --
-        node[below,font=\small,text=NordBody]{#3}
+        node[below,font=\small,text=AdwInk]{#3}
         ([yshift=-0.22cm]layout.south east);
-      \draw[{Stealth[length=2mm]}-{Stealth[length=2mm]},line width=0.7pt,draw=NordBlue]
+      \draw[{Stealth[length=2mm]}-{Stealth[length=2mm]},line width=0.7pt,draw=AdwBlue]
         ([xshift=-0.22cm]layout.south west) --
-        node[left,font=\small,text=NordBody]{#4}
+        node[left,font=\small,text=AdwInk]{#4}
         ([xshift=-0.22cm]layout.north west);
     \end{tikzpicture}
   \end{frame}%

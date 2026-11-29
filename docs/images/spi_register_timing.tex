@@ -6,8 +6,8 @@
 \usepackage{tikz-timing}
 \usetikzlibrary{arrows.meta,backgrounds,decorations.markings}
 \usepackage{xcolor}
-\definecolor{NordBlue}{HTML}{5E81AC}
-\definecolor{NordGuide}{HTML}{D8DEE9}
+\definecolor{AdwBlue}{HTML}{3584E4}
+\definecolor{AdwQuiet}{HTML}{9A9996}
 \tikzset{
   timing/x/.style={black,densely dotted},
   sample arrow/.style={
@@ -25,7 +25,7 @@
   timing/coldist=0.8,
   timing/slope=0,
   timing/dslope=0.35,
-  timing/name/.append style={anchor=east,yshift=0.23cm,font=\ttfamily\small,text=NordBlue},
+  timing/name/.append style={anchor=east,yshift=0.23cm,font=\ttfamily\small,text=AdwBlue},
   draw=black,line width=0.85pt]
   rst\_b    & 2L 8H 1S 7H \\
   spi\_cs\_b & 4H 6L 1S 5L 2H \\
@@ -35,12 +35,12 @@
   \extracode
   \begin{pgfonlayer}{background}
     \foreach \y in {-0.325,-1.975,-3.625,-5.275} {
-      \draw[NordGuide,densely dotted,line width=0.5pt] (0,\y) -- (18,\y);
+      \draw[AdwQuiet,densely dotted,line width=0.5pt] (0,\y) -- (18,\y);
     }
   \end{pgfonlayer}
   \foreach \x in {6,8,12,14} {
     \draw[sample arrow] (\x,-3.3) -- (\x,-2.3);
   }
-  \node[font=\rmfamily\normalsize,text=NordBlue] at (10.5,-2.8) {$\cdots$};
+  \node[font=\rmfamily\normalsize,text=AdwBlue] at (10.5,-2.8) {$\cdots$};
 \end{tikztimingtable}
 \end{document}

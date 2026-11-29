@@ -8,8 +8,8 @@
 \usetikzlibrary{calc}
 
 \newcommand{\systemdiagram}{\includegraphics[width=0.98\paperwidth,height=0.80\paperheight,keepaspectratio]{../images/daq_diagram.pdf}}
-\newcommand{\qdelay}[1]{\textcolor{NordRed}{$t_{d,\mathrm{#1}}$=?}}
-\newcommand{\vdelay}[2]{\textcolor{NordBlue}{$t_{d,\mathrm{#1}}=#2$}}
+\newcommand{\qdelay}[1]{\textcolor{AdwRed}{$t_{d,\mathrm{#1}}$=?}}
+\newcommand{\vdelay}[2]{\textcolor{AdwBlue}{$t_{d,\mathrm{#1}}=#2$}}
 \newcommand{\progressframe}[6]{%
   \begin{frame}{#1}
     \centering
@@ -65,7 +65,7 @@
 \end{frame}
 
 \progressframe{Timing terms}
-  {\qdelay{TX}\\\textcolor{NordRed}{$\sigma_{t,\mathrm{TX}}$=?}}
+  {\qdelay{TX}\\\textcolor{AdwRed}{$\sigma_{t,\mathrm{TX}}$=?}}
   {\qdelay{ASIC,RX}}
   {\qdelay{XC}\\\qdelay{SR}}
   {\qdelay{ASIC,TX}}
@@ -121,7 +121,7 @@
 \end{frame}
 
 \progressframe{FPGA TX delay}
-  {\vdelay{TX}{1.01\text{--}2.00\,\mathrm{ns}}\\\textcolor{NordRed}{$\sigma_{t,\mathrm{TX}}$=?}}
+  {\vdelay{TX}{1.01\text{--}2.00\,\mathrm{ns}}\\\textcolor{AdwRed}{$\sigma_{t,\mathrm{TX}}$=?}}
   {\qdelay{ASIC,RX}}
   {\qdelay{XC}\\\qdelay{SR}}
   {\qdelay{ASIC,TX}}
@@ -144,7 +144,7 @@
 \end{frame}
 
 \progressframe{FRIDA clock-input delay}
-  {\vdelay{TX}{1.01\text{--}2.00\,\mathrm{ns}}\\\textcolor{NordRed}{$\sigma_{t,\mathrm{TX}}$=?}}
+  {\vdelay{TX}{1.01\text{--}2.00\,\mathrm{ns}}\\\textcolor{AdwRed}{$\sigma_{t,\mathrm{TX}}$=?}}
   {\vdelay{ASIC,RX}{0.359\text{--}0.532\,\mathrm{ns}}}
   {\qdelay{XC}\\\qdelay{SR}}
   {\qdelay{ASIC,TX}}
@@ -169,7 +169,7 @@
 \end{frame}
 
 \progressframe{XC and SR response}
-  {\vdelay{TX}{1.01\text{--}2.00\,\mathrm{ns}}\\\textcolor{NordRed}{$\sigma_{t,\mathrm{TX}}$=?}}
+  {\vdelay{TX}{1.01\text{--}2.00\,\mathrm{ns}}\\\textcolor{AdwRed}{$\sigma_{t,\mathrm{TX}}$=?}}
   {\vdelay{ASIC,RX}{0.359\text{--}0.532\,\mathrm{ns}}}
   {\vdelay{XC}{0.86\text{--}2.03\,\mathrm{ns}}\\\vdelay{SR}{1.43\text{--}2.56\,\mathrm{ns}}}
   {\qdelay{ASIC,TX}}
@@ -210,7 +210,7 @@
 \end{frame}
 
 \progressframe{FRIDA output delay}
-  {\vdelay{TX}{1.01\text{--}2.00\,\mathrm{ns}}\\\textcolor{NordRed}{$\sigma_{t,\mathrm{TX}}$=?}}
+  {\vdelay{TX}{1.01\text{--}2.00\,\mathrm{ns}}\\\textcolor{AdwRed}{$\sigma_{t,\mathrm{TX}}$=?}}
   {\vdelay{ASIC,RX}{0.359\text{--}0.532\,\mathrm{ns}}}
   {\vdelay{XC}{0.86\text{--}2.03\,\mathrm{ns}}\\\vdelay{SR}{1.43\text{--}2.56\,\mathrm{ns}}}
   {\vdelay{ASIC,TX}{0.476\text{--}0.689\,\mathrm{ns}}}
@@ -258,11 +258,11 @@
 \end{frame}
 
 \progressframe{Measured path terms}
-  {\vdelay{TX}{1.01\text{--}2.00\,\mathrm{ns}}\\\textcolor{NordRed}{$\sigma_{t,\mathrm{TX}}$=?}}
+  {\vdelay{TX}{1.01\text{--}2.00\,\mathrm{ns}}\\\textcolor{AdwRed}{$\sigma_{t,\mathrm{TX}}$=?}}
   {\vdelay{ASIC,RX}{0.359\text{--}0.532\,\mathrm{ns}}}
   {\vdelay{XC}{0.86\text{--}2.03\,\mathrm{ns}}\\\vdelay{SR}{1.43\text{--}2.56\,\mathrm{ns}}}
   {\vdelay{ASIC,TX}{0.476\text{--}0.689\,\mathrm{ns}}}
-  {\vdelay{FPGA,RX}{3.309\text{--}7.271\,\mathrm{ns}}\\\textcolor{NordBlue}{$+N\,78.125\,\mathrm{ps}$}}
+  {\vdelay{FPGA,RX}{3.309\text{--}7.271\,\mathrm{ns}}\\\textcolor{AdwBlue}{$+N\,78.125\,\mathrm{ps}$}}
 
 \begin{frame}{Capture timing variables}
   \normalsize
