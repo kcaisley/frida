@@ -146,6 +146,20 @@ def test_whole_numbers_steps_and_names_tick_as_what_they_count() -> None:
         x_labels=["tt", "ss", "ff"],
     )
     assert axes.x_axis(named).labels == ("tt", "ss", "ff") and axes.ticks_of(None, ["a"]) is Ticks.NAMES
+    # names stand flat while each has room in a column's frame, and are angled where they would collide
+    assert not axes.x_axis(named).angled and not axes.crowded(["behavioral", "extracted"])
+    rungs = ["behavioral", "ideal switches", "real switches", "extracted", "with noise", "measured"]
+    assert axes.crowded(rungs) and axes.crowded([str(k) for k in range(7)])
+    laddered = Plot(
+        name="l",
+        title="",
+        x_label="",
+        y_label="ENOB",
+        x=[float(k) for k in range(6)],
+        series={"e": [1.0] * 6},
+        x_labels=rungs,
+    )
+    assert axes.x_axis(laddered).angled
 
 
 def test_a_map_holds_its_axes_at_its_own_edges_and_a_range_widens_y() -> None:

@@ -244,6 +244,13 @@ def _finite(values: Iterable[float | None], log: bool) -> list[float]:
     return [v for v in values if v is not None and math.isfinite(v) and (not log or v > 0)]
 
 
+def crowded(names: Sequence[str]) -> bool:
+    """Whether names along an axis would run into each other where they stand flat: more than six,
+    or the longest wider than its share of the 44 characters a column's frame holds in print (the
+    narrower of the two renderers, so that a page angles the names print does)."""
+    return len(names) > 6 or (len(names) > 1 and (max(map(len, names)) + 1) * len(names) > 44)
+
+
 def _resolved(
     label: str,
     shown: Sequence[float | None],
@@ -268,7 +275,7 @@ def _resolved(
     low, high = _view(values, log, sticky)
     if names is not None:
         ticks = tuple(float(index) for index in range(len(names)) if low <= index <= high)
-        return Axis(label, 1.0, low, high, False, ticks, tuple(names[int(t)] for t in ticks), (), len(names) > 6)
+        return Axis(label, 1.0, low, high, False, ticks, tuple(names[int(t)] for t in ticks), (), crowded(names))
     if log:
         return Axis(label, factor, low, high, True, *log_ticks(low, high))
     return Axis(label, factor, low, high, False, *linear_ticks(low, high, kind, most))
