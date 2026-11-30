@@ -48,8 +48,8 @@ from matplotlib.axes import Axes
 from matplotlib.lines import Line2D
 from matplotlib.ticker import FixedLocator, NullFormatter
 
-from flow import comp, plot
-from flow.visual import Figure, Note, Plot, Points, mpl, palette, style, svg
+from flow import comp
+from flow.visual import Figure, Note, Plot, Points, mpl, palette, read, style, svg
 from flow.visual.palette import Scheme
 from phys import adc_survey, model
 
@@ -1074,7 +1074,7 @@ def record_detail(record: Path, detail: str, name: str) -> Plot | Figure | None:
     if not record.exists():
         return None
     spec = next((d for d in json.loads(record.read_text()).get("details", []) if d["name"] == detail), None)
-    return None if spec is None else replace(plot.read(spec), name=name)
+    return None if spec is None else replace(read(spec), name=name)
 
 
 def _record(block: str, run: str, pdk: str, label: str) -> Path:
