@@ -54,6 +54,7 @@ from yaml import safe_load
 
 from flow import adc, capdac, comp, seqgen
 from flow.adc import Recipe
+from flow.analysis.decision import plot_trajectory_codes
 from flow.analysis.eye import (
     plot_scope_bits,
     plot_scope_eye,
@@ -539,7 +540,7 @@ def test_physical_fastrx_matches_scope(
             for figure in (plot_scope_samples, plot_scope_bits):
                 render(figure(scope_analysis), run_dir / f"{stem}_{figure.__name__.removeprefix('plot_')}")
             # the codes the point's conversions end on at its one input (the ADC's spec)
-            render(adc.plot_trajectory_codes(adc.analyze_decision_paths(measurement)), run_dir / f"{stem}_hist")
+            render(plot_trajectory_codes(adc.analyze_decision_paths(measurement)), run_dir / f"{stem}_hist")
 
             summary_rows.append(
                 {
