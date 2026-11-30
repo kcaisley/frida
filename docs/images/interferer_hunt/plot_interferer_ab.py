@@ -31,6 +31,12 @@ from flow.analysis.figures import render
 from flow.analysis.io import read_measurement, read_measurement_param, write_analysis
 from flow.analysis.noise import plot_codes_rate
 from flow.analysis.plots import PLOT_STYLE, save_figure, style_ticks
+from flow.analysis.sequence import (
+    analyze_sequence_map,
+    plot_sequence_enob,
+    plot_sequence_plausible,
+    plot_sequence_shift,
+)
 
 ROOT = Path(__file__).resolve().parents[3]
 # Figures go to the original result directory; the PDFs beside this script are copies.
@@ -78,11 +84,11 @@ for run, folder in RUNS.items():
                 float(codes.std()),
             )
     # the run's ADCs together (the deck's tests #12 to #14 are A to C), a figure each map
-    sequences = adc.analyze_sequence_map(conditions)
+    sequences = analyze_sequence_map(conditions)
     for figure in (
-        adc.plot_sequence_enob(sequences),
-        adc.plot_sequence_plausible(sequences),
-        adc.plot_sequence_shift(sequences),
+        plot_sequence_enob(sequences),
+        plot_sequence_plausible(sequences),
+        plot_sequence_shift(sequences),
     ):
         render(figure, run_out / f"all_adc_{figure.name}")
     # each ADC's codes over the rate, the spectra's sequence (one capture a rate)
