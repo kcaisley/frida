@@ -11,6 +11,8 @@
 | `flow/visual/mpl.py`, `style.py` | A spec as a matplotlib figure for print (PDF, or PNG and SVG), a column wide at 8 pt, in the same frame as the SVG. |
 | `flow/visual/table.py` | A table once, written as Markdown, HTML or CSV; a `pass` column coloured, or left out and the failed rows coloured. |
 | `flow/visual/layout.py` | A layout's shapes (from a GDS by a layer map, or the flow's exported JSON) drawn from above and as solids, with its layers' switches and check markers. |
+| `flow/visual/section.py` | A layout's cross-section as a 3-D scene: each role of a real layout's piece extruded to its height and cut where the section ends, with the silicon, oxide, passivation and etch stops it does not draw, in the section's look; the scene as JSON, rendered by Blender to a PNG and a GLB. The caller brings the pieces, their roles' layers and Blender. |
+| `flow/visual/section_blender.py` | A scene built and rendered inside Blender: layout parts through the BlenderGDS add-on, boxes, bumps, bond wires, a fitted camera, outlines. It imports Blender's own modules, so it runs only there and nothing imports it. |
 | `flow/visual/page.py` | A flow's report: a summary of its steps, then each step a row, tables at the left and figures at the right, a wide part under both; written as Markdown with its figures' files and as one HTML page that also prints. |
 | `flow/visual/pick.py` | A list tied to the drawing beside it without script: a table's row or a netlist's line lights the part that carries its name, and a part its rows. |
 | `flow/visual/code.py` | A listing told apart on a page: a SPICE netlist's statements, instances, models and parameters in the palette's colours. |
@@ -18,7 +20,7 @@
 | `flow/visual/schematic.py` | A transistor schematic of a SPICE netlist, laid out by signal flow and symmetry; a kit's device knowledge (MOS polarity, capacitor models) comes from the caller as `Devices`. |
 | `flow/visual/schematic_hdl.py` | A schematic of structural Verilog or a Yosys netlist, through netlistsvg. |
 
-The flow's own use of them lies beside them: `flow/analysis/figures.py` (a block's figures, `python -m flow.analysis.figures <block> <captures>`) and `flow/report/instance.py` (an instance's report).
+The flow's own use of them lies beside them: `flow/analysis/figures.py` (a block's figures, `python -m flow.analysis.figures <block> <captures>`) and `flow/report/instance.py` (an instance's report). The thesis's 3-D scenes are `docs/thesis/drawings/render_stackup.py`.
 
 ## One figure, two renderers
 
@@ -70,4 +72,4 @@ The flow's own report of an instance is `flow.report.instance` (`python -m flow 
 
 ## In another project
 
-The folder is copied into the other project's package (`visual/`), without its tests. It needs numpy and matplotlib, KLayout only to read a GDS, and Yosys with netlistsvg only for the HDL schematics.
+The folder is copied into the other project's package (`visual/`), without its tests. It needs numpy and matplotlib, KLayout only to read a GDS, Yosys with netlistsvg only for the HDL schematics, and Blender with the BlenderGDS add-on only for the cross-sections.
