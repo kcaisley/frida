@@ -54,6 +54,7 @@ from yaml import safe_load
 
 from flow import adc, capdac, comp, seqgen
 from flow.adc import Recipe
+from flow.analysis.eye import plot_scope_eye, plot_scope_response, plot_scope_timing
 from flow.analysis.figures import render
 from flow.analysis.io import (
     read_measurement,
@@ -902,7 +903,7 @@ def test_adc_comp_out_edge_eye(linux_gpib_interface: None) -> None:
     # the comparator's output folded per decision, over the conversion, and its delays (comp's specs)
     paths = [
         path
-        for figure in (comp.plot_scope_eye, comp.plot_scope_timing, comp.plot_scope_response)
+        for figure in (plot_scope_eye, plot_scope_timing, plot_scope_response)
         for path in render(figure(analysis), run_dir / f"msmt_adc01_2msps_{figure.__name__.removeprefix('plot_')}")
     ]
     bounds_s = analysis.delay_bounds_s
