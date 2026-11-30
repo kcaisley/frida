@@ -53,6 +53,7 @@ from yaml import safe_load
 from flow import adc, seqgen
 from flow.adc import Recipe
 from flow.analysis import calc
+from flow.analysis.eye import plot_symbol_eye, plot_word
 from flow.analysis.figures import render
 from flow.analysis.io import write_analysis
 from flow.analysis.plots import plot_waveforms
@@ -782,7 +783,7 @@ def test_serdes_output_words() -> None:
             # each word at each rate its own figure (seqgen's spec)
             for name, captures in captures_by_case.items():
                 word = seqgen.analyze_word(captures)
-                for path in render(seqgen.plot_word(word), run_dir / f"msmt_fpga_serdes_word_{name}"):
+                for path in render(plot_word(word), run_dir / f"msmt_fpga_serdes_word_{name}"):
                     print(f"Saved serializer output-word result: {path}")
     finally:
         try:
@@ -911,7 +912,7 @@ def test_serdes_symbol_eye() -> None:
         # each rate's eye its own figure (seqgen's spec)
         for name, captures in captures_by_rate.items():
             eye = seqgen.analyze_symbol_eye(captures)
-            for path in render(seqgen.plot_symbol_eye(eye), run_dir / f"msmt_fpga_serdes_symbol_eye_{name}"):
+            for path in render(plot_symbol_eye(eye), run_dir / f"msmt_fpga_serdes_symbol_eye_{name}"):
                 print(f"Saved serializer symbol eye: {path}")
     finally:
         try:

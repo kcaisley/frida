@@ -54,7 +54,13 @@ from yaml import safe_load
 
 from flow import adc, capdac, comp, seqgen
 from flow.adc import Recipe
-from flow.analysis.eye import plot_scope_eye, plot_scope_response, plot_scope_timing
+from flow.analysis.eye import (
+    plot_scope_bits,
+    plot_scope_eye,
+    plot_scope_response,
+    plot_scope_samples,
+    plot_scope_timing,
+)
 from flow.analysis.figures import render
 from flow.analysis.io import (
     read_measurement,
@@ -529,7 +535,7 @@ def test_physical_fastrx_matches_scope(
             write_measurement(h5_path, measurement)
             measurements.append(measurement)
             # COMP_OUT with each decision's decode, and both decoders' decisions (seqgen's specs)
-            for figure in (seqgen.plot_scope_samples, seqgen.plot_scope_bits):
+            for figure in (plot_scope_samples, plot_scope_bits):
                 render(figure(scope_analysis), run_dir / f"{stem}_{figure.__name__.removeprefix('plot_')}")
             # the codes the point's conversions end on at its one input (the ADC's spec)
             render(adc.plot_trajectory_codes(adc.analyze_decision_paths(measurement)), run_dir / f"{stem}_hist")
@@ -681,7 +687,7 @@ def test_adc_scan_boundary_capture(sequence: Recipe, symbol_rate: float, linux_g
     instrumented = measurements[0]
     assert isinstance(instrumented, MeasAdc)
     comparison = seqgen.analyze_scope_bits(instrumented)
-    for figure in (seqgen.plot_scope_samples, seqgen.plot_scope_bits):
+    for figure in (plot_scope_samples, plot_scope_bits):
         render(figure(comparison), run_dir / f"{figure.__name__.removeprefix('plot_')}")
     print(f"scope={comparison.scope_bit_string}, FastRX={comparison.fastrx_bit_string}; {run_dir}")
     assert comparison.mismatch_count == 0
