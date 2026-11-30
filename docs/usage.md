@@ -301,7 +301,7 @@ Without `watch=True`, this checks once and copies if finished. Transport failure
 
 ## Environment setup
 
-Clone with submodules (the libraries under `libs/`), create the environment, and run the software checks. The kits are repositories of their own, cloned side by side into a `pdk` folder beside the checkout (`../pdk/<kit>`, which the links in `pdk/` point to); a kit that is not there is not installed:
+Clone with submodules (the libraries under `libs/`), create the environment, and run the software checks. The kits are repositories of their own, cloned side by side into a `pdk` folder beside the checkout (`../pdk/<kit>`, the folder `pyproject.toml`'s `[tool.frida] kits` names; `pdk.<kit>` imports from there); a kit that is not there is not installed:
 
 ```bash
 git clone --recursive git@github.com:kcaisley/frida.git
