@@ -691,7 +691,7 @@ def test_adc_code_noise(amp_enable: bool) -> None:
     scope records, so no probe ground or scope supply touches the board. The
     scan goes to ``build/scan_adc/<timestamp>_adc_sequence_static``; beside the
     captures it draws each 4of8 capture's code spectrum (the ADC's record
-    figure, ``flow.adc.plots``: its white floor, its lines and the split of
+    figure, ``flow.analysis.spectrum``'s: its white floor, its lines and the split of
     its variance into lines and broadband noise marked) and each ADC's alias
     search for one interferer (its score over the candidate frequency and the
     strongest line at each rate). Select one case, for example::
@@ -704,6 +704,7 @@ def test_adc_code_noise(amp_enable: bool) -> None:
     from flow.adc import Recipe
     from flow.analysis.figures import render
     from flow.analysis.io import read_measurement
+    from flow.analysis.spectrum import analyze_interferer, plot_interferer, plot_interferer_lines, plot_noise_spectrum
     from flow.analysis.types import MeasAdc
     from flow.scans import runner
 
@@ -722,16 +723,16 @@ def test_adc_code_noise(amp_enable: bool) -> None:
     for adc_index, measurements in sorted(measurements_by_adc.items()):
         spectra = [adc.analyze_code_spectrum(measurement) for measurement in measurements]
         shown_spectra.extend(spectra)
-        interferers.append(adc.analyze_interferer(spectra))
+        interferers.append(analyze_interferer(spectra))
         for spectrum in spectra:
             print(
                 f"ADC{adc_index:02d} {spectrum.sample_rate_hz / 1e6:4g} MSPS: {spectrum.total_rms_lsb:.2f} LSB = "
                 f"{spectrum.narrowband_rms_lsb:.2f} lines ⊕ {spectrum.broadband_rms_lsb:.2f} broadband"
             )
             rate = f"{spectrum.sample_rate_hz / 1e6:g}".replace(".", "p")
-            render(adc.plot_noise_spectrum(spectrum), run_dir / f"adc{adc_index:02d}_{rate}msps_code_spectrum")
+            render(plot_noise_spectrum(spectrum), run_dir / f"adc{adc_index:02d}_{rate}msps_code_spectrum")
     for interferer in interferers:
-        for figure in (adc.plot_interferer(interferer), adc.plot_interferer_lines(interferer)):
+        for figure in (plot_interferer(interferer), plot_interferer_lines(interferer)):
             render(figure, run_dir / f"adc{interferer.index:02d}_{figure.name}")
     print(f"Scan and figures: {run_dir}")
     assert shown_spectra, "the scan holds no 4of8 captures"
