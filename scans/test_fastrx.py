@@ -585,7 +585,8 @@ def test_physical_fastrx_matches_scope(
         if daq is not None:
             try:
                 daq["gpio0"]["RST_B"] = 0
-                daq["gpio0"]["AMP_EN"] = 0
+                # Leave the THS4541 powered after a scan (owner, 2026-11-25).
+                daq["gpio0"]["AMP_EN"] = 1
                 daq["gpio0"]["RX_LOOPBACK"] = 0
                 daq["gpio0"]["SPI_LOOPBACK"] = 0
                 daq["gpio0"]["DBG_FIFO"] = 0
