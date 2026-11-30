@@ -66,6 +66,7 @@ from flow.analysis.io import (
     read_measurement,
     write_measurement,
 )
+from flow.analysis.noise import plot_noise_enob_rate, plot_noise_rate
 from flow.analysis.types import MeasAdc, MeasInfo
 from flow.scans import scan_adc, scan_adc_noctl
 from flow.scans.board import load_board_map
@@ -563,13 +564,13 @@ def test_physical_fastrx_matches_scope(
             )
 
         # each COMP-to-LOGIC timing's points in rate order: their noise and noise-equivalent ENOB
-        noises = [adc.analyze_noise(measurement) for measurement in measurements]
+        noises = [adc.analyze_code_noise(measurement) for measurement in measurements]
         for percent in sorted({noise.comparator_time_percent for noise in noises}):
             timing = sorted(
                 (noise for noise in noises if noise.comparator_time_percent == percent),
                 key=lambda noise: noise.sample_rate_hz,
             )
-            for figure in (adc.plot_noise_rate(timing), adc.plot_noise_enob_rate(timing)):
+            for figure in (plot_noise_rate(timing), plot_noise_enob_rate(timing)):
                 render(figure, run_dir / f"decision_variation_{percent:g}pct_{figure.name}")
 
         mismatched_points = [row for row in summary_rows if row["bit_mismatches"]]

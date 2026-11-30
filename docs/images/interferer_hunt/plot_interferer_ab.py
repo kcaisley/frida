@@ -11,7 +11,7 @@ Each run gets the chip's maps over sequence and rate (the ADCs' median ENOB, how
 plausible, how far the mean code moves) and each ADC's codes over the rate for the
 spectra's sequence (comp11110000_logic10000111);
 one extra figure overlays the three runs' code spectra (comp11110000_logic10000111)
-per rate. These runs have no scope records, so adc.analyze_noise cannot confirm
+per rate. These runs have no scope records, so adc.analyze_code_noise cannot confirm
 a readout by the scope/FastRX bit comparison; here a capture counts as a valid
 readout when FastRX lost no frames. Regenerate from the repository root (needs the scans under build/):
 
@@ -29,6 +29,7 @@ from flow import adc
 from flow.analysis import calc
 from flow.analysis.figures import render
 from flow.analysis.io import read_measurement, read_measurement_param, write_analysis
+from flow.analysis.noise import plot_codes_rate
 from flow.analysis.plots import PLOT_STYLE, save_figure, style_ticks
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -56,7 +57,7 @@ for run, folder in RUNS.items():
         # Scope-less captures: accept the readout when FastRX lost no frames.
         noise = [
             dataclasses.replace(
-                adc.analyze_noise(measurement),
+                adc.analyze_code_noise(measurement),
                 readout_valid=int(measurement.info.readbacks.get("fastrx_lost_count", -1)) == 0,
             )
             for measurement in measurements
@@ -90,7 +91,7 @@ for run, folder in RUNS.items():
             (noise for noise in all_noise if noise.index == adc_index and noise.sequence == SPECTRUM_SEQUENCE),
             key=lambda noise: noise.sample_rate_hz,
         )
-        render(adc.plot_codes_rate(shown), run_out / f"adc{adc_index:02d}_codes_rate")
+        render(plot_codes_rate(shown), run_out / f"adc{adc_index:02d}_codes_rate")
     print(f"{run}: {len(paths)} captures -> {run_out}")
 
 rates = sorted(next(iter(spectra.values())))
