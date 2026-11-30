@@ -192,7 +192,7 @@ It records one four-million-conversion sawtooth capture per ADC for transfer, co
 
 The ramp's own figures (`code_density`, `inl`, `dnl` among `python -m flow.analysis.figures adc <run>`'s) plot each ADC's uncalibrated code density and INL/DNL. It assumes uniform ramp occupancy, excludes eight conversions after each detected flyback and excludes saturated endpoints from linearity. It does not reconstruct absolute voltage or require CDAC files.
 
-The digital-calibration flow compares three ways to derive backend BOUT weights for ADC00 (`flow/adc/analysis.py`). `adc.analyze_calibration1` uses the direction-matched physical CDAC S-curves, `adc.analyze_calibration2` performs a nonnegative fit against the known ramp, and `adc.analyze_calibration3` extracts the all-zero/all-one prefix thresholds described by Hsu. None changes the analog ADC. The two ramp-derived methods use disjoint training and validation cycles, and the threshold method preserves nominal ratios once the measured steps become noise-limited.
+The digital-calibration flow compares three ways to derive backend BOUT weights for ADC00 (`flow/adc/analysis.py`'s wrappers of the calibration kind's, `flow/analysis/calibration`). `adc.analyze_calibration1` uses the direction-matched physical CDAC S-curves, `adc.analyze_calibration2` performs a nonnegative fit against the known ramp, and `adc.analyze_calibration3` extracts the all-zero/all-one prefix thresholds described by Hsu. None changes the analog ADC. The two ramp-derived methods use disjoint training and validation cycles, and the threshold method preserves nominal ratios once the measured steps become noise-limited.
 
 ```bash
 mkdir build/study_calibration && ln -s <ramp run> <cdac runs> <comparator runs> build/study_calibration/
