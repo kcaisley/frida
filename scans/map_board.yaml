@@ -80,9 +80,9 @@ boards:
       maximum_vin_cm_v: 1.2
       accepted_at_utc: "2026-08-05T00:41:25Z"
       accepted_source_summaries:
-        - build/loopback_diffamp/summary_20260804_045720.csv
-        - build/loopback_diffamp/summary_20260804_050701.csv
-        - build/loopback_diffamp/summary_20260805_023417.csv
+        - msmts/loopback_diffamp/summary_20260804_045720.csv
+        - msmts/loopback_diffamp/summary_20260804_050701.csv
+        - msmts/loopback_diffamp/summary_20260805_023417.csv
       small_signal_vdiff_relative_tolerance: 0.02
       large_signal_vdiff_relative_tolerance: 0.005
       polynomial_minimum_vin_cm_v: 0.4
@@ -134,11 +134,11 @@ boards:
         - -0.09553980829375305
         - -0.09831820788491424
       small_signal_source_summaries:
-        - build/loopback_diffamp/summary_20260804_043442.csv
-        - build/loopback_diffamp/summary_20260804_043934.csv
-        - build/loopback_diffamp/summary_20260804_044418.csv
-        - build/loopback_diffamp/summary_20260804_044810.csv
-        - build/loopback_diffamp/summary_20260805_023417.csv
+        - msmts/loopback_diffamp/summary_20260804_043442.csv
+        - msmts/loopback_diffamp/summary_20260804_043934.csv
+        - msmts/loopback_diffamp/summary_20260804_044418.csv
+        - msmts/loopback_diffamp/summary_20260804_044810.csv
+        - msmts/loopback_diffamp/summary_20260805_023417.csv
       vin_cm_supply_common_mode_v:
         - 0.1
         - 0.2
@@ -183,9 +183,9 @@ boards:
         - 0.043549676159792335
         - -0.09666518112842887
       polynomial_source_summaries:
-        - build/loopback_diffamp/summary_20260804_041440.csv
-        - build/loopback_diffamp/summary_20260804_050103.csv
-        - build/loopback_diffamp/summary_20260804_050351.csv
+        - msmts/loopback_diffamp/summary_20260804_041440.csv
+        - msmts/loopback_diffamp/summary_20260804_050103.csv
+        - msmts/loopback_diffamp/summary_20260804_050351.csv
       vin_cm_supply_offset_v: -0.01869217609031749
       vin_cm_supply_gain: 0.9993280269186272
 
