@@ -16,7 +16,7 @@ Run from the repository root with:
 noise spectra of its output codes.
 
 The run saves its raw waveform, a JSON summary, and a 16:9 Gaussian/FFT plot
-under ``build/test_noise/<timestamp>``. The ASIC rails are powered at 1.2 V with
+under ``msmts/test_noise/<timestamp>``. The ASIC rails are powered at 1.2 V with
 500 uA compliance before either input source is enabled. The AWG, VIN_CM, and
 ASIC supplies are disabled and reset to 0 V on every exit; changed scope
 settings are restored.
@@ -45,7 +45,7 @@ from flow.scans.scan_adc import convert_vdiff_input_to_awg_supply
 from flow.scans.scope import ScopeConns, scope_analysis, wait_for_scope_armed
 
 MAP_DIR = Path(__file__).resolve().parent
-OUTPUT_DIR = Path(__file__).resolve().parents[2] / "build" / "test_noise"
+OUTPUT_DIR = Path(__file__).resolve().parents[2] / "msmts" / "test_noise"
 
 TARGET_VDIFF_DC_V = 0.0
 TARGET_VIN_CM_V = 0.7
@@ -513,7 +513,7 @@ def test_input_chain_noise(
     the 20 MHz band. Two channels add their difference and common-mode average
     as derived traces, plotted separately from the single-ended traces. Each
     record is saved as an AnalysisScope with spectra, histograms, traces, and
-    a scope screenshot under ``build/test_noise/<timestamp>/<step>``. Select
+    a scope screenshot under ``msmts/test_noise/<timestamp>/<step>``. Select
     one step, for example::
 
         uv run pytest -q -s -m hw flow/scans/test_noise.py -k step1_floor
@@ -689,7 +689,7 @@ def test_adc_code_noise(amp_enable: bool) -> None:
     Runs the standard sequence scan (ADC00--03, seven 160-symbol recipes,
     2/6/10 MSPS, 100,000 conversions, 50 mV / 700 mV manual input) with no
     scope records, so no probe ground or scope supply touches the board. The
-    scan goes to ``build/scan_adc/<timestamp>_adc_sequence_static``; beside the
+    scan goes to ``msmts/scan_adc/<timestamp>_adc_sequence_static``; beside the
     captures it draws each 4of8 capture's code spectrum (the ADC's record
     figure, ``flow.analysis.spectrum``'s: its white floor, its lines and the split of
     its variance into lines and broadband noise marked) and each ADC's alias

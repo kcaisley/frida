@@ -54,7 +54,7 @@ def adc_sample_rate_static() -> Path:
     # Keep the bench active between cases; abort the current configuration on failure.
     run_dir = (
         BASE_PATH
-        / "build/scan_adc"
+        / "msmts/scan_adc"
         / (datetime.now().astimezone().strftime("%Y%m%d_%H%M%S") + "_adc_sample_rate_static")
     )
 
@@ -143,7 +143,7 @@ def adc_sequence_static(
     if run_dir is None:
         run_dir = (
             BASE_PATH
-            / "build/scan_adc"
+            / "msmts/scan_adc"
             / (datetime.now().astimezone().strftime("%Y%m%d_%H%M%S") + "_adc_sequence_static")
         )
     completed_paths = sorted(run_dir.glob("[0-9][0-9][0-9][0-9]_capture.h5")) if resume else []
@@ -209,7 +209,7 @@ def adc_activity_noise() -> Path:
 
     # Keep the bench active between cases; abort the current configuration on failure.
     run_dir = (
-        BASE_PATH / "build/scan_adc" / (datetime.now().astimezone().strftime("%Y%m%d_%H%M%S") + "_adc_activity_noise")
+        BASE_PATH / "msmts/scan_adc" / (datetime.now().astimezone().strftime("%Y%m%d_%H%M%S") + "_adc_activity_noise")
     )
 
     active = False
@@ -264,7 +264,7 @@ def adc_transfer_curve() -> Path:
         for template in templates
     ]
     run_dir = (
-        BASE_PATH / "build/scan_adc" / (datetime.now().astimezone().strftime("%Y%m%d_%H%M%S") + "_adc_transfer_curve")
+        BASE_PATH / "msmts/scan_adc" / (datetime.now().astimezone().strftime("%Y%m%d_%H%M%S") + "_adc_transfer_curve")
     )
 
     active = False
@@ -315,7 +315,7 @@ def adc_ramp_code_density() -> Path:
     )
     run_dir = (
         BASE_PATH
-        / "build/scan_adc"
+        / "msmts/scan_adc"
         / (datetime.now().astimezone().strftime("%Y%m%d_%H%M%S") + "_adc_ramp_code_density")
     )
 
@@ -353,7 +353,7 @@ def comp_common_mode() -> Path:
     maximum_v = 25.0e-3
     step_v = 100.0e-6
     conversions = 1_000
-    run_dir = BASE_PATH / "build/scan_comp" / datetime.now().astimezone().strftime("%Y%m%d_%H%M%S")
+    run_dir = BASE_PATH / "msmts/scan_comp" / datetime.now().astimezone().strftime("%Y%m%d_%H%M%S")
     variants = scan_comp.build_common_mode_variants(
         adc_indices=adc_indices,
         common_mode_values_v=common_mode_values_v,
@@ -375,7 +375,7 @@ def comp_sampling_noise() -> Path:
     maximum_v = 25.0e-3
     step_v = 100.0e-6
     conversions = 1_000
-    run_dir = BASE_PATH / "build/scan_comp" / datetime.now().astimezone().strftime("%Y%m%d_%H%M%S")
+    run_dir = BASE_PATH / "msmts/scan_comp" / datetime.now().astimezone().strftime("%Y%m%d_%H%M%S")
     variants = scan_comp.build_sampling_noise_variants(
         adc_indices=adc_indices,
         coupling_percentages=coupling_percentages,
@@ -402,7 +402,7 @@ def comp_sampling_noise_repair() -> Path:
         (1, 100.0, "track"),
         (2, 75.0, "track"),
     }
-    run_dir = BASE_PATH / "build/scan_comp" / datetime.now().astimezone().strftime("%Y%m%d_%H%M%S")
+    run_dir = BASE_PATH / "msmts/scan_comp" / datetime.now().astimezone().strftime("%Y%m%d_%H%M%S")
     variants = scan_comp.build_sampling_noise_variants(
         adc_indices=adc_indices,
         coupling_percentages=coupling_percentages,
@@ -422,7 +422,7 @@ def cdac_cap_mismatch() -> Path:
     adc_indices = (0, 1, 2, 3)
     coarse_step_v = 1.0e-3
     coarse_trials = 128
-    run_dir = BASE_PATH / "build/scan_cdac" / datetime.now().astimezone().strftime("%Y%m%d_%H%M%S")
+    run_dir = BASE_PATH / "msmts/scan_cdac" / datetime.now().astimezone().strftime("%Y%m%d_%H%M%S")
     variants = scan_cdac.build_capacitor_variants(
         adc_indices=adc_indices,
         coarse_step_v=coarse_step_v,
@@ -442,7 +442,7 @@ def cdac_cap_mismatch_diagnostic_repair() -> Path:
         (2, "n", 4, "1to0", 1),
         (3, "p", 9, "0to1", 0),
     }
-    run_dir = BASE_PATH / "build/scan_cdac" / datetime.now().astimezone().strftime("%Y%m%d_%H%M%S")
+    run_dir = BASE_PATH / "msmts/scan_cdac" / datetime.now().astimezone().strftime("%Y%m%d_%H%M%S")
     variants = scan_cdac.build_capacitor_variants(
         adc_indices=adc_indices,
         coarse_step_v=coarse_step_v,
@@ -475,7 +475,7 @@ def cdac_cap_mismatch_calibration_boundary_repair() -> Path:
         (3, "n", 10, "0to1", 1),
         (3, "p", 10, "1to0", 1),
     }
-    run_dir = BASE_PATH / "build/scan_cdac" / datetime.now().astimezone().strftime("%Y%m%d_%H%M%S")
+    run_dir = BASE_PATH / "msmts/scan_cdac" / datetime.now().astimezone().strftime("%Y%m%d_%H%M%S")
     variants = scan_cdac.build_capacitor_variants(
         adc_indices=adc_indices,
         coarse_step_v=coarse_step_v,

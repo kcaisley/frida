@@ -5,7 +5,7 @@ ADC scan run alongside the capture (aliases unfolded within
 6-9 MHz); the capture's amplitude spectral density is then read at f0, 2f0,
 and 3f0 against its 6.5-10.5 MHz median floor. Run from the repository root:
 
-    uv run python docs/images/interferer_hunt/hunt_check.py build/test_noise/<stamp>/<step>/fast.h5 <trace> build/scan_adc/<stamp>_adc_sequence_static
+    uv run python docs/images/interferer_hunt/hunt_check.py msmts/test_noise/<stamp>/<step>/fast.h5 <trace> msmts/scan_adc/<stamp>_adc_sequence_static
 """
 
 import glob

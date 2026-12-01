@@ -80,7 +80,7 @@ def test_adc_targets_reproduce_accepted_campaign_shapes(
     positions = [position for _params, position in captured_calls]
 
     assert result == captured_run_dirs[-1]
-    assert result.parent == runner.BASE_PATH / "build/scan_adc"
+    assert result.parent == runner.BASE_PATH / "msmts/scan_adc"
     total = {"adc_activity_noise": 6}.get(family, expected_count)
     assert len(variants) == total
     assert result.name.endswith("_" + family)
@@ -221,7 +221,7 @@ def test_comparator_repair_target_owns_the_accepted_curve_selection(monkeypatch)
     }
     assert captured["variants"] == [sentinel]
     assert captured["capture_scope_per_curve"] is False
-    assert result.parent == runner.BASE_PATH / "build/scan_comp"
+    assert result.parent == runner.BASE_PATH / "msmts/scan_comp"
 
 
 @pytest.mark.parametrize(
@@ -280,7 +280,7 @@ def test_cdac_repair_targets_own_the_accepted_curve_selections(
 
     assert captured["builder"]["selected_curves"] == expected_curves
     assert captured["capture_scope_per_curve"] is False
-    assert result.parent == runner.BASE_PATH / "build/scan_cdac"
+    assert result.parent == runner.BASE_PATH / "msmts/scan_cdac"
 
 
 def test_main_requires_and_dispatches_one_named_target(monkeypatch, tmp_path) -> None:

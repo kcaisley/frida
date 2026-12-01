@@ -10,7 +10,7 @@ CH2--CH4 (the standard hookup declared in the test).
 
 The first 17 scope decisions are compared bit-for-bit with the first FastRX
 word. Every scope waveform, ADC conversion record, and noise histogram is
-saved under a new ``build/test_fastrx/<timestamp>`` directory.
+saved under a new ``msmts/test_fastrx/<timestamp>`` directory.
 
 Run the quick physical smoke point:
 
@@ -88,7 +88,7 @@ from flow.scans.scope import (
 from flow.scans.seqgen import build_fastrx_capture_pattern, convert_params_to_seqgen_fmt
 
 MAP_DIR = Path(__file__).resolve().parent
-OUTPUT_DIR = Path(__file__).resolve().parents[2] / "build" / "test_fastrx"
+OUTPUT_DIR = Path(__file__).resolve().parents[2] / "msmts" / "test_fastrx"
 
 BOARD_ID = 0
 ADC_INDEX = 1

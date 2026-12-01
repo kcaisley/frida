@@ -17,7 +17,7 @@ Run from the repository root after programming the serializer firmware:
 
 The three Keithley 2400s power VDD_A, VDD_D, and VDD_DAC during the test.
 Their outputs are disabled and reset to 0 V when the test exits.
-Scope captures are saved under ``build/test_serdes/<timestamp>``.
+Scope captures are saved under ``msmts/test_serdes/<timestamp>``.
 
 For manually supplied hardware with the four sequencer clocks on CH1--CH4
 (INIT, SAMP, COMP, LOGIC), capture the named ADC recipes instead:
@@ -91,7 +91,7 @@ comparison_sequences = tuple(
 MAP_PATH = Path(__file__).resolve().parent / "map_fpga.yaml"
 SCOPE_MAP_PATH = Path(__file__).resolve().parent / "map_scope.yaml"
 SMU_MAP_PATH = Path(__file__).resolve().parent / "map_smu.yaml"
-OUTPUT_DIR = Path(__file__).resolve().parents[2] / "build" / "test_serdes"
+OUTPUT_DIR = Path(__file__).resolve().parents[2] / "msmts" / "test_serdes"
 SCOPE_BANDWIDTH_HZ = 2.0e9
 SCOPE_VERTICAL_SCALE_V = 0.2
 # These 16 requested symbol rates cause the selector to exercise Si570 inputs

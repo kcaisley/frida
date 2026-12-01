@@ -24,8 +24,8 @@ ROOT = Path(__file__).resolve().parents[3]
 OUT_DIR = ROOT / "build/adc_code_noise_spectra"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 RUNS = {
-    "scope-less run 19:55": ROOT / "build/scan_adc/20261008_195543_adc_sequence_static",
-    "scope re-run 20:41": ROOT / "build/scan_adc/20261008_204141_adc_sequence_static",
+    "scope-less run 19:55": ROOT / "msmts/scan_adc/20261008_195543_adc_sequence_static",
+    "scope re-run 20:41": ROOT / "msmts/scan_adc/20261008_204141_adc_sequence_static",
 }
 SEQUENCE = Recipe.SYMBOL160_INIT4_SAMP20_COMP11110000_LOGIC10000111
 SEGMENT = 8192  # Welch segment: 244 Hz bins at 2 MSPS, 1.2 kHz at 10 MSPS

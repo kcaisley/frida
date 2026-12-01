@@ -2,7 +2,7 @@
 
 The captures were plotted by flow/scans/test_noise.py when taken; this redraws
 the ones the interferer-hunt deck shows from their saved slow and fast
-AnalysisScope records under build/test_noise, with the same plot_spectrum call,
+AnalysisScope records under msmts/test_noise, with the same plot_spectrum call,
 into this directory. Run from the repository root (needs the captures):
 
     uv run python docs/images/interferer_hunt/plot_scope_spectra.py
@@ -59,7 +59,7 @@ KIND_TITLES = {
 for capture, kind, title, name in FIGURES:
     scopes = []
     for record in ("slow", "fast"):
-        scope = read_analysis(ROOT / "build/test_noise" / capture / f"{record}.h5")
+        scope = read_analysis(ROOT / "msmts/test_noise" / capture / f"{record}.h5")
         assert isinstance(scope, AnalysisScope)
         scopes.append(scope)
     traces = [

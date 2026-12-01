@@ -39,7 +39,7 @@ def test_hardware_output_directories_match_test_modules() -> None:
         "test_fastrx",
         "test_serdes",
     }
-    assert {path.parent.name for path in output_directories} == {"build"}
+    assert {path.parent.name for path in output_directories} == {"msmts"}
 
 
 def test_analytical_fastrx_capture_uses_unrotated_comp_edges() -> None:

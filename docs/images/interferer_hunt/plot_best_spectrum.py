@@ -42,7 +42,7 @@ def case_key(path: Path) -> tuple[int, str, float]:
 
 best = None
 for run, folder in CLEAN.items():
-    for path in sorted((ROOT / "build/scan_adc" / folder).glob("*_capture.h5")):
+    for path in sorted((ROOT / "msmts/scan_adc" / folder).glob("*_capture.h5")):
         measurement = read_measurement(path)
         std = float(measurement.dout.astype(np.float64).std())
         # Below the 0.29-LSB quantization floor means stuck conversions (the 6/8 and
@@ -53,7 +53,7 @@ for run, folder in CLEAN.items():
             best = (std, run, path, measurement)
 std, run, path, measurement = best
 key = case_key(path)
-dirty_path = next(p for p in sorted((ROOT / "build/scan_adc" / DIRTY[1]).glob("*_capture.h5")) if case_key(p) == key)
+dirty_path = next(p for p in sorted((ROOT / "msmts/scan_adc" / DIRTY[1]).glob("*_capture.h5")) if case_key(p) == key)
 dirty = read_measurement(dirty_path)
 
 rate = measurement.sample_rate_hz

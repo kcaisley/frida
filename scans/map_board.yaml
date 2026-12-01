@@ -199,28 +199,28 @@ boards:
         vin_cm_v: 0.8
         accepted_at_utc: "2026-08-04T04:25:19Z"
         source_hdf5_globs:
-          - build/scan_comp/20260804_051653/*adc00*.h5
+          - msmts/scan_comp/20260804_051653/*adc00*.h5
       1:
         offset_v: 0.00985263157894737
         noise_sigma_v: 0.00044458202336662815
         vin_cm_v: 0.8
         accepted_at_utc: "2026-08-04T04:25:19Z"
         source_hdf5_globs:
-          - build/scan_comp/20260804_053759/*adc01*.h5
+          - msmts/scan_comp/20260804_053759/*adc01*.h5
       2:
         offset_v: 0.010177570093457944
         noise_sigma_v: 0.00046171819651938664
         vin_cm_v: 0.8
         accepted_at_utc: "2026-08-04T04:25:19Z"
         source_hdf5_globs:
-          - build/scan_comp/20260804_051653/*adc02*.h5
+          - msmts/scan_comp/20260804_051653/*adc02*.h5
       3:
         offset_v: 0.01196334830878979
         noise_sigma_v: 0.0003614842917818984
         vin_cm_v: 0.8
         accepted_at_utc: "2026-08-04T04:25:19Z"
         source_hdf5_globs:
-          - build/scan_comp/20260804_054953/*adc03*.h5
+          - msmts/scan_comp/20260804_054953/*adc03*.h5
 
     # Manually accepted, acquisition-planning-only scale between the PEX CDAC
     # step and the direction-averaged measured C0 step. These values center
@@ -232,13 +232,13 @@ boards:
         scale_by_diffcaps: [0.8230766558822209, 0.8087373278916857]
         accepted_at_utc: "2026-08-04T11:22:00+02:00"
         source_hdf5_globs:
-          - build/scan_cdac/20260804_103656/*adc00*.h5
+          - msmts/scan_cdac/20260804_103656/*adc00*.h5
       2:
         scale_by_diffcaps: [1.061691094905829, 1.041627104743899]
         accepted_at_utc: "2026-08-04T10:36:00+02:00"
         source_hdf5_globs:
-          - build/scan_cdac/20260804_100358/*adc02*.h5
-          - build/scan_cdac/20260804_101107/*adc02*.h5
+          - msmts/scan_cdac/20260804_100358/*adc02*.h5
+          - msmts/scan_cdac/20260804_101107/*adc02*.h5
 
     # Two-stage delay settings grouped by complete sequence length and first
     # COMP rising edge. All catalogue sequences have 17 edges eight symbols

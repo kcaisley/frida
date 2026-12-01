@@ -41,7 +41,7 @@ from flow.scans.scan_adc import convert_vdiff_input_to_awg_supply
 from flow.scans.scope import ScopeConns, scope_analysis, scope_wave, wait_for_scope_armed
 
 MAP_DIR = Path(__file__).resolve().parent
-OUTPUT_DIR = Path(__file__).resolve().parents[2] / "build" / "test_diffamp"
+OUTPUT_DIR = Path(__file__).resolve().parents[2] / "msmts" / "test_diffamp"
 
 AWG_FREQUENCY_HZ = 1.0e6
 VIN_CM_CURRENT_LIMIT_A = 10.0e-3

@@ -54,6 +54,7 @@ xrun.key
 
 # Cocotb and general build output
 build/
+msmts/
 sim_build/
 
 # Vivado and FPGA output

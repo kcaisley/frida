@@ -53,7 +53,7 @@ SPECTRUM_SEQUENCE = adc.Recipe.SYMBOL160_INIT4_SAMP20_COMP11110000_LOGIC10000111
 spectra: dict[str, dict[float, dict[int, tuple[np.ndarray, np.ndarray, float]]]] = {}
 for run, folder in RUNS.items():
     run_out = OUT_DIR / run.split(":")[0]
-    paths = sorted((ROOT / "build/scan_adc" / folder).glob("[0-9][0-9][0-9][0-9]_capture.h5"))
+    paths = sorted((ROOT / "msmts/scan_adc" / folder).glob("[0-9][0-9][0-9][0-9]_capture.h5"))
     paths_by_adc: dict[int, list[Path]] = {}
     for path in paths:
         paths_by_adc.setdefault(read_measurement_param(path).observed_adc, []).append(path)
