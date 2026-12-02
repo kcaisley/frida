@@ -1,11 +1,3 @@
-[submodule "libs/Hdl21"]
-	path = libs/Hdl21
-	url = git@github.com:kcaisley/Hdl21.git
-	branch = main
-[submodule "libs/Vlsir"]
-	path = libs/Vlsir
-	url = git@github.com:kcaisley/Vlsir.git
-	branch = main
 [submodule "libs/basil"]
 	path = libs/basil
 	url = https://github.com/SiLab-Bonn/basil.git
