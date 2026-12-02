@@ -1,0 +1,2016 @@
+<svg class="drawn" role="img" aria-label="comp_energy_noise" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 425.99952 289.19952" xmlns="http://www.w3.org/2000/svg" version="1.1"><g id="comp_energy_noise-figure_1">
+  <g id="comp_energy_noise-patch_1">
+   <path d="M 0 289.19952 
+L 425.99952 289.19952 
+L 425.99952 0 
+L 0 0 
+L 0 289.19952 
+z
+" style="fill: none"/>
+  </g>
+  <g id="comp_energy_noise-axes_1">
+   <g id="comp_energy_noise-patch_2">
+    <path d="M 39.548 261.65152 
+L 422.39952 261.65152 
+L 422.39952 3.6 
+L 39.548 3.6 
+L 39.548 261.65152 
+z
+" style="fill: none"/>
+   </g>
+   <g id="comp_energy_noise-matplotlib.axis_1">
+    <g id="comp_energy_noise-xtick_1">
+     <g id="comp_energy_noise-line2d_1">
+      <defs>
+       <path id="comp_energy_noise-mc8aa93bdd8" d="M 0 0 
+L 0 -3 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#comp_energy_noise-mc8aa93bdd8" x="173.348864" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_2">
+      <defs>
+       <path id="comp_energy_noise-m473118edfb" d="M 0 0 
+L 0 3 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#comp_energy_noise-m473118edfb" x="173.348864" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-text_1">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="173.348864" y="271.59952" transform="rotate(-0 173.348864 271.59952)">100</text>
+     </g>
+    </g>
+    <g id="comp_energy_noise-xtick_2">
+     <g id="comp_energy_noise-line2d_3">
+      <g>
+       <use xlink:href="#comp_energy_noise-mc8aa93bdd8" x="364.774624" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_4">
+      <g>
+       <use xlink:href="#comp_energy_noise-m473118edfb" x="364.774624" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-text_2">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="364.774624" y="271.59952" transform="rotate(-0 364.774624 271.59952)">1000</text>
+     </g>
+    </g>
+    <g id="comp_energy_noise-xtick_3">
+     <g id="comp_energy_noise-line2d_5">
+      <defs>
+       <path id="comp_energy_noise-m5e201e3457" d="M 0 0 
+L 0 -1.5 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#comp_energy_noise-m5e201e3457" x="39.548" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_6">
+      <defs>
+       <path id="comp_energy_noise-m49f8da7bb9" d="M 0 0 
+L 0 1.5 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#comp_energy_noise-m49f8da7bb9" x="39.548" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-xtick_4">
+     <g id="comp_energy_noise-line2d_7">
+      <g>
+       <use xlink:href="#comp_energy_noise-m5e201e3457" x="73.256403" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_8">
+      <g>
+       <use xlink:href="#comp_energy_noise-m49f8da7bb9" x="73.256403" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-xtick_5">
+     <g id="comp_energy_noise-line2d_9">
+      <g>
+       <use xlink:href="#comp_energy_noise-m5e201e3457" x="97.172896" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_10">
+      <g>
+       <use xlink:href="#comp_energy_noise-m49f8da7bb9" x="97.172896" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-xtick_6">
+     <g id="comp_energy_noise-line2d_11">
+      <g>
+       <use xlink:href="#comp_energy_noise-m5e201e3457" x="115.723969" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_12">
+      <g>
+       <use xlink:href="#comp_energy_noise-m49f8da7bb9" x="115.723969" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-xtick_7">
+     <g id="comp_energy_noise-line2d_13">
+      <g>
+       <use xlink:href="#comp_energy_noise-m5e201e3457" x="130.881299" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_14">
+      <g>
+       <use xlink:href="#comp_energy_noise-m49f8da7bb9" x="130.881299" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-xtick_8">
+     <g id="comp_energy_noise-line2d_15">
+      <g>
+       <use xlink:href="#comp_energy_noise-m5e201e3457" x="143.696639" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_16">
+      <g>
+       <use xlink:href="#comp_energy_noise-m49f8da7bb9" x="143.696639" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-xtick_9">
+     <g id="comp_energy_noise-line2d_17">
+      <g>
+       <use xlink:href="#comp_energy_noise-m5e201e3457" x="154.797791" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_18">
+      <g>
+       <use xlink:href="#comp_energy_noise-m49f8da7bb9" x="154.797791" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-xtick_10">
+     <g id="comp_energy_noise-line2d_19">
+      <g>
+       <use xlink:href="#comp_energy_noise-m5e201e3457" x="164.589702" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_20">
+      <g>
+       <use xlink:href="#comp_energy_noise-m49f8da7bb9" x="164.589702" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-xtick_11">
+     <g id="comp_energy_noise-line2d_21">
+      <g>
+       <use xlink:href="#comp_energy_noise-m5e201e3457" x="230.97376" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_22">
+      <g>
+       <use xlink:href="#comp_energy_noise-m49f8da7bb9" x="230.97376" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-xtick_12">
+     <g id="comp_energy_noise-line2d_23">
+      <g>
+       <use xlink:href="#comp_energy_noise-m5e201e3457" x="264.682163" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_24">
+      <g>
+       <use xlink:href="#comp_energy_noise-m49f8da7bb9" x="264.682163" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-xtick_13">
+     <g id="comp_energy_noise-line2d_25">
+      <g>
+       <use xlink:href="#comp_energy_noise-m5e201e3457" x="288.598656" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_26">
+      <g>
+       <use xlink:href="#comp_energy_noise-m49f8da7bb9" x="288.598656" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-xtick_14">
+     <g id="comp_energy_noise-line2d_27">
+      <g>
+       <use xlink:href="#comp_energy_noise-m5e201e3457" x="307.149729" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_28">
+      <g>
+       <use xlink:href="#comp_energy_noise-m49f8da7bb9" x="307.149729" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-xtick_15">
+     <g id="comp_energy_noise-line2d_29">
+      <g>
+       <use xlink:href="#comp_energy_noise-m5e201e3457" x="322.307059" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_30">
+      <g>
+       <use xlink:href="#comp_energy_noise-m49f8da7bb9" x="322.307059" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-xtick_16">
+     <g id="comp_energy_noise-line2d_31">
+      <g>
+       <use xlink:href="#comp_energy_noise-m5e201e3457" x="335.122399" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_32">
+      <g>
+       <use xlink:href="#comp_energy_noise-m49f8da7bb9" x="335.122399" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-xtick_17">
+     <g id="comp_energy_noise-line2d_33">
+      <g>
+       <use xlink:href="#comp_energy_noise-m5e201e3457" x="346.223551" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_34">
+      <g>
+       <use xlink:href="#comp_energy_noise-m49f8da7bb9" x="346.223551" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-xtick_18">
+     <g id="comp_energy_noise-line2d_35">
+      <g>
+       <use xlink:href="#comp_energy_noise-m5e201e3457" x="356.015462" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_36">
+      <g>
+       <use xlink:href="#comp_energy_noise-m49f8da7bb9" x="356.015462" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-xtick_19">
+     <g id="comp_energy_noise-line2d_37">
+      <g>
+       <use xlink:href="#comp_energy_noise-m5e201e3457" x="422.39952" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_38">
+      <g>
+       <use xlink:href="#comp_energy_noise-m49f8da7bb9" x="422.39952" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-text_3">
+     <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="230.97376" y="283.59952" transform="rotate(-0 230.97376 283.59952)">Input-referred noise (µV)</text>
+    </g>
+   </g>
+   <g id="comp_energy_noise-matplotlib.axis_2">
+    <g id="comp_energy_noise-ytick_1">
+     <g id="comp_energy_noise-line2d_39">
+      <defs>
+       <path id="comp_energy_noise-m950a1bb393" d="M 0 0 
+L 3 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#comp_energy_noise-m950a1bb393" x="39.548" y="240.085736" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_40">
+      <defs>
+       <path id="comp_energy_noise-m6c4c802c59" d="M 0 0 
+L -3 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#comp_energy_noise-m6c4c802c59" x="422.39952" y="240.085736" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-text_4">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="36.048" y="243.309736" transform="rotate(-0 36.048 243.309736)">10</text>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_2">
+     <g id="comp_energy_noise-line2d_41">
+      <g>
+       <use xlink:href="#comp_energy_noise-m950a1bb393" x="39.548" y="168.445752" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_42">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6c4c802c59" x="422.39952" y="168.445752" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-text_5">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="36.048" y="171.669752" transform="rotate(-0 36.048 171.669752)">100</text>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_3">
+     <g id="comp_energy_noise-line2d_43">
+      <g>
+       <use xlink:href="#comp_energy_noise-m950a1bb393" x="39.548" y="96.805768" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_44">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6c4c802c59" x="422.39952" y="96.805768" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-text_6">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="36.048" y="100.029768" transform="rotate(-0 36.048 100.029768)">1000</text>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_4">
+     <g id="comp_energy_noise-line2d_45">
+      <g>
+       <use xlink:href="#comp_energy_noise-m950a1bb393" x="39.548" y="25.165784" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_46">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6c4c802c59" x="422.39952" y="25.165784" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-text_7">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="36.048" y="28.389784" transform="rotate(-0 36.048 28.389784)">10000</text>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_5">
+     <g id="comp_energy_noise-line2d_47">
+      <defs>
+       <path id="comp_energy_noise-m6f4f602c95" d="M 0 0 
+L 1.5 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_48">
+      <defs>
+       <path id="comp_energy_noise-m7ca9f89fdc" d="M 0 0 
+L -1.5 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_6">
+     <g id="comp_energy_noise-line2d_49">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="255.978977" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_50">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="255.978977" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_7">
+     <g id="comp_energy_noise-line2d_51">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="251.18291" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_52">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="251.18291" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_8">
+     <g id="comp_energy_noise-line2d_53">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="247.028368" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_54">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="247.028368" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_9">
+     <g id="comp_energy_noise-line2d_55">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="243.363802" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_56">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="243.363802" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_10">
+     <g id="comp_energy_noise-line2d_57">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="218.519952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_58">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="218.519952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_11">
+     <g id="comp_energy_noise-line2d_59">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="205.904777" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_60">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="205.904777" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_12">
+     <g id="comp_energy_noise-line2d_61">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="196.954168" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_62">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="196.954168" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_13">
+     <g id="comp_energy_noise-line2d_63">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="190.011536" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_64">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="190.011536" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_14">
+     <g id="comp_energy_noise-line2d_65">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="184.338993" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_66">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="184.338993" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_15">
+     <g id="comp_energy_noise-line2d_67">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="179.542926" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_68">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="179.542926" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_16">
+     <g id="comp_energy_noise-line2d_69">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="175.388384" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_70">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="175.388384" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_17">
+     <g id="comp_energy_noise-line2d_71">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="171.723818" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_72">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="171.723818" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_18">
+     <g id="comp_energy_noise-line2d_73">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="146.879968" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_74">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="146.879968" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_19">
+     <g id="comp_energy_noise-line2d_75">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="134.264793" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_76">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="134.264793" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_20">
+     <g id="comp_energy_noise-line2d_77">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="125.314184" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_78">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="125.314184" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_21">
+     <g id="comp_energy_noise-line2d_79">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="118.371552" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_80">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="118.371552" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_22">
+     <g id="comp_energy_noise-line2d_81">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="112.699009" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_82">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="112.699009" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_23">
+     <g id="comp_energy_noise-line2d_83">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="107.902942" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_84">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="107.902942" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_24">
+     <g id="comp_energy_noise-line2d_85">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="103.7484" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_86">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="103.7484" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_25">
+     <g id="comp_energy_noise-line2d_87">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="100.083834" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_88">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="100.083834" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_26">
+     <g id="comp_energy_noise-line2d_89">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="75.239984" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_90">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="75.239984" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_27">
+     <g id="comp_energy_noise-line2d_91">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="62.624809" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_92">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="62.624809" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_28">
+     <g id="comp_energy_noise-line2d_93">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="53.6742" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_94">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="53.6742" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_29">
+     <g id="comp_energy_noise-line2d_95">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="46.731568" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_96">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="46.731568" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_30">
+     <g id="comp_energy_noise-line2d_97">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="41.059025" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_98">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="41.059025" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_31">
+     <g id="comp_energy_noise-line2d_99">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="36.262958" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_100">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="36.262958" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_32">
+     <g id="comp_energy_noise-line2d_101">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="32.108416" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_102">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="32.108416" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_33">
+     <g id="comp_energy_noise-line2d_103">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="28.44385" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_104">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="28.44385" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-ytick_34">
+     <g id="comp_energy_noise-line2d_105">
+      <g>
+       <use xlink:href="#comp_energy_noise-m6f4f602c95" x="39.548" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="comp_energy_noise-line2d_106">
+      <g>
+       <use xlink:href="#comp_energy_noise-m7ca9f89fdc" x="422.39952" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="comp_energy_noise-text_8">
+     <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="10.048" y="132.62576" transform="rotate(-90 10.048 132.62576)">Energy per decision (fJ)</text>
+    </g>
+   </g>
+   <g id="comp_energy_noise-patch_3">
+    <path d="M 39.548 261.65152 
+L 39.548 3.6 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="comp_energy_noise-patch_4">
+    <path d="M 422.39952 261.65152 
+L 422.39952 3.6 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="comp_energy_noise-patch_5">
+    <path d="M 39.548 261.65152 
+L 422.39952 261.65152 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="comp_energy_noise-patch_6">
+    <path d="M 39.548 3.6 
+L 422.39952 3.6 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_1">
+    <path d="M 317.423473 215.204322 
+L 319.923473 210.204322 
+L 314.923473 210.204322 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 358.557237 225.39841 
+L 361.057237 220.39841 
+L 356.057237 220.39841 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 264.451111 191.327452 
+L 266.951111 186.327452 
+L 261.951111 186.327452 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_2">
+    <path d="M 375.350474 229.671274 
+L 378.886008 226.13574 
+L 375.350474 222.600206 
+L 371.81494 226.13574 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 315.924922 218.741704 
+L 319.460456 215.20617 
+L 315.924922 211.670637 
+L 312.389388 215.20617 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 282.433913 194.03476 
+L 285.969447 190.499226 
+L 282.433913 186.963692 
+L 278.898379 190.499226 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_3">
+    <path d="M 285.361986 123.200786 
+L 290.361986 123.200786 
+L 290.361986 118.200786 
+L 285.361986 118.200786 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 329.770719 182.899118 
+L 334.770719 182.899118 
+L 334.770719 177.899118 
+L 329.770719 177.899118 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 315.393033 118.193104 
+L 320.393033 118.193104 
+L 320.393033 113.193104 
+L 315.393033 113.193104 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 345.132041 208.443575 
+L 350.132041 208.443575 
+L 350.132041 203.443575 
+L 345.132041 203.443575 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 303.571442 125.165083 
+L 308.571442 125.165083 
+L 308.571442 120.165083 
+L 303.571442 120.165083 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 374.44277 220.288509 
+L 379.44277 220.288509 
+L 379.44277 215.288509 
+L 374.44277 215.288509 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_4">
+    <defs>
+     <path id="comp_energy_noise-C0_0_531d1b24e6" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#comp_energy_noise-C0_0_531d1b24e6" x="311.962662" y="175.558586" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C0_0_531d1b24e6" x="165.567859" y="85.76244" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C0_0_531d1b24e6" x="361.473429" y="225.849245" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C0_0_531d1b24e6" x="130.938001" y="55.098858" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C0_0_531d1b24e6" x="281.057075" y="191.601205" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C0_0_531d1b24e6" x="227.574577" y="128.27751" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C0_0_531d1b24e6" x="316.516461" y="215.959602" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C0_0_531d1b24e6" x="195.861161" y="107.580685" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_5">
+    <defs>
+     <path id="comp_energy_noise-C1_0_11fe38b353" d="M -1.25 2.5 
+L 0 1.25 
+L 1.25 2.5 
+L 2.5 1.25 
+L 1.25 -0 
+L 2.5 -1.25 
+L 1.25 -2.5 
+L 0 -1.25 
+L -1.25 -2.5 
+L -2.5 -1.25 
+L -1.25 0 
+L -2.5 1.25 
+z
+"/>
+    </defs>
+    <use xlink:href="#comp_energy_noise-C1_0_11fe38b353" x="329.797065" y="184.106945" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C1_0_11fe38b353" x="302.384138" y="111.839192" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C1_0_11fe38b353" x="390.873799" y="198.490436" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C1_0_11fe38b353" x="288.266633" y="156.306423" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C1_0_11fe38b353" x="311.412095" y="106.485305" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C1_0_11fe38b353" x="273.729795" y="103.328923" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_6">
+    <path d="M 378.584615 222.498833 
+L 376.084615 227.498833 
+L 381.084615 227.498833 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 260.705954 189.720625 
+L 258.205954 194.720625 
+L 263.205954 194.720625 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 301.457157 192.376917 
+L 298.957157 197.376917 
+L 303.957157 197.376917 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 321.820663 210.889047 
+L 319.320663 215.889047 
+L 324.320663 215.889047 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 273.263052 185.551679 
+L 270.763052 190.551679 
+L 275.763052 190.551679 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 279.08175 191.388727 
+L 276.58175 196.388727 
+L 281.58175 196.388727 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_7">
+    <path d="M 167.419805 117.426391 
+L 164.919805 122.426391 
+L 169.919805 122.426391 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 140.084995 98.309961 
+L 137.584995 103.309961 
+L 142.584995 103.309961 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 120.122439 77.278685 
+L 117.622439 82.278685 
+L 122.622439 82.278685 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 202.794384 141.469821 
+L 200.294384 146.469821 
+L 205.294384 146.469821 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 119.508516 77.416023 
+L 117.008516 82.416023 
+L 122.008516 82.416023 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 137.688695 98.643332 
+L 135.188695 103.643332 
+L 140.188695 103.643332 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 228.945781 160.82738 
+L 226.445781 165.82738 
+L 231.445781 165.82738 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 119.401525 74.580509 
+L 116.901525 79.580509 
+L 121.901525 79.580509 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 138.93459 95.820319 
+L 136.43459 100.820319 
+L 141.43459 100.820319 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 200.456105 138.588841 
+L 197.956105 143.588841 
+L 202.956105 143.588841 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 169.382297 120.312612 
+L 166.882297 125.312612 
+L 171.882297 125.312612 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 325.397501 168.246516 
+L 322.897501 173.246516 
+L 327.897501 173.246516 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 228.766892 160.096476 
+L 226.266892 165.096476 
+L 231.266892 165.096476 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 228.205474 162.268531 
+L 225.705474 167.268531 
+L 230.705474 167.268531 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 240.50536 160.161058 
+L 238.00536 165.161058 
+L 243.00536 165.161058 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 171.185652 120.211032 
+L 168.685652 125.211032 
+L 173.685652 125.211032 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 203.023989 140.761869 
+L 200.523989 145.761869 
+L 205.523989 145.761869 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 288.991407 155.552816 
+L 286.491407 160.552816 
+L 291.491407 160.552816 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 230.970444 129.162384 
+L 228.470444 134.162384 
+L 233.470444 134.162384 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 228.880888 158.828144 
+L 226.380888 163.828144 
+L 231.380888 163.828144 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_8">
+    <path d="M 260.356974 160.835362 
+L 262.856974 155.835362 
+L 257.856974 155.835362 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 300.830753 172.745924 
+L 303.330753 167.745924 
+L 298.330753 167.745924 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 211.077488 135.691293 
+L 213.577488 130.691293 
+L 208.577488 130.691293 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_9">
+    <path d="M 332.802392 175.59922 
+L 336.337925 172.063686 
+L 332.802392 168.528152 
+L 329.266858 172.063686 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 299.3186 163.321983 
+L 302.854134 159.786449 
+L 299.3186 156.250915 
+L 295.783066 159.786449 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 226.869939 137.680774 
+L 230.405473 134.14524 
+L 226.869939 130.609706 
+L 223.334405 134.14524 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_10">
+    <defs>
+     <path id="comp_energy_noise-C2_0_531d1b24e6" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#comp_energy_noise-C2_0_531d1b24e6" x="248.025181" y="135.155079" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C2_0_531d1b24e6" x="319.22324" y="172.741824" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C2_0_531d1b24e6" x="209.247053" y="119.532826" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C2_0_531d1b24e6" x="237.083854" y="134.795357" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C2_0_531d1b24e6" x="106.327389" y="46.275875" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C2_0_531d1b24e6" x="237.034664" y="139.360367" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C2_0_531d1b24e6" x="140.189652" y="68.147028" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C2_0_531d1b24e6" x="273.153669" y="160.807749" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C2_0_531d1b24e6" x="174.729283" y="97.518885" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_11">
+    <path d="M 248.551436 131.669706 
+L 253.551436 131.669706 
+L 253.551436 126.669706 
+L 248.551436 126.669706 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 229.708338 97.267485 
+L 234.708338 97.267485 
+L 234.708338 92.267485 
+L 229.708338 92.267485 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 297.044596 157.483363 
+L 302.044596 157.483363 
+L 302.044596 152.483363 
+L 297.044596 152.483363 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 214.472482 95.460414 
+L 219.472482 95.460414 
+L 219.472482 90.460414 
+L 214.472482 90.460414 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 341.154679 170.130791 
+L 346.154679 170.130791 
+L 346.154679 165.130791 
+L 341.154679 165.130791 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_12">
+    <defs>
+     <path id="comp_energy_noise-C3_0_11fe38b353" d="M -1.25 2.5 
+L 0 1.25 
+L 1.25 2.5 
+L 2.5 1.25 
+L 1.25 -0 
+L 2.5 -1.25 
+L 1.25 -2.5 
+L 0 -1.25 
+L -1.25 -2.5 
+L -2.5 -1.25 
+L -1.25 0 
+L -2.5 1.25 
+z
+"/>
+    </defs>
+    <use xlink:href="#comp_energy_noise-C3_0_11fe38b353" x="264.322395" y="94.877869" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C3_0_11fe38b353" x="312.381763" y="99.166149" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C3_0_11fe38b353" x="230.133507" y="71.481472" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_13">
+    <path d="M 262.629162 137.453431 
+L 265.129162 132.453431 
+L 260.129162 132.453431 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 308.31252 150.912115 
+L 310.81252 145.912115 
+L 305.81252 145.912115 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 183.883966 110.322825 
+L 186.383966 105.322825 
+L 181.383966 105.322825 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_14">
+    <path d="M 319.105029 153.382048 
+L 322.640563 149.846514 
+L 319.105029 146.31098 
+L 315.569495 149.846514 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 267.914222 139.743519 
+L 271.449756 136.207985 
+L 267.914222 132.672451 
+L 264.378688 136.207985 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 189.434007 112.204044 
+L 192.969541 108.66851 
+L 189.434007 105.132976 
+L 185.898473 108.66851 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_15">
+    <path d="M 210.840143 106.68973 
+L 215.840143 106.68973 
+L 215.840143 101.68973 
+L 210.840143 101.68973 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 280.318884 134.166082 
+L 285.318884 134.166082 
+L 285.318884 129.166082 
+L 280.318884 129.166082 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 324.483645 148.229685 
+L 329.483645 148.229685 
+L 329.483645 143.229685 
+L 324.483645 143.229685 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_16">
+    <defs>
+     <path id="comp_energy_noise-C4_0_531d1b24e6" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#comp_energy_noise-C4_0_531d1b24e6" x="153.94447" y="72.74764" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C4_0_531d1b24e6" x="298.592451" y="151.691634" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C4_0_531d1b24e6" x="238.395106" y="121.233941" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C4_0_531d1b24e6" x="224.280517" y="117.022575" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C4_0_531d1b24e6" x="211.682364" y="115.106458" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C4_0_531d1b24e6" x="213.742965" y="109.58147" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C4_0_531d1b24e6" x="238.703021" y="126.801228" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C4_0_531d1b24e6" x="151.151425" y="53.197102" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C4_0_531d1b24e6" x="183.14014" y="94.8113" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C4_0_531d1b24e6" x="180.967461" y="74.148314" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C4_0_531d1b24e6" x="127.089949" y="52.081541" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C4_0_531d1b24e6" x="263.212852" y="137.880541" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C4_0_531d1b24e6" x="111.776836" y="24.611128" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C4_0_531d1b24e6" x="247.787609" y="137.368371" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C4_0_531d1b24e6" x="206.360847" y="96.282139" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_17">
+    <defs>
+     <path id="comp_energy_noise-C5_0_11fe38b353" d="M -1.25 2.5 
+L 0 1.25 
+L 1.25 2.5 
+L 2.5 1.25 
+L 1.25 -0 
+L 2.5 -1.25 
+L 1.25 -2.5 
+L 0 -1.25 
+L -1.25 -2.5 
+L -2.5 -1.25 
+L -1.25 0 
+L -2.5 1.25 
+z
+"/>
+    </defs>
+    <use xlink:href="#comp_energy_noise-C5_0_11fe38b353" x="246.0332" y="86.336089" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C5_0_11fe38b353" x="321.2279" y="90.515308" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_18">
+    <path d="M 199.935407 145.305578 
+L 197.435407 150.305578 
+L 202.435407 150.305578 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 111.236773 82.385191 
+L 108.736773 87.385191 
+L 113.736773 87.385191 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 115.193349 81.041124 
+L 112.693349 86.041124 
+L 117.693349 86.041124 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 145.584631 102.193013 
+L 143.084631 107.193013 
+L 148.084631 107.193013 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 323.154885 145.448302 
+L 320.654885 150.448302 
+L 325.654885 150.448302 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 215.720475 154.307768 
+L 213.220475 159.307768 
+L 218.220475 159.307768 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 234.887987 143.572564 
+L 232.387987 148.572564 
+L 237.387987 148.572564 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 148.004862 103.439109 
+L 145.504862 108.439109 
+L 150.504862 108.439109 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 272.173902 131.200779 
+L 269.673902 136.200779 
+L 274.673902 136.200779 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 211.258906 103.257373 
+L 208.758906 108.257373 
+L 213.758906 108.257373 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 175.7118 124.371187 
+L 173.2118 129.371187 
+L 178.2118 129.371187 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 172.213905 126.126972 
+L 169.713905 131.126972 
+L 174.713905 131.126972 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_19">
+    <path d="M 256.124667 120.304278 
+L 258.624667 115.304278 
+L 253.624667 115.304278 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 280.266931 132.541957 
+L 282.766931 127.541957 
+L 277.766931 127.541957 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 199.334716 94.894281 
+L 201.834716 89.894281 
+L 196.834716 89.894281 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_20">
+    <defs>
+     <path id="comp_energy_noise-C6_0_531d1b24e6" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#comp_energy_noise-C6_0_531d1b24e6" x="124.171363" y="34.114963" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C6_0_531d1b24e6" x="117.664541" y="32.206911" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C6_0_531d1b24e6" x="230.900888" y="113.612747" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C6_0_531d1b24e6" x="128.608289" y="31.057594" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C6_0_531d1b24e6" x="176.84703" y="76.069508" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C6_0_531d1b24e6" x="219.125814" y="100.159663" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C6_0_531d1b24e6" x="160.430897" y="51.999515" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C6_0_531d1b24e6" x="309.787427" y="133.058073" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C6_0_531d1b24e6" x="210.77421" y="103.811752" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C6_0_531d1b24e6" x="144.4348" y="54.010919" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C6_0_531d1b24e6" x="217.21874" y="101.562761" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C6_0_531d1b24e6" x="186.668292" y="81.87387" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C6_0_531d1b24e6" x="218.770293" y="93.600556" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C6_0_531d1b24e6" x="188.667812" y="73.58024" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C6_0_531d1b24e6" x="180.5876" y="74.35956" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C6_0_531d1b24e6" x="129.808093" y="39.465719" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C6_0_531d1b24e6" x="237.576089" y="115.022965" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C6_0_531d1b24e6" x="155.929068" y="55.907923" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C6_0_531d1b24e6" x="218.927594" y="101.38776" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C6_0_531d1b24e6" x="264.780924" y="120.18173" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C6_0_531d1b24e6" x="229.899517" y="114.913226" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C6_0_531d1b24e6" x="245.328705" y="122.633449" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C6_0_531d1b24e6" x="160.06802" y="60.337192" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_21">
+    <path d="M 293.602982 135.53746 
+L 297.138516 132.001926 
+L 293.602982 128.466392 
+L 290.067448 132.001926 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 275.22872 122.714372 
+L 278.764254 119.178838 
+L 275.22872 115.643304 
+L 271.693186 119.178838 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 208.427947 96.630417 
+L 211.963481 93.094883 
+L 208.427947 89.559349 
+L 204.892413 93.094883 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_22">
+    <path d="M 231.564478 91.854032 
+L 236.564478 91.854032 
+L 236.564478 86.854032 
+L 231.564478 86.854032 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 296.847218 117.908095 
+L 301.847218 117.908095 
+L 301.847218 112.908095 
+L 296.847218 112.908095 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 338.61851 130.756764 
+L 343.61851 130.756764 
+L 343.61851 125.756764 
+L 338.61851 125.756764 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_23">
+    <defs>
+     <path id="comp_energy_noise-C7_0_11fe38b353" d="M -1.25 2.5 
+L 0 1.25 
+L 1.25 2.5 
+L 2.5 1.25 
+L 1.25 -0 
+L 2.5 -1.25 
+L 1.25 -2.5 
+L 0 -1.25 
+L -1.25 -2.5 
+L -2.5 -1.25 
+L -1.25 0 
+L -2.5 1.25 
+z
+"/>
+    </defs>
+    <use xlink:href="#comp_energy_noise-C7_0_11fe38b353" x="257.862242" y="72.630934" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C7_0_11fe38b353" x="334.135532" y="81.266342" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_24">
+    <path d="M 311.277475 126.508517 
+L 308.777475 131.508517 
+L 313.777475 131.508517 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 267.473847 113.597048 
+L 264.973847 118.597048 
+L 269.973847 118.597048 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 214.45863 87.558407 
+L 211.95863 92.558407 
+L 216.95863 92.558407 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_25">
+    <path d="M 238.424901 93.230921 
+L 240.924901 88.230921 
+L 235.924901 88.230921 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 297.701469 106.181369 
+L 300.201469 101.181369 
+L 295.201469 101.181369 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 162.1769 66.213781 
+L 164.6769 61.213781 
+L 159.6769 61.213781 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_26">
+    <defs>
+     <path id="comp_energy_noise-C8_0_531d1b24e6" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#comp_energy_noise-C8_0_531d1b24e6" x="114.563737" y="25.431067" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C8_0_531d1b24e6" x="220.49863" y="104.174812" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C8_0_531d1b24e6" x="224.796732" y="114.064329" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C8_0_531d1b24e6" x="195.134918" y="92.251786" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C8_0_531d1b24e6" x="262.262913" y="102.950577" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C8_0_531d1b24e6" x="197.731041" y="80.533904" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C8_0_531d1b24e6" x="222.1723" y="95.15534" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C8_0_531d1b24e6" x="152.856085" y="51.839311" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C8_0_531d1b24e6" x="174.80933" y="64.181382" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C8_0_531d1b24e6" x="96.552286" y="17.455424" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C8_0_531d1b24e6" x="157.439805" y="65.662615" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C8_0_531d1b24e6" x="223.109958" y="99.428843" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C8_0_531d1b24e6" x="154.397165" y="47.162483" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C8_0_531d1b24e6" x="100.353169" y="16.496232" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C8_0_531d1b24e6" x="205.932956" y="84.47291" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C8_0_531d1b24e6" x="214.988733" y="90.905801" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C8_0_531d1b24e6" x="192.430245" y="85.818777" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_27">
+    <path d="M 329.396305 108.865073 
+L 332.931839 105.329539 
+L 329.396305 101.794005 
+L 325.860771 105.329539 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 269.106701 95.547661 
+L 272.642235 92.012127 
+L 269.106701 88.476593 
+L 265.571167 92.012127 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 183.476234 68.105544 
+L 187.011768 64.57001 
+L 183.476234 61.034476 
+L 179.9407 64.57001 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_28">
+    <path d="M 175.608851 64.872156 
+L 180.608851 64.872156 
+L 180.608851 59.872156 
+L 175.608851 59.872156 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 251.731936 92.717136 
+L 256.731936 92.717136 
+L 256.731936 87.717136 
+L 251.731936 87.717136 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 324.341173 106.650082 
+L 329.341173 106.650082 
+L 329.341173 101.650082 
+L 324.341173 101.650082 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_29">
+    <defs>
+     <path id="comp_energy_noise-C9_0_11fe38b353" d="M -1.25 2.5 
+L 0 1.25 
+L 1.25 2.5 
+L 2.5 1.25 
+L 1.25 -0 
+L 2.5 -1.25 
+L 1.25 -2.5 
+L 0 -1.25 
+L -1.25 -2.5 
+L -2.5 -1.25 
+L -1.25 0 
+L -2.5 1.25 
+z
+"/>
+    </defs>
+    <use xlink:href="#comp_energy_noise-C9_0_11fe38b353" x="203.793364" y="51.952892" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-C9_0_11fe38b353" x="310.678644" y="63.586717" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_30">
+    <path d="M 328.2327 101.034389 
+L 325.7327 106.034389 
+L 330.7327 106.034389 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 138.39495 74.809321 
+L 135.89495 79.809321 
+L 140.89495 79.809321 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 173.778152 112.487814 
+L 171.278152 117.487814 
+L 176.278152 117.487814 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 276.331406 86.984998 
+L 273.831406 91.984998 
+L 278.831406 91.984998 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 198.759979 58.90408 
+L 196.259979 63.90408 
+L 201.259979 63.90408 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_31">
+    <defs>
+     <path id="comp_energy_noise-Ca_0_531d1b24e6" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#comp_energy_noise-Ca_0_531d1b24e6" x="174.451187" y="58.078277" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-Ca_0_531d1b24e6" x="234.124693" y="104.306531" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-Ca_0_531d1b24e6" x="232.294842" y="100.347334" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-Ca_0_531d1b24e6" x="121.628161" y="20.054022" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-Ca_0_531d1b24e6" x="180.399664" y="62.653983" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-Ca_0_531d1b24e6" x="289.818146" y="112.652586" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-Ca_0_531d1b24e6" x="152.144886" y="41.774327" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-Ca_0_531d1b24e6" x="215.213554" y="81.183897" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-Ca_0_531d1b24e6" x="228.990568" y="94.607487" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-Ca_0_531d1b24e6" x="195.319927" y="80.346567" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-Ca_0_531d1b24e6" x="113.458835" y="17.345314" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-Ca_0_531d1b24e6" x="115.830245" y="9.902412" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-Ca_0_531d1b24e6" x="145.867098" y="38.287251" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-Ca_0_531d1b24e6" x="175.156915" y="60.101262" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-Ca_0_531d1b24e6" x="280.324065" y="72.649222" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-Ca_0_531d1b24e6" x="145.844045" y="31.049648" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-Ca_0_531d1b24e6" x="140.153736" y="36.496306" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-Ca_0_531d1b24e6" x="253.26743" y="100.190358" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-Ca_0_531d1b24e6" x="228.021527" y="99.966903" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-Ca_0_531d1b24e6" x="111.521132" y="15.205616" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-Ca_0_531d1b24e6" x="171.249987" y="52.659392" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-Ca_0_531d1b24e6" x="211.231648" y="84.168515" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-Ca_0_531d1b24e6" x="206.882063" y="83.551324" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_32">
+    <path d="M 250.864301 100.222887 
+L 253.364301 95.222887 
+L 248.364301 95.222887 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 297.425032 112.987836 
+L 299.925032 107.987836 
+L 294.925032 107.987836 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 178.784004 73.417644 
+L 181.284004 68.417644 
+L 176.284004 68.417644 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_33">
+    <path d="M 313.783951 111.317695 
+L 317.319485 107.782161 
+L 313.783951 104.246627 
+L 310.248417 107.782161 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 256.245483 102.175655 
+L 259.781017 98.640121 
+L 256.245483 95.104587 
+L 252.70995 98.640121 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 202.9057 75.436303 
+L 206.441234 71.900769 
+L 202.9057 68.365235 
+L 199.370166 71.900769 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_34">
+    <path d="M 192.466804 70.809064 
+L 197.466804 70.809064 
+L 197.466804 65.809064 
+L 192.466804 65.809064 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 260.077768 97.692835 
+L 265.077768 97.692835 
+L 265.077768 92.692835 
+L 260.077768 92.692835 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 314.875149 107.694544 
+L 319.875149 107.694544 
+L 319.875149 102.694544 
+L 314.875149 102.694544 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_35">
+    <defs>
+     <path id="comp_energy_noise-Cb_0_11fe38b353" d="M -1.25 2.5 
+L 0 1.25 
+L 1.25 2.5 
+L 2.5 1.25 
+L 1.25 -0 
+L 2.5 -1.25 
+L 1.25 -2.5 
+L 0 -1.25 
+L -1.25 -2.5 
+L -2.5 -1.25 
+L -1.25 0 
+L -2.5 1.25 
+z
+"/>
+    </defs>
+    <use xlink:href="#comp_energy_noise-Cb_0_11fe38b353" x="250.114062" y="56.461438" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#comp_energy_noise-Cb_0_11fe38b353" x="320.387173" y="64.73628" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-PathCollection_36">
+    <path d="M 336.569676 107.950889 
+L 334.069676 112.950889 
+L 339.069676 112.950889 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 238.439727 113.076147 
+L 235.939727 118.076147 
+L 240.939727 118.076147 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 213.100852 66.933132 
+L 210.600852 71.933132 
+L 215.600852 71.933132 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 214.386733 111.106041 
+L 211.886733 116.106041 
+L 216.886733 116.106041 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="comp_energy_noise-line2d_107">
+    <path d="M 39.548 34.116393 
+L 381.681711 290.19952 
+" clip-path="url(#comp_energy_noise-p5a005d1146)" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: var(--guide, #5e5c64); stroke-width: 1.2"/>
+   </g>
+   <g id="comp_energy_noise-line2d_108">
+    <path d="M 88.344466 -1 
+L 422.39952 249.036345 
+" clip-path="url(#comp_energy_noise-p5a005d1146)" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: var(--guide, #5e5c64); stroke-width: 1.2"/>
+   </g>
+   <g id="comp_energy_noise-legend_1">
+    <g id="comp_energy_noise-patch_7">
+     <path d="M 355.40577 106 
+L 416.79952 106 
+Q 418.39952 106 418.39952 104.4 
+L 418.39952 9.2 
+Q 418.39952 7.6 416.79952 7.6 
+L 355.40577 7.6 
+Q 353.80577 7.6 353.80577 9.2 
+L 353.80577 104.4 
+Q 353.80577 106 355.40577 106 
+z
+" style="fill: Canvas; opacity: 0.85"/>
+    </g>
+    <g id="comp_energy_noise-text_9">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="372.993895" y="17.248" transform="rotate(-0 372.993895 17.248)">Process</text>
+    </g>
+    <g id="comp_energy_noise-line2d_109">
+     <defs>
+      <path id="comp_energy_noise-me972b3dd38" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#comp_energy_noise-me972b3dd38" x="365.00577" y="26.448" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="comp_energy_noise-text_10">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="379.40577" y="29.248" transform="rotate(-0 379.40577 29.248)">TSMC 28</text>
+    </g>
+    <g id="comp_energy_noise-line2d_110">
+     <defs>
+      <path id="comp_energy_noise-mf62b63ca1b" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#comp_energy_noise-mf62b63ca1b" x="365.00577" y="38.448" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="comp_energy_noise-text_11">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="379.40577" y="41.248" transform="rotate(-0 379.40577 41.248)">TSMC 65</text>
+    </g>
+    <g id="comp_energy_noise-line2d_111">
+     <defs>
+      <path id="comp_energy_noise-mbc1e93f6bc" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#comp_energy_noise-mbc1e93f6bc" x="365.00577" y="50.448" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="comp_energy_noise-text_12">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="379.40577" y="53.248" transform="rotate(-0 379.40577 53.248)">TPSC 65</text>
+    </g>
+    <g id="comp_energy_noise-line2d_112">
+     <defs>
+      <path id="comp_energy_noise-m8c56288a93" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#comp_energy_noise-m8c56288a93" x="365.00577" y="62.448" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="comp_energy_noise-text_13">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="379.40577" y="65.248" transform="rotate(-0 379.40577 65.248)">IHP 130</text>
+    </g>
+    <g id="comp_energy_noise-line2d_113">
+     <defs>
+      <path id="comp_energy_noise-mbfef101469" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#comp_energy_noise-mbfef101469" x="365.00577" y="74.448" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="comp_energy_noise-text_14">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="379.40577" y="77.248" transform="rotate(-0 379.40577 77.248)">LF 150</text>
+    </g>
+    <g id="comp_energy_noise-line2d_114">
+     <defs>
+      <path id="comp_energy_noise-m96edfa3dfa" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#comp_energy_noise-m96edfa3dfa" x="365.00577" y="86.448" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="comp_energy_noise-text_15">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="379.40577" y="89.248" transform="rotate(-0 379.40577 89.248)">Tower 180</text>
+    </g>
+    <g id="comp_energy_noise-line2d_115">
+     <defs>
+      <path id="comp_energy_noise-m0c03a7ae22" d="M 0 -2.5 
+L -0.561285 -0.772542 
+L -2.377641 -0.772542 
+L -0.908178 0.295085 
+L -1.469463 2.022542 
+L -0 0.954915 
+L 1.469463 2.022542 
+L 0.908178 0.295085 
+L 2.377641 -0.772542 
+L 0.561285 -0.772542 
+z
+" style="stroke: var(--ink, currentColor); stroke-width: 0.6; stroke-linejoin: bevel"/>
+     </defs>
+     <g>
+      <use xlink:href="#comp_energy_noise-m0c03a7ae22" x="365.00577" y="98.448" style="fill: Canvas; stroke: var(--ink, currentColor); stroke-width: 0.6; stroke-linejoin: bevel"/>
+     </g>
+    </g>
+    <g id="comp_energy_noise-text_16">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="379.40577" y="101.248" transform="rotate(-0 379.40577 101.248)">FRIDA-1</text>
+    </g>
+   </g>
+   <g id="comp_energy_noise-legend_2">
+    <g id="comp_energy_noise-patch_8">
+     <path d="M 45.148 257.65152 
+L 185.7605 257.65152 
+Q 187.3605 257.65152 187.3605 256.05152 
+L 187.3605 172.75552 
+Q 187.3605 171.15552 185.7605 171.15552 
+L 45.148 171.15552 
+Q 43.548 171.15552 43.548 172.75552 
+L 43.548 256.05152 
+Q 43.548 257.65152 45.148 257.65152 
+z
+" style="fill: Canvas; opacity: 0.85"/>
+    </g>
+    <g id="comp_energy_noise-text_17">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="105.509875" y="180.80352" transform="rotate(-0 105.509875 180.80352)">Latch</text>
+    </g>
+    <g id="comp_energy_noise-line2d_116">
+     <defs>
+      <path id="comp_energy_noise-mc3e4f495ba" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#comp_energy_noise-mc3e4f495ba" x="54.748" y="190.00352" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="comp_energy_noise-text_18">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="69.148" y="192.80352" transform="rotate(-0 69.148 192.80352)">Strongarm</text>
+    </g>
+    <g id="comp_energy_noise-line2d_117">
+     <defs>
+      <path id="comp_energy_noise-m6460def328" d="M -2.5 2.5 
+L 2.5 2.5 
+L 2.5 -2.5 
+L -2.5 -2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#comp_energy_noise-m6460def328" x="54.748" y="202.09902" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="comp_energy_noise-text_19">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="69.148" y="204.89902" transform="rotate(-0 69.148 204.89902)">Double Tail</text>
+    </g>
+    <g id="comp_energy_noise-line2d_118">
+     <defs>
+      <path id="comp_energy_noise-m680ac6e146" d="M -0 2.5 
+L 2.5 -2.5 
+L -2.5 -2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#comp_energy_noise-m680ac6e146" x="54.748" y="214.09902" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="comp_energy_noise-text_20">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="69.148" y="216.89902" transform="rotate(-0 69.148 216.89902)">Double Tail Self Timed</text>
+    </g>
+    <g id="comp_energy_noise-line2d_119">
+     <defs>
+      <path id="comp_energy_noise-m40e9e707a7" d="M 0 -2.5 
+L -2.5 2.5 
+L 2.5 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#comp_energy_noise-m40e9e707a7" x="54.748" y="226.09902" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="comp_energy_noise-text_21">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="69.148" y="228.89902" transform="rotate(-0 69.148 228.89902)">Double Tail Modified</text>
+    </g>
+    <g id="comp_energy_noise-line2d_120">
+     <defs>
+      <path id="comp_energy_noise-m15e636e0d1" d="M -0 3.535534 
+L 3.535534 0 
+L 0 -3.535534 
+L -3.535534 -0 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#comp_energy_noise-m15e636e0d1" x="54.748" y="238.09902" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="comp_energy_noise-text_22">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="69.148" y="240.89902" transform="rotate(-0 69.148 240.89902)">Double Tail Modified Self Timed</text>
+    </g>
+    <g id="comp_energy_noise-line2d_121">
+     <defs>
+      <path id="comp_energy_noise-m6fc8d56123" d="M -1.25 2.5 
+L 0 1.25 
+L 1.25 2.5 
+L 2.5 1.25 
+L 1.25 0 
+L 2.5 -1.25 
+L 1.25 -2.5 
+L 0 -1.25 
+L -1.25 -2.5 
+L -2.5 -1.25 
+L -1.25 0 
+L -2.5 1.25 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#comp_energy_noise-m6fc8d56123" x="54.748" y="250.09902" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="comp_energy_noise-text_23">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="69.148" y="252.89902" transform="rotate(-0 69.148 252.89902)">Triple Tail</text>
+    </g>
+   </g>
+   <g id="comp_energy_noise-PathCollection_37">
+    <defs>
+     <path id="comp_energy_noise-md548af3d46" d="M 0 -5.5 
+L -1.234827 -1.699593 
+L -5.230811 -1.699593 
+L -1.997992 0.649187 
+L -3.232819 4.449593 
+L -0 2.100813 
+L 3.232819 4.449593 
+L 1.997992 0.649187 
+L 5.230811 -1.699593 
+L 1.234827 -1.699593 
+z
+" style="stroke: var(--ink, currentColor)"/>
+    </defs>
+    <g>
+     <use xlink:href="#comp_energy_noise-md548af3d46" x="248.025181" y="135.155079" style="fill: Canvas; stroke: var(--ink, currentColor)"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="comp_energy_noise-p5a005d1146">
+   <rect x="39.548" y="3.6" width="382.85152" height="258.05152"/>
+  </clipPath>
+ </defs>
+</svg>

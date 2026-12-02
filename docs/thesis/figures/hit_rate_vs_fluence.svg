@@ -1,0 +1,2150 @@
+<svg class="drawn" role="img" aria-label="hit_rate_vs_fluence" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 425.99952 260.39952" xmlns="http://www.w3.org/2000/svg" version="1.1"><g id="hit_rate_vs_fluence-figure_1">
+  <g id="hit_rate_vs_fluence-patch_1">
+   <path d="M 0 260.39952 
+L 425.99952 260.39952 
+L 425.99952 0 
+L 0 0 
+L 0 260.39952 
+z
+" style="fill: none"/>
+  </g>
+  <g id="hit_rate_vs_fluence-axes_1">
+   <g id="hit_rate_vs_fluence-patch_2">
+    <path d="M 38.88425 232.17952 
+L 422.39952 232.17952 
+L 422.39952 6.824 
+L 38.88425 6.824 
+L 38.88425 232.17952 
+z
+" style="fill: none"/>
+   </g>
+   <g id="hit_rate_vs_fluence-matplotlib.axis_1">
+    <g id="hit_rate_vs_fluence-xtick_1">
+     <g id="hit_rate_vs_fluence-line2d_1">
+      <defs>
+       <path id="hit_rate_vs_fluence-mefd97b74fb" d="M 0 0 
+L 0 -3 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-mefd97b74fb" x="38.88425" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_2">
+      <defs>
+       <path id="hit_rate_vs_fluence-mfb8a482a01" d="M 0 0 
+L 0 3 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-mfb8a482a01" x="38.88425" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-text_1">
+      
+      <g style="fill: var(--ink, currentColor)" transform="translate(33.08425 242.71952)">
+       <text>
+        <tspan x="0" y="-0.967174" style="font-size: 8px; fill: var(--ink, currentColor)">1</tspan>
+        <tspan x="4" y="-0.967174" style="font-size: 8px; fill: var(--ink, currentColor)">0</tspan>
+        <tspan x="8.320343" y="-4.270313" style="font-size: 5.6px; fill: var(--ink, currentColor)">6</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_2">
+     <g id="hit_rate_vs_fluence-line2d_3">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-mefd97b74fb" x="109.9327" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_4">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-mfb8a482a01" x="109.9327" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-text_2">
+      
+      <g style="fill: var(--ink, currentColor)" transform="translate(104.1327 242.79952)">
+       <text>
+        <tspan x="0" y="-0.912486" style="font-size: 8px; fill: var(--ink, currentColor)">1</tspan>
+        <tspan x="4" y="-0.912486" style="font-size: 8px; fill: var(--ink, currentColor)">0</tspan>
+        <tspan x="8.320343" y="-4.215625" style="font-size: 5.6px; fill: var(--ink, currentColor)">7</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_3">
+     <g id="hit_rate_vs_fluence-line2d_5">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-mefd97b74fb" x="180.98115" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_6">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-mfb8a482a01" x="180.98115" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-text_3">
+      
+      <g style="fill: var(--ink, currentColor)" transform="translate(175.18115 242.71952)">
+       <text>
+        <tspan x="0" y="-0.967174" style="font-size: 8px; fill: var(--ink, currentColor)">1</tspan>
+        <tspan x="4" y="-0.967174" style="font-size: 8px; fill: var(--ink, currentColor)">0</tspan>
+        <tspan x="8.320343" y="-4.270313" style="font-size: 5.6px; fill: var(--ink, currentColor)">8</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_4">
+     <g id="hit_rate_vs_fluence-line2d_7">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-mefd97b74fb" x="252.0296" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_8">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-mfb8a482a01" x="252.0296" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-text_4">
+      
+      <g style="fill: var(--ink, currentColor)" transform="translate(246.2296 242.71952)">
+       <text>
+        <tspan x="0" y="-0.967174" style="font-size: 8px; fill: var(--ink, currentColor)">1</tspan>
+        <tspan x="4" y="-0.967174" style="font-size: 8px; fill: var(--ink, currentColor)">0</tspan>
+        <tspan x="8.320343" y="-4.270313" style="font-size: 5.6px; fill: var(--ink, currentColor)">9</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_5">
+     <g id="hit_rate_vs_fluence-line2d_9">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-mefd97b74fb" x="323.078049" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_10">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-mfb8a482a01" x="323.078049" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-text_5">
+      
+      <g style="fill: var(--ink, currentColor)" transform="translate(315.878049 242.71952)">
+       <text>
+        <tspan x="0" y="-0.967174" style="font-size: 8px; fill: var(--ink, currentColor)">1</tspan>
+        <tspan x="4" y="-0.967174" style="font-size: 8px; fill: var(--ink, currentColor)">0</tspan>
+        <tspan x="8.320343" y="-4.270313" style="font-size: 5.6px; fill: var(--ink, currentColor)">1</tspan>
+        <tspan x="11.120343" y="-4.270313" style="font-size: 5.6px; fill: var(--ink, currentColor)">0</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_6">
+     <g id="hit_rate_vs_fluence-line2d_11">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-mefd97b74fb" x="394.126499" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_12">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-mfb8a482a01" x="394.126499" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-text_6">
+      
+      <g style="fill: var(--ink, currentColor)" transform="translate(386.926499 242.71952)">
+       <text>
+        <tspan x="0" y="-0.967174" style="font-size: 8px; fill: var(--ink, currentColor)">1</tspan>
+        <tspan x="4" y="-0.967174" style="font-size: 8px; fill: var(--ink, currentColor)">0</tspan>
+        <tspan x="8.320343" y="-4.270313" style="font-size: 5.6px; fill: var(--ink, currentColor)">1</tspan>
+        <tspan x="11.120343" y="-4.270313" style="font-size: 5.6px; fill: var(--ink, currentColor)">1</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_7">
+     <g id="hit_rate_vs_fluence-line2d_13">
+      <defs>
+       <path id="hit_rate_vs_fluence-m290955d480" d="M 0 0 
+L 0 -1.5 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="60.271965" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_14">
+      <defs>
+       <path id="hit_rate_vs_fluence-m392ed8fc56" d="M 0 0 
+L 0 1.5 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="60.271965" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_8">
+     <g id="hit_rate_vs_fluence-line2d_15">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="72.782976" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_16">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="72.782976" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_9">
+     <g id="hit_rate_vs_fluence-line2d_17">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="81.659679" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_18">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="81.659679" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_10">
+     <g id="hit_rate_vs_fluence-line2d_19">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="88.544985" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_20">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="88.544985" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_11">
+     <g id="hit_rate_vs_fluence-line2d_21">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="94.17069" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_22">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="94.17069" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_12">
+     <g id="hit_rate_vs_fluence-line2d_23">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="98.927156" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_24">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="98.927156" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_13">
+     <g id="hit_rate_vs_fluence-line2d_25">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="103.047394" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_26">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="103.047394" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_14">
+     <g id="hit_rate_vs_fluence-line2d_27">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="106.681701" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_28">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="106.681701" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_15">
+     <g id="hit_rate_vs_fluence-line2d_29">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="131.320414" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_30">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="131.320414" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_16">
+     <g id="hit_rate_vs_fluence-line2d_31">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="143.831425" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_32">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="143.831425" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_17">
+     <g id="hit_rate_vs_fluence-line2d_33">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="152.708129" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_34">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="152.708129" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_18">
+     <g id="hit_rate_vs_fluence-line2d_35">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="159.593435" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_36">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="159.593435" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_19">
+     <g id="hit_rate_vs_fluence-line2d_37">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="165.21914" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_38">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="165.21914" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_20">
+     <g id="hit_rate_vs_fluence-line2d_39">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="169.975606" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_40">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="169.975606" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_21">
+     <g id="hit_rate_vs_fluence-line2d_41">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="174.095844" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_42">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="174.095844" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_22">
+     <g id="hit_rate_vs_fluence-line2d_43">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="177.730151" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_44">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="177.730151" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_23">
+     <g id="hit_rate_vs_fluence-line2d_45">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="202.368864" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_46">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="202.368864" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_24">
+     <g id="hit_rate_vs_fluence-line2d_47">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="214.879875" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_48">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="214.879875" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_25">
+     <g id="hit_rate_vs_fluence-line2d_49">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="223.756579" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_50">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="223.756579" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_26">
+     <g id="hit_rate_vs_fluence-line2d_51">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="230.641885" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_52">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="230.641885" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_27">
+     <g id="hit_rate_vs_fluence-line2d_53">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="236.26759" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_54">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="236.26759" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_28">
+     <g id="hit_rate_vs_fluence-line2d_55">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="241.024055" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_56">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="241.024055" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_29">
+     <g id="hit_rate_vs_fluence-line2d_57">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="245.144293" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_58">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="245.144293" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_30">
+     <g id="hit_rate_vs_fluence-line2d_59">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="248.778601" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_60">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="248.778601" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_31">
+     <g id="hit_rate_vs_fluence-line2d_61">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="273.417314" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_62">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="273.417314" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_32">
+     <g id="hit_rate_vs_fluence-line2d_63">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="285.928325" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_64">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="285.928325" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_33">
+     <g id="hit_rate_vs_fluence-line2d_65">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="294.805029" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_66">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="294.805029" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_34">
+     <g id="hit_rate_vs_fluence-line2d_67">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="301.690335" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_68">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="301.690335" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_35">
+     <g id="hit_rate_vs_fluence-line2d_69">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="307.31604" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_70">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="307.31604" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_36">
+     <g id="hit_rate_vs_fluence-line2d_71">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="312.072505" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_72">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="312.072505" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_37">
+     <g id="hit_rate_vs_fluence-line2d_73">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="316.192743" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_74">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="316.192743" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_38">
+     <g id="hit_rate_vs_fluence-line2d_75">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="319.827051" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_76">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="319.827051" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_39">
+     <g id="hit_rate_vs_fluence-line2d_77">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="344.465764" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_78">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="344.465764" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_40">
+     <g id="hit_rate_vs_fluence-line2d_79">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="356.976775" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_80">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="356.976775" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_41">
+     <g id="hit_rate_vs_fluence-line2d_81">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="365.853479" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_82">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="365.853479" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_42">
+     <g id="hit_rate_vs_fluence-line2d_83">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="372.738785" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_84">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="372.738785" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_43">
+     <g id="hit_rate_vs_fluence-line2d_85">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="378.364489" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_86">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="378.364489" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_44">
+     <g id="hit_rate_vs_fluence-line2d_87">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="383.120955" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_88">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="383.120955" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_45">
+     <g id="hit_rate_vs_fluence-line2d_89">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="387.241193" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_90">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="387.241193" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_46">
+     <g id="hit_rate_vs_fluence-line2d_91">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="390.8755" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_92">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="390.8755" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-xtick_47">
+     <g id="hit_rate_vs_fluence-line2d_93">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m290955d480" x="415.514214" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_94">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m392ed8fc56" x="415.514214" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-text_7">
+     <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="230.641885" y="254.79952" transform="rotate(-0 230.641885 254.79952)">Incident particle fluence (cps/mm²)</text>
+    </g>
+   </g>
+   <g id="hit_rate_vs_fluence-matplotlib.axis_2">
+    <g id="hit_rate_vs_fluence-ytick_1">
+     <g id="hit_rate_vs_fluence-line2d_95">
+      <defs>
+       <path id="hit_rate_vs_fluence-m50c350f497" d="M 0 0 
+L 3 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m50c350f497" x="38.88425" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_96">
+      <defs>
+       <path id="hit_rate_vs_fluence-m901c126c0b" d="M 0 0 
+L -3 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m901c126c0b" x="422.39952" y="232.17952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-text_8">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="35.38425" y="235.40352" transform="rotate(-0 35.38425 235.40352)">10k</text>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_2">
+     <g id="hit_rate_vs_fluence-line2d_97">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m50c350f497" x="38.88425" y="187.108416" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_98">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m901c126c0b" x="422.39952" y="187.108416" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-text_9">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="35.38425" y="190.332416" transform="rotate(-0 35.38425 190.332416)">100k</text>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_3">
+     <g id="hit_rate_vs_fluence-line2d_99">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m50c350f497" x="38.88425" y="142.037312" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_100">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m901c126c0b" x="422.39952" y="142.037312" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-text_10">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="35.38425" y="145.261312" transform="rotate(-0 35.38425 145.261312)">1M</text>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_4">
+     <g id="hit_rate_vs_fluence-line2d_101">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m50c350f497" x="38.88425" y="96.966208" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_102">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m901c126c0b" x="422.39952" y="96.966208" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-text_11">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="35.38425" y="100.190208" transform="rotate(-0 35.38425 100.190208)">10M</text>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_5">
+     <g id="hit_rate_vs_fluence-line2d_103">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m50c350f497" x="38.88425" y="51.895104" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_104">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m901c126c0b" x="422.39952" y="51.895104" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-text_12">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="35.38425" y="55.119104" transform="rotate(-0 35.38425 55.119104)">100M</text>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_6">
+     <g id="hit_rate_vs_fluence-line2d_105">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m50c350f497" x="38.88425" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_106">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m901c126c0b" x="422.39952" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-text_13">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="35.38425" y="10.048" transform="rotate(-0 35.38425 10.048)">1G</text>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_7">
+     <g id="hit_rate_vs_fluence-line2d_107">
+      <defs>
+       <path id="hit_rate_vs_fluence-m8fef5605d4" d="M 0 0 
+L 1.5 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="218.611766" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_108">
+      <defs>
+       <path id="hit_rate_vs_fluence-m72903b1c93" d="M 0 0 
+L -1.5 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="218.611766" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_8">
+     <g id="hit_rate_vs_fluence-line2d_109">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="210.675138" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_110">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="210.675138" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_9">
+     <g id="hit_rate_vs_fluence-line2d_111">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="205.044012" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_112">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="205.044012" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_10">
+     <g id="hit_rate_vs_fluence-line2d_113">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="200.67617" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_114">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="200.67617" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_11">
+     <g id="hit_rate_vs_fluence-line2d_115">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="197.107384" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_116">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="197.107384" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_12">
+     <g id="hit_rate_vs_fluence-line2d_117">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="194.090018" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_118">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="194.090018" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_13">
+     <g id="hit_rate_vs_fluence-line2d_119">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="191.476257" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_120">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="191.476257" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_14">
+     <g id="hit_rate_vs_fluence-line2d_121">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="189.170757" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_122">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="189.170757" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_15">
+     <g id="hit_rate_vs_fluence-line2d_123">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="173.540662" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_124">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="173.540662" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_16">
+     <g id="hit_rate_vs_fluence-line2d_125">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="165.604034" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_126">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="165.604034" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_17">
+     <g id="hit_rate_vs_fluence-line2d_127">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="159.972908" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_128">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="159.972908" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_18">
+     <g id="hit_rate_vs_fluence-line2d_129">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="155.605066" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_130">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="155.605066" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_19">
+     <g id="hit_rate_vs_fluence-line2d_131">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="152.03628" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_132">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="152.03628" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_20">
+     <g id="hit_rate_vs_fluence-line2d_133">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="149.018914" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_134">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="149.018914" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_21">
+     <g id="hit_rate_vs_fluence-line2d_135">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="146.405153" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_136">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="146.405153" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_22">
+     <g id="hit_rate_vs_fluence-line2d_137">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="144.099653" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_138">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="144.099653" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_23">
+     <g id="hit_rate_vs_fluence-line2d_139">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="128.469558" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_140">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="128.469558" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_24">
+     <g id="hit_rate_vs_fluence-line2d_141">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="120.53293" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_142">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="120.53293" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_25">
+     <g id="hit_rate_vs_fluence-line2d_143">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="114.901804" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_144">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="114.901804" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_26">
+     <g id="hit_rate_vs_fluence-line2d_145">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="110.533962" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_146">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="110.533962" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_27">
+     <g id="hit_rate_vs_fluence-line2d_147">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="106.965176" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_148">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="106.965176" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_28">
+     <g id="hit_rate_vs_fluence-line2d_149">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="103.94781" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_150">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="103.94781" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_29">
+     <g id="hit_rate_vs_fluence-line2d_151">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="101.334049" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_152">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="101.334049" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_30">
+     <g id="hit_rate_vs_fluence-line2d_153">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="99.028549" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_154">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="99.028549" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_31">
+     <g id="hit_rate_vs_fluence-line2d_155">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="83.398454" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_156">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="83.398454" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_32">
+     <g id="hit_rate_vs_fluence-line2d_157">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="75.461826" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_158">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="75.461826" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_33">
+     <g id="hit_rate_vs_fluence-line2d_159">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="69.8307" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_160">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="69.8307" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_34">
+     <g id="hit_rate_vs_fluence-line2d_161">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="65.462858" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_162">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="65.462858" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_35">
+     <g id="hit_rate_vs_fluence-line2d_163">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="61.894072" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_164">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="61.894072" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_36">
+     <g id="hit_rate_vs_fluence-line2d_165">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="58.876706" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_166">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="58.876706" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_37">
+     <g id="hit_rate_vs_fluence-line2d_167">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="56.262945" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_168">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="56.262945" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_38">
+     <g id="hit_rate_vs_fluence-line2d_169">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="53.957445" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_170">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="53.957445" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_39">
+     <g id="hit_rate_vs_fluence-line2d_171">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="38.32735" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_172">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="38.32735" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_40">
+     <g id="hit_rate_vs_fluence-line2d_173">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="30.390722" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_174">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="30.390722" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_41">
+     <g id="hit_rate_vs_fluence-line2d_175">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="24.759596" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_176">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="24.759596" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_42">
+     <g id="hit_rate_vs_fluence-line2d_177">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="20.391754" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_178">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="20.391754" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_43">
+     <g id="hit_rate_vs_fluence-line2d_179">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="16.822968" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_180">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="16.822968" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_44">
+     <g id="hit_rate_vs_fluence-line2d_181">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="13.805602" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_182">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="13.805602" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_45">
+     <g id="hit_rate_vs_fluence-line2d_183">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="11.191841" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_184">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="11.191841" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-ytick_46">
+     <g id="hit_rate_vs_fluence-line2d_185">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m8fef5605d4" x="38.88425" y="8.886341" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="hit_rate_vs_fluence-line2d_186">
+      <g>
+       <use xlink:href="#hit_rate_vs_fluence-m72903b1c93" x="422.39952" y="8.886341" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-text_14">
+     <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="10.048" y="119.50176" transform="rotate(-90 10.048 119.50176)">Hit rate per pixel (cps)</text>
+    </g>
+   </g>
+   <g id="hit_rate_vs_fluence-patch_3">
+    <path d="M 38.88425 232.17952 
+L 38.88425 6.824 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="hit_rate_vs_fluence-patch_4">
+    <path d="M 422.39952 232.17952 
+L 422.39952 6.824 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="hit_rate_vs_fluence-patch_5">
+    <path d="M 38.88425 232.17952 
+L 422.39952 232.17952 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="hit_rate_vs_fluence-patch_6">
+    <path d="M 38.88425 6.824 
+L 422.39952 6.824 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="hit_rate_vs_fluence-line2d_187">
+    <path d="M 38.88425 232.17952 
+L 41.869479 230.285776 
+L 44.854708 228.392032 
+L 47.839937 226.498288 
+L 50.825166 224.604545 
+L 53.810395 222.710801 
+L 56.795624 220.817057 
+L 59.780853 218.923313 
+L 62.766082 217.029569 
+L 65.751311 215.135825 
+L 68.73654 213.242081 
+L 71.721769 211.348337 
+L 74.706998 209.454594 
+L 77.692227 207.56085 
+L 80.677456 205.667106 
+L 83.662685 203.773362 
+L 86.647914 201.879618 
+L 89.633143 199.985874 
+L 92.618372 198.09213 
+L 95.603601 196.198387 
+L 98.58883 194.304643 
+L 101.574059 192.410899 
+L 104.559288 190.517155 
+L 107.544517 188.623411 
+L 110.529746 186.729667 
+L 113.514975 184.835923 
+L 116.500204 182.942179 
+L 119.485433 181.048436 
+L 122.470662 179.154692 
+L 125.455891 177.260948 
+L 128.44112 175.367204 
+L 131.426349 173.47346 
+L 134.411578 171.579716 
+L 137.396807 169.685972 
+L 140.382036 167.792229 
+L 143.367264 165.898485 
+L 146.352493 164.004741 
+L 149.337722 162.110997 
+L 152.322951 160.217253 
+L 155.30818 158.323509 
+L 158.293409 156.429765 
+L 161.278638 154.536022 
+L 164.263867 152.642278 
+L 167.249096 150.748534 
+L 170.234325 148.85479 
+L 173.219554 146.961046 
+L 176.204783 145.067302 
+L 179.190012 143.173558 
+L 182.175241 141.279814 
+L 185.16047 139.386071 
+L 188.145699 137.492327 
+L 191.130928 135.598583 
+L 194.116157 133.704839 
+L 197.101386 131.811095 
+L 200.086615 129.917351 
+L 203.071844 128.023607 
+L 206.057073 126.129864 
+L 209.042302 124.23612 
+L 212.027531 122.342376 
+L 215.01276 120.448632 
+L 217.997989 118.554888 
+L 220.983218 116.661144 
+L 223.968447 114.7674 
+L 226.953676 112.873656 
+L 229.938905 110.979913 
+L 232.924134 109.086169 
+L 235.909363 107.192425 
+L 238.894592 105.298681 
+L 241.879821 103.404937 
+L 244.86505 101.511193 
+L 247.850279 99.617449 
+L 250.835508 97.723706 
+L 253.820737 95.829962 
+L 256.805966 93.936218 
+L 259.791195 92.042474 
+L 262.776424 90.14873 
+L 265.761653 88.254986 
+L 268.746882 86.361242 
+L 271.732111 84.467498 
+L 274.71734 82.573755 
+L 277.702569 80.680011 
+L 280.687798 78.786267 
+L 283.673027 76.892523 
+L 286.658256 74.998779 
+L 289.643485 73.105035 
+L 292.628714 71.211291 
+L 295.613943 69.317548 
+L 298.599172 67.423804 
+L 301.584401 65.53006 
+L 304.56963 63.636316 
+L 307.554859 61.742572 
+L 310.540088 59.848828 
+L 313.525317 57.955084 
+L 316.510546 56.061341 
+L 319.495775 54.167597 
+L 322.481004 52.273853 
+L 325.466233 50.380109 
+L 328.451462 48.486365 
+L 331.436691 46.592621 
+L 334.42192 44.698877 
+L 337.407149 42.805133 
+L 340.392378 40.91139 
+L 343.377607 39.017646 
+L 346.362835 37.123902 
+L 349.348064 35.230158 
+L 352.333293 33.336414 
+L 355.318522 31.44267 
+L 358.303751 29.548926 
+L 361.28898 27.655183 
+L 364.274209 25.761439 
+L 367.259438 23.867695 
+L 370.244667 21.973951 
+L 373.229896 20.080207 
+L 376.215125 18.186463 
+L 379.200354 16.292719 
+L 382.185583 14.398975 
+L 385.170812 12.505232 
+L 388.156041 10.611488 
+L 391.14127 8.717744 
+L 394.126499 6.824 
+" clip-path="url(#hit_rate_vs_fluence-p9293d8544c)" style="fill: none; stroke: var(--s1, #3584e4); stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="hit_rate_vs_fluence-line2d_188">
+    <path d="M 38.88425 243.441774 
+L 41.869479 241.54803 
+L 44.854708 239.654286 
+L 47.839937 237.760542 
+L 50.825166 235.866798 
+L 53.810395 233.973054 
+L 56.795624 232.07931 
+L 59.780853 230.185567 
+L 62.766082 228.291823 
+L 65.751311 226.398079 
+L 68.73654 224.504335 
+L 71.721769 222.610591 
+L 74.706998 220.716847 
+L 77.692227 218.823103 
+L 80.677456 216.929359 
+L 83.662685 215.035616 
+L 86.647914 213.141872 
+L 89.633143 211.248128 
+L 92.618372 209.354384 
+L 95.603601 207.46064 
+L 98.58883 205.566896 
+L 101.574059 203.673152 
+L 104.559288 201.779409 
+L 107.544517 199.885665 
+L 110.529746 197.991921 
+L 113.514975 196.098177 
+L 116.500204 194.204433 
+L 119.485433 192.310689 
+L 122.470662 190.416945 
+L 125.455891 188.523201 
+L 128.44112 186.629458 
+L 131.426349 184.735714 
+L 134.411578 182.84197 
+L 137.396807 180.948226 
+L 140.382036 179.054482 
+L 143.367264 177.160738 
+L 146.352493 175.266994 
+L 149.337722 173.373251 
+L 152.322951 171.479507 
+L 155.30818 169.585763 
+L 158.293409 167.692019 
+L 161.278638 165.798275 
+L 164.263867 163.904531 
+L 167.249096 162.010787 
+L 170.234325 160.117043 
+L 173.219554 158.2233 
+L 176.204783 156.329556 
+L 179.190012 154.435812 
+L 182.175241 152.542068 
+L 185.16047 150.648324 
+L 188.145699 148.75458 
+L 191.130928 146.860836 
+L 194.116157 144.967093 
+L 197.101386 143.073349 
+L 200.086615 141.179605 
+L 203.071844 139.285861 
+L 206.057073 137.392117 
+L 209.042302 135.498373 
+L 212.027531 133.604629 
+L 215.01276 131.710886 
+L 217.997989 129.817142 
+L 220.983218 127.923398 
+L 223.968447 126.029654 
+L 226.953676 124.13591 
+L 229.938905 122.242166 
+L 232.924134 120.348422 
+L 235.909363 118.454678 
+L 238.894592 116.560935 
+L 241.879821 114.667191 
+L 244.86505 112.773447 
+L 247.850279 110.879703 
+L 250.835508 108.985959 
+L 253.820737 107.092215 
+L 256.805966 105.198471 
+L 259.791195 103.304728 
+L 262.776424 101.410984 
+L 265.761653 99.51724 
+L 268.746882 97.623496 
+L 271.732111 95.729752 
+L 274.71734 93.836008 
+L 277.702569 91.942264 
+L 280.687798 90.04852 
+L 283.673027 88.154777 
+L 286.658256 86.261033 
+L 289.643485 84.367289 
+L 292.628714 82.473545 
+L 295.613943 80.579801 
+L 298.599172 78.686057 
+L 301.584401 76.792313 
+L 304.56963 74.89857 
+L 307.554859 73.004826 
+L 310.540088 71.111082 
+L 313.525317 69.217338 
+L 316.510546 67.323594 
+L 319.495775 65.42985 
+L 322.481004 63.536106 
+L 325.466233 61.642362 
+L 328.451462 59.748619 
+L 331.436691 57.854875 
+L 334.42192 55.961131 
+L 337.407149 54.067387 
+L 340.392378 52.173643 
+L 343.377607 50.279899 
+L 346.362835 48.386155 
+L 349.348064 46.492412 
+L 352.333293 44.598668 
+L 355.318522 42.704924 
+L 358.303751 40.81118 
+L 361.28898 38.917436 
+L 364.274209 37.023692 
+L 367.259438 35.129948 
+L 370.244667 33.236205 
+L 373.229896 31.342461 
+L 376.215125 29.448717 
+L 379.200354 27.554973 
+L 382.185583 25.661229 
+L 385.170812 23.767485 
+L 388.156041 21.873741 
+L 391.14127 19.979997 
+L 394.126499 18.086254 
+" clip-path="url(#hit_rate_vs_fluence-p9293d8544c)" style="fill: none; stroke: var(--s2, #e01b24); stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="hit_rate_vs_fluence-line2d_189">
+    <path d="M 38.88425 259.315028 
+L 41.869479 257.421285 
+L 44.854708 255.527541 
+L 47.839937 253.633797 
+L 50.825166 251.740053 
+L 53.810395 249.846309 
+L 56.795624 247.952565 
+L 59.780853 246.058821 
+L 62.766082 244.165078 
+L 65.751311 242.271334 
+L 68.73654 240.37759 
+L 71.721769 238.483846 
+L 74.706998 236.590102 
+L 77.692227 234.696358 
+L 80.677456 232.802614 
+L 83.662685 230.908871 
+L 86.647914 229.015127 
+L 89.633143 227.121383 
+L 92.618372 225.227639 
+L 95.603601 223.333895 
+L 98.58883 221.440151 
+L 101.574059 219.546407 
+L 104.559288 217.652663 
+L 107.544517 215.75892 
+L 110.529746 213.865176 
+L 113.514975 211.971432 
+L 116.500204 210.077688 
+L 119.485433 208.183944 
+L 122.470662 206.2902 
+L 125.455891 204.396456 
+L 128.44112 202.502713 
+L 131.426349 200.608969 
+L 134.411578 198.715225 
+L 137.396807 196.821481 
+L 140.382036 194.927737 
+L 143.367264 193.033993 
+L 146.352493 191.140249 
+L 149.337722 189.246505 
+L 152.322951 187.352762 
+L 155.30818 185.459018 
+L 158.293409 183.565274 
+L 161.278638 181.67153 
+L 164.263867 179.777786 
+L 167.249096 177.884042 
+L 170.234325 175.990298 
+L 173.219554 174.096555 
+L 176.204783 172.202811 
+L 179.190012 170.309067 
+L 182.175241 168.415323 
+L 185.16047 166.521579 
+L 188.145699 164.627835 
+L 191.130928 162.734091 
+L 194.116157 160.840347 
+L 197.101386 158.946604 
+L 200.086615 157.05286 
+L 203.071844 155.159116 
+L 206.057073 153.265372 
+L 209.042302 151.371628 
+L 212.027531 149.477884 
+L 215.01276 147.58414 
+L 217.997989 145.690397 
+L 220.983218 143.796653 
+L 223.968447 141.902909 
+L 226.953676 140.009165 
+L 229.938905 138.115421 
+L 232.924134 136.221677 
+L 235.909363 134.327933 
+L 238.894592 132.434189 
+L 241.879821 130.540446 
+L 244.86505 128.646702 
+L 247.850279 126.752958 
+L 250.835508 124.859214 
+L 253.820737 122.96547 
+L 256.805966 121.071726 
+L 259.791195 119.177982 
+L 262.776424 117.284239 
+L 265.761653 115.390495 
+L 268.746882 113.496751 
+L 271.732111 111.603007 
+L 274.71734 109.709263 
+L 277.702569 107.815519 
+L 280.687798 105.921775 
+L 283.673027 104.028032 
+L 286.658256 102.134288 
+L 289.643485 100.240544 
+L 292.628714 98.3468 
+L 295.613943 96.453056 
+L 298.599172 94.559312 
+L 301.584401 92.665568 
+L 304.56963 90.771824 
+L 307.554859 88.878081 
+L 310.540088 86.984337 
+L 313.525317 85.090593 
+L 316.510546 83.196849 
+L 319.495775 81.303105 
+L 322.481004 79.409361 
+L 325.466233 77.515617 
+L 328.451462 75.621874 
+L 331.436691 73.72813 
+L 334.42192 71.834386 
+L 337.407149 69.940642 
+L 340.392378 68.046898 
+L 343.377607 66.153154 
+L 346.362835 64.25941 
+L 349.348064 62.365666 
+L 352.333293 60.471923 
+L 355.318522 58.578179 
+L 358.303751 56.684435 
+L 361.28898 54.790691 
+L 364.274209 52.896947 
+L 367.259438 51.003203 
+L 370.244667 49.109459 
+L 373.229896 47.215716 
+L 376.215125 45.321972 
+L 379.200354 43.428228 
+L 382.185583 41.534484 
+L 385.170812 39.64074 
+L 388.156041 37.746996 
+L 391.14127 35.853252 
+L 394.126499 33.959508 
+" clip-path="url(#hit_rate_vs_fluence-p9293d8544c)" style="fill: none; stroke: var(--s3, #2ec27e); stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="hit_rate_vs_fluence-line2d_190">
+    <path d="M 67.122353 261.39952 
+L 68.73654 260.375526 
+L 71.721769 258.481782 
+L 74.706998 256.588038 
+L 77.692227 254.694294 
+L 80.677456 252.80055 
+L 83.662685 250.906807 
+L 86.647914 249.013063 
+L 89.633143 247.119319 
+L 92.618372 245.225575 
+L 95.603601 243.331831 
+L 98.58883 241.438087 
+L 101.574059 239.544343 
+L 104.559288 237.6506 
+L 107.544517 235.756856 
+L 110.529746 233.863112 
+L 113.514975 231.969368 
+L 116.500204 230.075624 
+L 119.485433 228.18188 
+L 122.470662 226.288136 
+L 125.455891 224.394393 
+L 128.44112 222.500649 
+L 131.426349 220.606905 
+L 134.411578 218.713161 
+L 137.396807 216.819417 
+L 140.382036 214.925673 
+L 143.367264 213.031929 
+L 146.352493 211.138185 
+L 149.337722 209.244442 
+L 152.322951 207.350698 
+L 155.30818 205.456954 
+L 158.293409 203.56321 
+L 161.278638 201.669466 
+L 164.263867 199.775722 
+L 167.249096 197.881978 
+L 170.234325 195.988235 
+L 173.219554 194.094491 
+L 176.204783 192.200747 
+L 179.190012 190.307003 
+L 182.175241 188.413259 
+L 185.16047 186.519515 
+L 188.145699 184.625771 
+L 191.130928 182.732027 
+L 194.116157 180.838284 
+L 197.101386 178.94454 
+L 200.086615 177.050796 
+L 203.071844 175.157052 
+L 206.057073 173.263308 
+L 209.042302 171.369564 
+L 212.027531 169.47582 
+L 215.01276 167.582077 
+L 217.997989 165.688333 
+L 220.983218 163.794589 
+L 223.968447 161.900845 
+L 226.953676 160.007101 
+L 229.938905 158.113357 
+L 232.924134 156.219613 
+L 235.909363 154.325869 
+L 238.894592 152.432126 
+L 241.879821 150.538382 
+L 244.86505 148.644638 
+L 247.850279 146.750894 
+L 250.835508 144.85715 
+L 253.820737 142.963406 
+L 256.805966 141.069662 
+L 259.791195 139.175919 
+L 262.776424 137.282175 
+L 265.761653 135.388431 
+L 268.746882 133.494687 
+L 271.732111 131.600943 
+L 274.71734 129.707199 
+L 277.702569 127.813455 
+L 280.687798 125.919712 
+L 283.673027 124.025968 
+L 286.658256 122.132224 
+L 289.643485 120.23848 
+L 292.628714 118.344736 
+L 295.613943 116.450992 
+L 298.599172 114.557248 
+L 301.584401 112.663504 
+L 304.56963 110.769761 
+L 307.554859 108.876017 
+L 310.540088 106.982273 
+L 313.525317 105.088529 
+L 316.510546 103.194785 
+L 319.495775 101.301041 
+L 322.481004 99.407297 
+L 325.466233 97.513554 
+L 328.451462 95.61981 
+L 331.436691 93.726066 
+L 334.42192 91.832322 
+L 337.407149 89.938578 
+L 340.392378 88.044834 
+L 343.377607 86.15109 
+L 346.362835 84.257346 
+L 349.348064 82.363603 
+L 352.333293 80.469859 
+L 355.318522 78.576115 
+L 358.303751 76.682371 
+L 361.28898 74.788627 
+L 364.274209 72.894883 
+L 367.259438 71.001139 
+L 370.244667 69.107396 
+L 373.229896 67.213652 
+L 376.215125 65.319908 
+L 379.200354 63.426164 
+L 382.185583 61.53242 
+L 385.170812 59.638676 
+L 388.156041 57.744932 
+L 391.14127 55.851188 
+L 394.126499 53.957445 
+" clip-path="url(#hit_rate_vs_fluence-p9293d8544c)" style="fill: none; stroke: var(--s4, #ff7800); stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="hit_rate_vs_fluence-line2d_191">
+    <path d="M 109.897782 261.39952 
+L 110.529746 260.99862 
+L 113.514975 259.104876 
+L 116.500204 257.211133 
+L 119.485433 255.317389 
+L 122.470662 253.423645 
+L 125.455891 251.529901 
+L 128.44112 249.636157 
+L 131.426349 247.742413 
+L 134.411578 245.848669 
+L 137.396807 243.954926 
+L 140.382036 242.061182 
+L 143.367264 240.167438 
+L 146.352493 238.273694 
+L 149.337722 236.37995 
+L 152.322951 234.486206 
+L 155.30818 232.592462 
+L 158.293409 230.698718 
+L 161.278638 228.804975 
+L 164.263867 226.911231 
+L 167.249096 225.017487 
+L 170.234325 223.123743 
+L 173.219554 221.229999 
+L 176.204783 219.336255 
+L 179.190012 217.442511 
+L 182.175241 215.548768 
+L 185.16047 213.655024 
+L 188.145699 211.76128 
+L 191.130928 209.867536 
+L 194.116157 207.973792 
+L 197.101386 206.080048 
+L 200.086615 204.186304 
+L 203.071844 202.29256 
+L 206.057073 200.398817 
+L 209.042302 198.505073 
+L 212.027531 196.611329 
+L 215.01276 194.717585 
+L 217.997989 192.823841 
+L 220.983218 190.930097 
+L 223.968447 189.036353 
+L 226.953676 187.14261 
+L 229.938905 185.248866 
+L 232.924134 183.355122 
+L 235.909363 181.461378 
+L 238.894592 179.567634 
+L 241.879821 177.67389 
+L 244.86505 175.780146 
+L 247.850279 173.886403 
+L 250.835508 171.992659 
+L 253.820737 170.098915 
+L 256.805966 168.205171 
+L 259.791195 166.311427 
+L 262.776424 164.417683 
+L 265.761653 162.523939 
+L 268.746882 160.630195 
+L 271.732111 158.736452 
+L 274.71734 156.842708 
+L 277.702569 154.948964 
+L 280.687798 153.05522 
+L 283.673027 151.161476 
+L 286.658256 149.267732 
+L 289.643485 147.373988 
+L 292.628714 145.480245 
+L 295.613943 143.586501 
+L 298.599172 141.692757 
+L 301.584401 139.799013 
+L 304.56963 137.905269 
+L 307.554859 136.011525 
+L 310.540088 134.117781 
+L 313.525317 132.224037 
+L 316.510546 130.330294 
+L 319.495775 128.43655 
+L 322.481004 126.542806 
+L 325.466233 124.649062 
+L 328.451462 122.755318 
+L 331.436691 120.861574 
+L 334.42192 118.96783 
+L 337.407149 117.074087 
+L 340.392378 115.180343 
+L 343.377607 113.286599 
+L 346.362835 111.392855 
+L 349.348064 109.499111 
+L 352.333293 107.605367 
+L 355.318522 105.711623 
+L 358.303751 103.817879 
+L 361.28898 101.924136 
+L 364.274209 100.030392 
+L 367.259438 98.136648 
+L 370.244667 96.242904 
+L 373.229896 94.34916 
+L 376.215125 92.455416 
+L 379.200354 90.561672 
+L 382.185583 88.667929 
+L 385.170812 86.774185 
+L 388.156041 84.880441 
+L 391.14127 82.986697 
+L 394.126499 81.092953 
+" clip-path="url(#hit_rate_vs_fluence-p9293d8544c)" style="fill: none; stroke: var(--s5, #9141ac); stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="hit_rate_vs_fluence-line2d_192">
+    <path d="M 134.919804 261.39952 
+L 137.396807 259.82818 
+L 140.382036 257.934437 
+L 143.367264 256.040693 
+L 146.352493 254.146949 
+L 149.337722 252.253205 
+L 152.322951 250.359461 
+L 155.30818 248.465717 
+L 158.293409 246.571973 
+L 161.278638 244.67823 
+L 164.263867 242.784486 
+L 167.249096 240.890742 
+L 170.234325 238.996998 
+L 173.219554 237.103254 
+L 176.204783 235.20951 
+L 179.190012 233.315766 
+L 182.175241 231.422022 
+L 185.16047 229.528279 
+L 188.145699 227.634535 
+L 191.130928 225.740791 
+L 194.116157 223.847047 
+L 197.101386 221.953303 
+L 200.086615 220.059559 
+L 203.071844 218.165815 
+L 206.057073 216.272072 
+L 209.042302 214.378328 
+L 212.027531 212.484584 
+L 215.01276 210.59084 
+L 217.997989 208.697096 
+L 220.983218 206.803352 
+L 223.968447 204.909608 
+L 226.953676 203.015864 
+L 229.938905 201.122121 
+L 232.924134 199.228377 
+L 235.909363 197.334633 
+L 238.894592 195.440889 
+L 241.879821 193.547145 
+L 244.86505 191.653401 
+L 247.850279 189.759657 
+L 250.835508 187.865914 
+L 253.820737 185.97217 
+L 256.805966 184.078426 
+L 259.791195 182.184682 
+L 262.776424 180.290938 
+L 265.761653 178.397194 
+L 268.746882 176.50345 
+L 271.732111 174.609706 
+L 274.71734 172.715963 
+L 277.702569 170.822219 
+L 280.687798 168.928475 
+L 283.673027 167.034731 
+L 286.658256 165.140987 
+L 289.643485 163.247243 
+L 292.628714 161.353499 
+L 295.613943 159.459756 
+L 298.599172 157.566012 
+L 301.584401 155.672268 
+L 304.56963 153.778524 
+L 307.554859 151.88478 
+L 310.540088 149.991036 
+L 313.525317 148.097292 
+L 316.510546 146.203549 
+L 319.495775 144.309805 
+L 322.481004 142.416061 
+L 325.466233 140.522317 
+L 328.451462 138.628573 
+L 331.436691 136.734829 
+L 334.42192 134.841085 
+L 337.407149 132.947341 
+L 340.392378 131.053598 
+L 343.377607 129.159854 
+L 346.362835 127.26611 
+L 349.348064 125.372366 
+L 352.333293 123.478622 
+L 355.318522 121.584878 
+L 358.303751 119.691134 
+L 361.28898 117.797391 
+L 364.274209 115.903647 
+L 367.259438 114.009903 
+L 370.244667 112.116159 
+L 373.229896 110.222415 
+L 376.215125 108.328671 
+L 379.200354 106.434927 
+L 382.185583 104.541183 
+L 385.170812 102.64744 
+L 388.156041 100.753696 
+L 391.14127 98.859952 
+L 394.126499 96.966208 
+" clip-path="url(#hit_rate_vs_fluence-p9293d8544c)" style="fill: none; stroke: var(--s6, #986a44); stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="hit_rate_vs_fluence-PathCollection_1">
+    <path d="M 320.078049 229.305233 
+L 326.078049 229.305233 
+L 326.078049 223.305233 
+L 320.078049 223.305233 
+z
+" style="fill: var(--s4, #ff7800); stroke: Canvas; stroke-width: 0.45"/>
+    <path d="M 332.58906 229.305233 
+L 338.58906 229.305233 
+L 338.58906 223.305233 
+L 332.58906 223.305233 
+z
+" style="fill: var(--s4, #ff7800); stroke: Canvas; stroke-width: 0.45"/>
+    <path d="M 391.126499 229.305233 
+L 397.126499 229.305233 
+L 397.126499 223.305233 
+L 391.126499 223.305233 
+z
+" style="fill: var(--s4, #ff7800); stroke: Canvas; stroke-width: 0.45"/>
+    <path d="M 396.752204 229.305233 
+L 402.752204 229.305233 
+L 402.752204 223.305233 
+L 396.752204 223.305233 
+z
+" style="fill: var(--s4, #ff7800); stroke: Canvas; stroke-width: 0.45"/>
+   </g>
+   <g id="hit_rate_vs_fluence-PathCollection_2">
+    <defs>
+     <path id="hit_rate_vs_fluence-C0_0_facf351cce" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 -0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+"/>
+    </defs>
+    <use xlink:href="#hit_rate_vs_fluence-C0_0_facf351cce" x="81.659679" y="226.305233" style="fill: var(--s6, #986a44); stroke: Canvas; stroke-width: 0.45"/>
+    <use xlink:href="#hit_rate_vs_fluence-C0_0_facf351cce" x="120.31487" y="226.305233" style="fill: var(--s6, #986a44); stroke: Canvas; stroke-width: 0.45"/>
+    <use xlink:href="#hit_rate_vs_fluence-C0_0_facf351cce" x="166.230901" y="226.305233" style="fill: var(--s6, #986a44); stroke: Canvas; stroke-width: 0.45"/>
+    <use xlink:href="#hit_rate_vs_fluence-C0_0_facf351cce" x="179.071925" y="226.305233" style="fill: var(--s6, #986a44); stroke: Canvas; stroke-width: 0.45"/>
+    <use xlink:href="#hit_rate_vs_fluence-C0_0_facf351cce" x="186.606854" y="226.305233" style="fill: var(--s6, #986a44); stroke: Canvas; stroke-width: 0.45"/>
+   </g>
+   <g id="hit_rate_vs_fluence-legend_1">
+    <g id="hit_rate_vs_fluence-patch_7">
+     <path d="M 44.48425 121.675 
+L 124.06175 121.675 
+Q 125.66175 121.675 125.66175 120.075 
+L 125.66175 12.424 
+Q 125.66175 10.824 124.06175 10.824 
+L 44.48425 10.824 
+Q 42.88425 10.824 42.88425 12.424 
+L 42.88425 120.075 
+Q 42.88425 121.675 44.48425 121.675 
+z
+" style="fill: Canvas; opacity: 0.85"/>
+    </g>
+    <g id="hit_rate_vs_fluence-text_15">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="49.741125" y="20.472" transform="rotate(-0 49.741125 20.472)">Pixel pitch / source</text>
+    </g>
+    <g id="hit_rate_vs_fluence-line2d_193">
+     <path d="M 46.08425 30.12 
+L 54.08425 30.12 
+L 62.08425 30.12 
+" style="fill: none; stroke: var(--s1, #3584e4); stroke-width: 1.8; stroke-linecap: square"/>
+    </g>
+    <g id="hit_rate_vs_fluence-text_16">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="68.48425" y="32.92" transform="rotate(-0 68.48425 32.92)">100 µm</text>
+    </g>
+    <g id="hit_rate_vs_fluence-line2d_194">
+     <path d="M 46.08425 42.1205 
+L 54.08425 42.1205 
+L 62.08425 42.1205 
+" style="fill: none; stroke: var(--s2, #e01b24); stroke-width: 1.8; stroke-linecap: square"/>
+    </g>
+    <g id="hit_rate_vs_fluence-text_17">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="68.48425" y="44.9205" transform="rotate(-0 68.48425 44.9205)">75 µm</text>
+    </g>
+    <g id="hit_rate_vs_fluence-line2d_195">
+     <path d="M 46.08425 54.121 
+L 54.08425 54.121 
+L 62.08425 54.121 
+" style="fill: none; stroke: var(--s3, #2ec27e); stroke-width: 1.8; stroke-linecap: square"/>
+    </g>
+    <g id="hit_rate_vs_fluence-text_18">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="68.48425" y="56.921" transform="rotate(-0 68.48425 56.921)">50 µm</text>
+    </g>
+    <g id="hit_rate_vs_fluence-line2d_196">
+     <path d="M 46.08425 66.1215 
+L 54.08425 66.1215 
+L 62.08425 66.1215 
+" style="fill: none; stroke: var(--s4, #ff7800); stroke-width: 1.8; stroke-linecap: square"/>
+    </g>
+    <g id="hit_rate_vs_fluence-text_19">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="68.48425" y="68.9215" transform="rotate(-0 68.48425 68.9215)">30 µm</text>
+    </g>
+    <g id="hit_rate_vs_fluence-line2d_197">
+     <path d="M 46.08425 78.122 
+L 54.08425 78.122 
+L 62.08425 78.122 
+" style="fill: none; stroke: var(--s5, #9141ac); stroke-width: 1.8; stroke-linecap: square"/>
+    </g>
+    <g id="hit_rate_vs_fluence-text_20">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="68.48425" y="80.922" transform="rotate(-0 68.48425 80.922)">15 µm</text>
+    </g>
+    <g id="hit_rate_vs_fluence-line2d_198">
+     <path d="M 46.08425 90.1225 
+L 54.08425 90.1225 
+L 62.08425 90.1225 
+" style="fill: none; stroke: var(--s6, #986a44); stroke-width: 1.8; stroke-linecap: square"/>
+    </g>
+    <g id="hit_rate_vs_fluence-text_21">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="68.48425" y="92.9225" transform="rotate(-0 68.48425 92.9225)">10 µm</text>
+    </g>
+    <g id="hit_rate_vs_fluence-line2d_199">
+     <defs>
+      <path id="hit_rate_vs_fluence-m6dcd8a10b1" d="M -2.5 2.5 
+L 2.5 2.5 
+L 2.5 -2.5 
+L -2.5 -2.5 
+z
+" style="stroke: Canvas; stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#hit_rate_vs_fluence-m6dcd8a10b1" x="54.08425" y="102.123" style="fill: var(--s4, #ff7800); stroke: Canvas; stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-text_22">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="68.48425" y="104.923" transform="rotate(-0 68.48425 104.923)">Photon source</text>
+    </g>
+    <g id="hit_rate_vs_fluence-line2d_200">
+     <defs>
+      <path id="hit_rate_vs_fluence-mf618463a49" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: Canvas; stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#hit_rate_vs_fluence-mf618463a49" x="54.08425" y="114.123" style="fill: var(--s6, #986a44); stroke: Canvas; stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="hit_rate_vs_fluence-text_23">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="68.48425" y="116.923" transform="rotate(-0 68.48425 116.923)">Electron source</text>
+    </g>
+   </g>
+   <g id="hit_rate_vs_fluence-text_24">
+    <text style="font-size: 7px; fill: var(--s4, #ff7800)" transform="translate(321.220049 215.615787) rotate(-90)">PETRA III</text>
+   </g>
+   <g id="hit_rate_vs_fluence-text_25">
+    <text style="font-size: 7px; fill: var(--s4, #ff7800)" transform="translate(341.73106 215.615787) rotate(-90)">PETRA IV</text>
+   </g>
+   <g id="hit_rate_vs_fluence-text_26">
+    <text style="font-size: 7px; fill: var(--s4, #ff7800)" transform="translate(388.268499 215.615787) rotate(-90)">ESRF-EBS</text>
+   </g>
+   <g id="hit_rate_vs_fluence-text_27">
+    <text style="font-size: 7px; fill: var(--s4, #ff7800)" transform="translate(409.894204 215.615787) rotate(-90)">EuXFEL CW</text>
+   </g>
+   <g id="hit_rate_vs_fluence-text_28">
+    <text style="font-size: 7px; fill: var(--s6, #986a44)" transform="translate(83.801679 215.615787) rotate(-90)">ELSA</text>
+   </g>
+   <g id="hit_rate_vs_fluence-text_29">
+    <text style="font-size: 7px; fill: var(--s6, #986a44)" transform="translate(122.45687 215.615787) rotate(-90)">Talos F200</text>
+   </g>
+   <g id="hit_rate_vs_fluence-text_30">
+    <text style="font-size: 7px; fill: var(--s6, #986a44)" transform="translate(163.372682 215.615787) rotate(-90)">Spectra</text>
+   </g>
+   <g id="hit_rate_vs_fluence-text_31">
+    <text style="font-size: 7px; fill: var(--s6, #986a44)" transform="translate(181.213925 215.615787) rotate(-90)">F200X</text>
+   </g>
+   <g id="hit_rate_vs_fluence-text_32">
+    <text style="font-size: 7px; fill: var(--s6, #986a44)" transform="translate(193.748854 215.615787) rotate(-90)">Themis</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="hit_rate_vs_fluence-p9293d8544c">
+   <rect x="38.88425" y="6.824" width="383.51527" height="225.35552"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,2301 @@
+<svg class="drawn" role="img" aria-label="survey_enob_vs_energy" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 425.99952 289.19952" xmlns="http://www.w3.org/2000/svg" version="1.1"><g id="survey_enob_vs_energy-figure_1">
+  <g id="survey_enob_vs_energy-patch_1">
+   <path d="M 0 289.19952 
+L 425.99952 289.19952 
+L 425.99952 0 
+L 0 0 
+L 0 289.19952 
+z
+" style="fill: none"/>
+  </g>
+  <g id="survey_enob_vs_energy-axes_1">
+   <g id="survey_enob_vs_energy-patch_2">
+    <path d="M 27.548 261.65152 
+L 422.39952 261.65152 
+L 422.39952 3.6 
+L 27.548 3.6 
+L 27.548 261.65152 
+z
+" style="fill: none"/>
+   </g>
+   <g id="survey_enob_vs_energy-matplotlib.axis_1">
+    <g id="survey_enob_vs_energy-xtick_1">
+     <g id="survey_enob_vs_energy-line2d_1">
+      <defs>
+       <path id="survey_enob_vs_energy-me1139de5ac" d="M 0 0 
+L 0 -3 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-me1139de5ac" x="115.100655" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_2">
+      <defs>
+       <path id="survey_enob_vs_energy-m4e41bd02a8" d="M 0 0 
+L 0 3 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m4e41bd02a8" x="115.100655" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-text_1">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="115.100655" y="271.59952" transform="rotate(-0 115.100655 271.59952)">1</text>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_2">
+     <g id="survey_enob_vs_energy-line2d_3">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-me1139de5ac" x="211.607006" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_4">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m4e41bd02a8" x="211.607006" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-text_2">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="211.607006" y="271.59952" transform="rotate(-0 211.607006 271.59952)">10</text>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_3">
+     <g id="survey_enob_vs_energy-line2d_5">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-me1139de5ac" x="308.113357" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_6">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m4e41bd02a8" x="308.113357" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-text_3">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="308.113357" y="271.59952" transform="rotate(-0 308.113357 271.59952)">100</text>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_4">
+     <g id="survey_enob_vs_energy-line2d_7">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-me1139de5ac" x="404.619709" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_8">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m4e41bd02a8" x="404.619709" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-text_4">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="404.619709" y="271.59952" transform="rotate(-0 404.619709 271.59952)">1000</text>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_5">
+     <g id="survey_enob_vs_energy-line2d_9">
+      <defs>
+       <path id="survey_enob_vs_energy-m8fb37f2c96" d="M 0 0 
+L 0 -1.5 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="47.64561" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_10">
+      <defs>
+       <path id="survey_enob_vs_energy-mdfe217a74c" d="M 0 0 
+L 0 1.5 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="47.64561" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_6">
+     <g id="survey_enob_vs_energy-line2d_11">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="64.639535" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_12">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="64.639535" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_7">
+     <g id="survey_enob_vs_energy-line2d_13">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="76.696916" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_14">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="76.696916" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_8">
+     <g id="survey_enob_vs_energy-line2d_15">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="86.049348" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_16">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="86.049348" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_9">
+     <g id="survey_enob_vs_energy-line2d_17">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="93.690841" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_18">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="93.690841" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_10">
+     <g id="survey_enob_vs_energy-line2d_19">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="100.151632" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_20">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="100.151632" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_11">
+     <g id="survey_enob_vs_energy-line2d_21">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="105.748223" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_22">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="105.748223" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_12">
+     <g id="survey_enob_vs_energy-line2d_23">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="110.684766" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_24">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="110.684766" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_13">
+     <g id="survey_enob_vs_energy-line2d_25">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="144.151961" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_26">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="144.151961" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_14">
+     <g id="survey_enob_vs_energy-line2d_27">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="161.145886" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_28">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="161.145886" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_15">
+     <g id="survey_enob_vs_energy-line2d_29">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="173.203268" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_30">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="173.203268" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_16">
+     <g id="survey_enob_vs_energy-line2d_31">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="182.555699" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_32">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="182.555699" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_17">
+     <g id="survey_enob_vs_energy-line2d_33">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="190.197193" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_34">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="190.197193" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_18">
+     <g id="survey_enob_vs_energy-line2d_35">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="196.657983" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_36">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="196.657983" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_19">
+     <g id="survey_enob_vs_energy-line2d_37">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="202.254574" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_38">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="202.254574" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_20">
+     <g id="survey_enob_vs_energy-line2d_39">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="207.191118" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_40">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="207.191118" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_21">
+     <g id="survey_enob_vs_energy-line2d_41">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="240.658312" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_42">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="240.658312" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_22">
+     <g id="survey_enob_vs_energy-line2d_43">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="257.652237" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_44">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="257.652237" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_23">
+     <g id="survey_enob_vs_energy-line2d_45">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="269.709619" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_46">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="269.709619" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_24">
+     <g id="survey_enob_vs_energy-line2d_47">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="279.062051" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_48">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="279.062051" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_25">
+     <g id="survey_enob_vs_energy-line2d_49">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="286.703544" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_50">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="286.703544" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_26">
+     <g id="survey_enob_vs_energy-line2d_51">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="293.164334" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_52">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="293.164334" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_27">
+     <g id="survey_enob_vs_energy-line2d_53">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="298.760926" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_54">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="298.760926" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_28">
+     <g id="survey_enob_vs_energy-line2d_55">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="303.697469" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_56">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="303.697469" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_29">
+     <g id="survey_enob_vs_energy-line2d_57">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="337.164664" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_58">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="337.164664" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_30">
+     <g id="survey_enob_vs_energy-line2d_59">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="354.158589" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_60">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="354.158589" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_31">
+     <g id="survey_enob_vs_energy-line2d_61">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="366.21597" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_62">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="366.21597" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_32">
+     <g id="survey_enob_vs_energy-line2d_63">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="375.568402" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_64">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="375.568402" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_33">
+     <g id="survey_enob_vs_energy-line2d_65">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="383.209895" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_66">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="383.209895" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_34">
+     <g id="survey_enob_vs_energy-line2d_67">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="389.670686" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_68">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="389.670686" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_35">
+     <g id="survey_enob_vs_energy-line2d_69">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="395.267277" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_70">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="395.267277" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-xtick_36">
+     <g id="survey_enob_vs_energy-line2d_71">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m8fb37f2c96" x="400.20382" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_72">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mdfe217a74c" x="400.20382" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-text_5">
+     <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="224.97376" y="283.59952" transform="rotate(-0 224.97376 283.59952)">Energy per conversion (pJ)</text>
+    </g>
+   </g>
+   <g id="survey_enob_vs_energy-matplotlib.axis_2">
+    <g id="survey_enob_vs_energy-ytick_1">
+     <g id="survey_enob_vs_energy-line2d_73">
+      <defs>
+       <path id="survey_enob_vs_energy-m53a70e8c30" d="M 0 0 
+L 3 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m53a70e8c30" x="27.548" y="252.094056" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_74">
+      <defs>
+       <path id="survey_enob_vs_energy-mbe305ae2e5" d="M 0 0 
+L -3 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mbe305ae2e5" x="422.39952" y="252.094056" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-text_6">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="24.048" y="255.318056" transform="rotate(-0 24.048 255.318056)">6</text>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-ytick_2">
+     <g id="survey_enob_vs_energy-line2d_75">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m53a70e8c30" x="27.548" y="204.306738" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_76">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mbe305ae2e5" x="422.39952" y="204.306738" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-text_7">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="24.048" y="207.530738" transform="rotate(-0 24.048 207.530738)">8</text>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-ytick_3">
+     <g id="survey_enob_vs_energy-line2d_77">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m53a70e8c30" x="27.548" y="156.519419" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_78">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mbe305ae2e5" x="422.39952" y="156.519419" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-text_8">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="24.048" y="159.743419" transform="rotate(-0 24.048 159.743419)">10</text>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-ytick_4">
+     <g id="survey_enob_vs_energy-line2d_79">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m53a70e8c30" x="27.548" y="108.732101" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_80">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mbe305ae2e5" x="422.39952" y="108.732101" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-text_9">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="24.048" y="111.956101" transform="rotate(-0 24.048 111.956101)">12</text>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-ytick_5">
+     <g id="survey_enob_vs_energy-line2d_81">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m53a70e8c30" x="27.548" y="60.944782" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_82">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mbe305ae2e5" x="422.39952" y="60.944782" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-text_10">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="24.048" y="64.168782" transform="rotate(-0 24.048 64.168782)">14</text>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-ytick_6">
+     <g id="survey_enob_vs_energy-line2d_83">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m53a70e8c30" x="27.548" y="13.157464" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_84">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-mbe305ae2e5" x="422.39952" y="13.157464" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-text_11">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="24.048" y="16.381464" transform="rotate(-0 24.048 16.381464)">16</text>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-ytick_7">
+     <g id="survey_enob_vs_energy-line2d_85">
+      <defs>
+       <path id="survey_enob_vs_energy-m6485732a19" d="M 0 0 
+L 1.5 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m6485732a19" x="27.548" y="240.147227" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_86">
+      <defs>
+       <path id="survey_enob_vs_energy-m4bc511e06e" d="M 0 0 
+L -1.5 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m4bc511e06e" x="422.39952" y="240.147227" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-ytick_8">
+     <g id="survey_enob_vs_energy-line2d_87">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m6485732a19" x="27.548" y="228.200397" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_88">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m4bc511e06e" x="422.39952" y="228.200397" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-ytick_9">
+     <g id="survey_enob_vs_energy-line2d_89">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m6485732a19" x="27.548" y="216.253567" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_90">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m4bc511e06e" x="422.39952" y="216.253567" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-ytick_10">
+     <g id="survey_enob_vs_energy-line2d_91">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m6485732a19" x="27.548" y="192.359908" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_92">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m4bc511e06e" x="422.39952" y="192.359908" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-ytick_11">
+     <g id="survey_enob_vs_energy-line2d_93">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m6485732a19" x="27.548" y="180.413079" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_94">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m4bc511e06e" x="422.39952" y="180.413079" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-ytick_12">
+     <g id="survey_enob_vs_energy-line2d_95">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m6485732a19" x="27.548" y="168.466249" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_96">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m4bc511e06e" x="422.39952" y="168.466249" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-ytick_13">
+     <g id="survey_enob_vs_energy-line2d_97">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m6485732a19" x="27.548" y="144.57259" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_98">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m4bc511e06e" x="422.39952" y="144.57259" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-ytick_14">
+     <g id="survey_enob_vs_energy-line2d_99">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m6485732a19" x="27.548" y="132.62576" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_100">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m4bc511e06e" x="422.39952" y="132.62576" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-ytick_15">
+     <g id="survey_enob_vs_energy-line2d_101">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m6485732a19" x="27.548" y="120.67893" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_102">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m4bc511e06e" x="422.39952" y="120.67893" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-ytick_16">
+     <g id="survey_enob_vs_energy-line2d_103">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m6485732a19" x="27.548" y="96.785271" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_104">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m4bc511e06e" x="422.39952" y="96.785271" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-ytick_17">
+     <g id="survey_enob_vs_energy-line2d_105">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m6485732a19" x="27.548" y="84.838441" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_106">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m4bc511e06e" x="422.39952" y="84.838441" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-ytick_18">
+     <g id="survey_enob_vs_energy-line2d_107">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m6485732a19" x="27.548" y="72.891612" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_108">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m4bc511e06e" x="422.39952" y="72.891612" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-ytick_19">
+     <g id="survey_enob_vs_energy-line2d_109">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m6485732a19" x="27.548" y="48.997953" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_110">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m4bc511e06e" x="422.39952" y="48.997953" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-ytick_20">
+     <g id="survey_enob_vs_energy-line2d_111">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m6485732a19" x="27.548" y="37.051123" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_112">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m4bc511e06e" x="422.39952" y="37.051123" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-ytick_21">
+     <g id="survey_enob_vs_energy-line2d_113">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m6485732a19" x="27.548" y="25.104293" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_enob_vs_energy-line2d_114">
+      <g>
+       <use xlink:href="#survey_enob_vs_energy-m4bc511e06e" x="422.39952" y="25.104293" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-text_12">
+     <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="10.048" y="132.62576" transform="rotate(-90 10.048 132.62576)">Effective number of bits (ENOB)</text>
+    </g>
+   </g>
+   <g id="survey_enob_vs_energy-patch_3">
+    <path d="M 27.548 261.65152 
+L 27.548 3.6 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="survey_enob_vs_energy-patch_4">
+    <path d="M 422.39952 261.65152 
+L 422.39952 3.6 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="survey_enob_vs_energy-patch_5">
+    <path d="M 27.548 261.65152 
+L 422.39952 261.65152 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="survey_enob_vs_energy-patch_6">
+    <path d="M 27.548 3.6 
+L 422.39952 3.6 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_1">
+    <path d="M 317.465789 140.643733 
+L 314.965789 145.643733 
+L 319.965789 145.643733 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 340.390268 114.567098 
+L 337.890268 119.567098 
+L 342.890268 119.567098 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 296.611112 106.232101 
+L 294.111112 111.232101 
+L 299.111112 111.232101 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 244.013077 180.453268 
+L 241.513077 185.453268 
+L 246.513077 185.453268 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 312.108014 103.453768 
+L 309.608014 108.453768 
+L 314.608014 108.453768 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 327.542699 131.237093 
+L 325.042699 136.237093 
+L 330.042699 136.237093 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 281.767001 116.551621 
+L 279.267001 121.551621 
+L 284.267001 121.551621 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 313.696849 86.386869 
+L 311.196849 91.386869 
+L 316.196849 91.386869 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_2">
+    <path d="M 296.055976 182.674936 
+L 298.555976 177.674936 
+L 293.555976 177.674936 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 238.851762 160.051371 
+L 241.351762 155.051371 
+L 236.351762 155.051371 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 175.192694 166.163703 
+L 177.692694 161.163703 
+L 172.692694 161.163703 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 215.218901 168.783273 
+L 217.718901 163.783273 
+L 212.718901 163.783273 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 235.774127 137.229355 
+L 238.274127 132.229355 
+L 233.274127 132.229355 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_3">
+    <path d="M 176.682304 206.092309 
+L 181.682304 206.092309 
+L 181.682304 201.092309 
+L 176.682304 201.092309 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 181.699525 155.68542 
+L 186.699525 155.68542 
+L 186.699525 150.68542 
+L 181.699525 150.68542 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 216.331459 150.922565 
+L 221.331459 150.922565 
+L 221.331459 145.922565 
+L 216.331459 145.922565 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 184.805551 157.669943 
+L 189.805551 157.669943 
+L 189.805551 152.669943 
+L 184.805551 152.669943 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 186.903879 228.39835 
+L 191.903879 228.39835 
+L 191.903879 223.39835 
+L 186.903879 223.39835 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_4">
+    <defs>
+     <path id="survey_enob_vs_energy-C0_0_97d1eacd62" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_enob_vs_energy-C0_0_97d1eacd62" x="230.311869" y="138.103044" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C0_0_97d1eacd62" x="330.353142" y="152.391611" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C0_0_97d1eacd62" x="223.664388" y="211.530402" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C0_0_97d1eacd62" x="287.689758" y="132.149474" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C0_0_97d1eacd62" x="183.590621" y="202.7985" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C0_0_97d1eacd62" x="277.351112" y="128.180428" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C0_0_97d1eacd62" x="215.601663" y="162.512679" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C0_0_97d1eacd62" x="184.199525" y="203.592309" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C0_0_97d1eacd62" x="164.50065" y="234.153967" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C0_0_97d1eacd62" x="148.901813" y="156.360657" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C0_0_97d1eacd62" x="117.641565" y="237.726108" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_5">
+    <defs>
+     <path id="survey_enob_vs_energy-C1_0_c6352aba9d" d="M -0.833333 2.5 
+L 0.833333 2.5 
+L 0.833333 0.833333 
+L 2.5 0.833333 
+L 2.5 -0.833333 
+L 0.833333 -0.833333 
+L 0.833333 -2.5 
+L -0.833333 -2.5 
+L -0.833333 -0.833333 
+L -2.5 -0.833333 
+L -2.5 0.833333 
+L -0.833333 0.833333 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_enob_vs_energy-C1_0_c6352aba9d" x="131.531992" y="240.504441" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C1_0_c6352aba9d" x="132.649716" y="246.45801" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_6">
+    <defs>
+     <path id="survey_enob_vs_energy-m86634fbefe" d="M 0 -2.5 
+L -2.165064 -1.25 
+L -2.165064 1.25 
+L -0 2.5 
+L 2.165064 1.25 
+L 2.165064 -1.25 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    </defs>
+    <g>
+     <use xlink:href="#survey_enob_vs_energy-m86634fbefe" x="340.19578" y="108.732101" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    </g>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_7">
+    <defs>
+     <path id="survey_enob_vs_energy-C2_0_97d1eacd62" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_enob_vs_energy-C2_0_97d1eacd62" x="231.305881" y="139.214377" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C2_0_97d1eacd62" x="211.607006" y="121.829954" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C2_0_97d1eacd62" x="134.244393" y="251.617771" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C2_0_97d1eacd62" x="130.961749" y="169.061606" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_8">
+    <path d="M 167.782831 164.814227 
+L 172.782831 164.814227 
+L 172.782831 159.814227 
+L 167.782831 159.814227 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 195.338686 111.629005 
+L 200.338686 111.629005 
+L 200.338686 106.629005 
+L 195.338686 106.629005 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 306.134012 89.79925 
+L 311.134012 89.79925 
+L 311.134012 84.79925 
+L 306.134012 84.79925 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_9">
+    <path d="M 368.592195 144.020006 
+L 372.127729 140.484472 
+L 368.592195 136.948938 
+L 365.056662 140.484472 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 348.160921 88.850261 
+L 351.696455 85.314727 
+L 348.160921 81.779193 
+L 344.625387 85.314727 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_10">
+    <path d="M 323.323516 132.030902 
+L 320.823516 137.030902 
+L 325.823516 137.030902 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 279.062051 153.860657 
+L 276.562051 158.860657 
+L 281.562051 158.860657 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 304.275577 121.314477 
+L 301.775577 126.314477 
+L 306.775577 126.314477 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_11">
+    <path d="M 311.468121 107.819719 
+L 308.968121 112.819719 
+L 313.968121 112.819719 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 386.110849 83.211632 
+L 383.610849 88.211632 
+L 388.610849 88.211632 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 353.025758 95.91258 
+L 350.525758 100.91258 
+L 355.525758 100.91258 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 275.396159 142.350423 
+L 272.896159 147.350423 
+L 277.896159 147.350423 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 299.539502 111.788766 
+L 297.039502 116.788766 
+L 302.039502 116.788766 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 291.328471 132.030902 
+L 288.828471 137.030902 
+L 293.828471 137.030902 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 395.267277 27.248078 
+L 392.767277 32.248078 
+L 397.767277 32.248078 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 356.336334 80.433299 
+L 353.836334 85.433299 
+L 358.836334 85.433299 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 339.209566 104.644482 
+L 336.709566 109.644482 
+L 341.709566 109.644482 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 269.709619 92.340438 
+L 267.209619 97.340438 
+L 272.209619 97.340438 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 309.757183 104.644482 
+L 307.257183 109.644482 
+L 312.257183 109.644482 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 338.158675 76.067348 
+L 335.658675 81.067348 
+L 340.658675 81.067348 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 395.787932 65.747828 
+L 393.287932 70.747828 
+L 398.287932 70.747828 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 373.784636 110.994956 
+L 371.284636 115.994956 
+L 376.284636 115.994956 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 402.469895 46.696405 
+L 399.969895 51.696405 
+L 404.969895 51.696405 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 346.095864 104.247578 
+L 343.595864 109.247578 
+L 348.595864 109.247578 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 394.420537 37.964503 
+L 391.920537 42.964503 
+L 396.920537 42.964503 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 394.898931 37.964503 
+L 392.398931 42.964503 
+L 397.398931 42.964503 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_12">
+    <defs>
+     <path id="survey_enob_vs_energy-C3_0_97d1eacd62" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_enob_vs_energy-C3_0_97d1eacd62" x="154.334364" y="246.45801" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C3_0_97d1eacd62" x="145.8629" y="243.481226" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C3_0_97d1eacd62" x="267.004669" y="207.95826" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C3_0_97d1eacd62" x="275.567346" y="86.108536" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C3_0_97d1eacd62" x="383.209895" y="54.75307" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C3_0_97d1eacd62" x="245.780719" y="124.012929" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C3_0_97d1eacd62" x="193.205095" y="196.844931" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C3_0_97d1eacd62" x="130.897907" y="250.307985" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C3_0_97d1eacd62" x="378.552706" y="28.160459" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C3_0_97d1eacd62" x="134.908534" y="226.612778" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C3_0_97d1eacd62" x="190.197193" y="230.589763" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C3_0_97d1eacd62" x="298.760926" y="136.118521" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C3_0_97d1eacd62" x="188.776305" y="209.942784" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C3_0_97d1eacd62" x="154.334364" y="221.988046" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C3_0_97d1eacd62" x="362.078569" y="69.835446" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_13">
+    <defs>
+     <path id="survey_enob_vs_energy-C4_0_88c8b11c0c" d="M -2.5 2.5 
+L 2.5 2.5 
+L 2.5 -2.5 
+L -2.5 -2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_enob_vs_energy-C4_0_88c8b11c0c" x="237.953363" y="140.484472" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C4_0_88c8b11c0c" x="273.862734" y="172.236843" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C4_0_88c8b11c0c" x="218.809624" y="159.932799" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C4_0_88c8b11c0c" x="200.104761" y="164.290812" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C4_0_88c8b11c0c" x="260.357187" y="103.969245" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C4_0_88c8b11c0c" x="196.657983" y="117.860907" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C4_0_88c8b11c0c" x="250.344708" y="104.763054" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C4_0_88c8b11c0c" x="192.293238" y="114.68567" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C4_0_88c8b11c0c" x="193.551957" y="137.706139" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C4_0_88c8b11c0c" x="270.333633" y="96.031152" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C4_0_88c8b11c0c" x="214.049183" y="154.376134" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C4_0_88c8b11c0c" x="259.363176" y="119.845431" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C4_0_88c8b11c0c" x="258.259043" y="124.211382" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C4_0_88c8b11c0c" x="217.37352" y="136.515425" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C4_0_88c8b11c0c" x="185.625786" y="150.803992" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C4_0_88c8b11c0c" x="243.883917" y="134.530902" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C4_0_88c8b11c0c" x="236.820532" y="161.123513" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C4_0_88c8b11c0c" x="208.112301" y="150.010183" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C4_0_88c8b11c0c" x="238.947374" y="167.156464" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C4_0_88c8b11c0c" x="217.343072" y="132.943284" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C4_0_88c8b11c0c" x="210.144805" y="165.489464" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C4_0_88c8b11c0c" x="229.156067" y="124.132001" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C4_0_88c8b11c0c" x="200.977963" y="161.123513" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_14">
+    <path d="M 306.183556 178.134347 
+L 308.683556 173.134347 
+L 303.683556 173.134347 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 185.361279 200.932549 
+L 187.861279 195.932549 
+L 182.861279 195.932549 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 224.185042 165.211132 
+L 226.685042 160.211132 
+L 221.685042 160.211132 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 228.554336 190.216124 
+L 231.054336 185.216124 
+L 226.054336 185.216124 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 214.96177 171.561606 
+L 217.46177 166.561606 
+L 212.46177 166.561606 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 229.430902 134.25257 
+L 231.930902 129.25257 
+L 226.930902 129.25257 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 147.955674 239.432299 
+L 150.455674 234.432299 
+L 145.455674 234.432299 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 184.3565 186.643982 
+L 186.8565 181.643982 
+L 181.8565 181.643982 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 219.248499 180.293508 
+L 221.748499 175.293508 
+L 216.748499 175.293508 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 271.557805 157.669943 
+L 274.057805 152.669943 
+L 269.057805 152.669943 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 215.458536 172.75232 
+L 217.958536 167.75232 
+L 212.958536 167.75232 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 260.683354 139.015425 
+L 263.183354 134.015425 
+L 258.183354 134.015425 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 325.107282 131.871142 
+L 327.607282 126.871142 
+L 322.607282 126.871142 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_15">
+    <defs>
+     <path id="survey_enob_vs_energy-mfaf87c8d00" d="M -1.25 2.5 
+L 0 1.25 
+L 1.25 2.5 
+L 2.5 1.25 
+L 1.25 0 
+L 2.5 -1.25 
+L 1.25 -2.5 
+L 0 -1.25 
+L -1.25 -2.5 
+L -2.5 -1.25 
+L -1.25 0 
+L -2.5 1.25 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    </defs>
+    <g>
+     <use xlink:href="#survey_enob_vs_energy-mfaf87c8d00" x="167.606677" y="146.715875" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    </g>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_16">
+    <path d="M 358.469565 172.200235 
+L 362.005099 168.664701 
+L 358.469565 165.129167 
+L 354.934032 168.664701 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 378.273352 40.03099 
+L 381.808886 36.495456 
+L 378.273352 32.959923 
+L 374.737818 36.495456 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 353.034728 38.840276 
+L 356.570262 35.304743 
+L 353.034728 31.769209 
+L 349.499194 35.304743 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 319.855213 73.37098 
+L 323.390747 69.835446 
+L 319.855213 66.299912 
+L 316.319679 69.835446 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 389.670686 155.927145 
+L 393.206219 152.391611 
+L 389.670686 148.856077 
+L 386.135152 152.391611 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 346.517096 175.772377 
+L 350.052629 172.236843 
+L 346.517096 168.701309 
+L 342.981562 172.236843 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 333.897126 88.056452 
+L 337.43266 84.520918 
+L 333.897126 80.985384 
+L 330.361592 84.520918 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_17">
+    <defs>
+     <path id="survey_enob_vs_energy-C5_0_c6352aba9d" d="M -0.833333 2.5 
+L 0.833333 2.5 
+L 0.833333 0.833333 
+L 2.5 0.833333 
+L 2.5 -0.833333 
+L 0.833333 -0.833333 
+L 0.833333 -2.5 
+L -0.833333 -2.5 
+L -0.833333 -0.833333 
+L -2.5 -0.833333 
+L -2.5 0.833333 
+L -0.833333 0.833333 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_enob_vs_energy-C5_0_c6352aba9d" x="178.510718" y="223.040637" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C5_0_c6352aba9d" x="196.05492" y="246.45801" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C5_0_c6352aba9d" x="340.920504" y="100.000199" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C5_0_c6352aba9d" x="163.008956" y="220.659209" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C5_0_c6352aba9d" x="200.288184" y="206.767547" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_18">
+    <defs>
+     <path id="survey_enob_vs_energy-C6_0_683360ae5a" d="M 0 -2.5 
+L -2.165064 -1.25 
+L -2.165064 1.25 
+L -0 2.5 
+L 2.165064 1.25 
+L 2.165064 -1.25 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_enob_vs_energy-C6_0_683360ae5a" x="119.516543" y="220.262304" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C6_0_683360ae5a" x="64.639535" y="243.679678" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C6_0_683360ae5a" x="129.202938" y="224.628255" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C6_0_683360ae5a" x="196.913806" y="211.927307" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C6_0_683360ae5a" x="234.890301" y="116.114527" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_19">
+    <defs>
+     <path id="survey_enob_vs_energy-me8e77735da" d="M -0 2.5 
+L 2.5 -2.5 
+L -2.5 -2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    </defs>
+    <g>
+     <use xlink:href="#survey_enob_vs_energy-me8e77735da" x="195.443052" y="180.174936" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    </g>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_20">
+    <defs>
+     <path id="survey_enob_vs_energy-C7_0_97d1eacd62" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_enob_vs_energy-C7_0_97d1eacd62" x="296.021034" y="187.319219" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C7_0_97d1eacd62" x="219.248499" y="199.226358" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C7_0_97d1eacd62" x="78.741818" y="181.643483" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C7_0_97d1eacd62" x="197.765858" y="148.02566" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C7_0_97d1eacd62" x="207.464162" y="199.226358" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C7_0_97d1eacd62" x="291.453396" y="88.886869" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C7_0_97d1eacd62" x="319.109614" y="123.020668" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C7_0_97d1eacd62" x="301.596647" y="69.835446" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C7_0_97d1eacd62" x="227.967485" y="128.577333" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C7_0_97d1eacd62" x="388.455755" y="32.129505" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C7_0_97d1eacd62" x="168.932656" y="240.742584" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C7_0_97d1eacd62" x="118.747491" y="216.253567" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C7_0_97d1eacd62" x="148.557616" y="227.009683" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C7_0_97d1eacd62" x="233.846791" y="132.546379" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C7_0_97d1eacd62" x="302.516766" y="107.541387" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C7_0_97d1eacd62" x="350.110676" y="84.917822" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C7_0_97d1eacd62" x="154.334364" y="128.180428" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C7_0_97d1eacd62" x="259.02653" y="138.103044" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C7_0_97d1eacd62" x="169.208611" y="223.834446" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C7_0_97d1eacd62" x="225.70929" y="178.984222" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C7_0_97d1eacd62" x="269.005196" y="165.886369" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C7_0_97d1eacd62" x="294.345037" y="77.773539" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_21">
+    <path d="M 218.793401 120.360907 
+L 223.793401 120.360907 
+L 223.793401 115.360907 
+L 218.793401 115.360907 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 239.244315 104.484722 
+L 244.244315 104.484722 
+L 244.244315 99.484722 
+L 239.244315 99.484722 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 256.52653 145.762804 
+L 261.52653 145.762804 
+L 261.52653 140.762804 
+L 256.52653 140.762804 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 244.01604 114.407338 
+L 249.01604 114.407338 
+L 249.01604 109.407338 
+L 244.01604 109.407338 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 285.30656 104.087817 
+L 290.30656 104.087817 
+L 290.30656 99.087817 
+L 285.30656 99.087817 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 237.097188 158.463753 
+L 242.097188 158.463753 
+L 242.097188 153.463753 
+L 237.097188 153.463753 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 220.876635 143.381376 
+L 225.876635 143.381376 
+L 225.876635 138.381376 
+L 220.876635 138.381376 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_22">
+    <path d="M 324.544694 78.845681 
+L 322.044694 83.845681 
+L 327.044694 83.845681 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 341.053348 141.953518 
+L 338.553348 146.953518 
+L 343.553348 146.953518 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 391.381624 90.355915 
+L 388.881624 95.355915 
+L 393.881624 95.355915 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 318.623201 122.108286 
+L 316.123201 127.108286 
+L 321.123201 127.108286 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 325.662418 142.350423 
+L 323.162418 147.350423 
+L 328.162418 147.350423 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 290.459384 134.41233 
+L 287.959384 139.41233 
+L 292.959384 139.41233 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 273.385551 127.664951 
+L 270.885551 132.664951 
+L 275.885551 132.664951 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 275.930224 120.520668 
+L 273.430224 125.520668 
+L 278.430224 125.520668 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_23">
+    <path d="M 390.851388 93.216212 
+L 394.386922 89.680678 
+L 390.851388 86.145144 
+L 387.315854 89.680678 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 354.158589 182.519756 
+L 357.694123 178.984222 
+L 354.158589 175.448688 
+L 350.623055 178.984222 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_24">
+    <defs>
+     <path id="survey_enob_vs_energy-C8_0_97d1eacd62" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_enob_vs_energy-C8_0_97d1eacd62" x="142.002148" y="186.52541" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C8_0_97d1eacd62" x="232.340802" y="177.793508" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C8_0_97d1eacd62" x="216.729413" y="180.174936" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C8_0_97d1eacd62" x="211.607006" y="242.092059" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C8_0_97d1eacd62" x="266.02813" y="156.519419" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C8_0_97d1eacd62" x="306.051687" y="65.8664" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C8_0_97d1eacd62" x="320.317175" y="68.644732" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C8_0_97d1eacd62" x="199.828112" y="122.226858" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C8_0_97d1eacd62" x="343.022391" y="73.407588" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C8_0_97d1eacd62" x="231.118354" y="211.133498" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C8_0_97d1eacd62" x="171.053454" y="232.7648" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C8_0_97d1eacd62" x="210.139845" y="172.236843" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C8_0_97d1eacd62" x="45.495796" y="178.740522" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C8_0_97d1eacd62" x="294.766268" y="118.654717" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C8_0_97d1eacd62" x="311.338962" y="95.634248" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C8_0_97d1eacd62" x="244.450626" y="134.411831" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C8_0_97d1eacd62" x="190.127281" y="209.148974" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_25">
+    <path d="M 274.646162 170.767797 
+L 277.146162 165.767797 
+L 272.146162 165.767797 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 253.002854 178.705889 
+L 255.502854 173.705889 
+L 250.502854 173.705889 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 249.334727 181.484222 
+L 251.834727 176.484222 
+L 246.834727 176.484222 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 363.51102 229.509683 
+L 366.01102 224.509683 
+L 361.01102 224.509683 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 322.215641 191.406838 
+L 324.715641 186.406838 
+L 319.715641 186.406838 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 261.519695 196.963503 
+L 264.019695 191.963503 
+L 259.019695 191.963503 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 232.340802 194.820218 
+L 234.840802 189.820218 
+L 229.840802 189.820218 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 247.860931 197.757312 
+L 250.360931 192.757312 
+L 245.360931 192.757312 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_26">
+    <path d="M 348.561997 161.79875 
+L 346.061997 166.79875 
+L 351.061997 166.79875 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 346.515419 169.736843 
+L 344.015419 174.736843 
+L 349.015419 174.736843 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 350.426996 101.07234 
+L 347.926996 106.07234 
+L 352.926996 106.07234 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 396.709115 94.324962 
+L 394.209115 99.324962 
+L 399.209115 99.324962 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 297.967611 113.376384 
+L 295.467611 118.376384 
+L 300.467611 118.376384 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 396.978215 157.829704 
+L 394.478215 162.829704 
+L 399.478215 162.829704 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 340.519428 101.86615 
+L 338.019428 106.86615 
+L 343.019428 106.86615 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 389.670686 126.077333 
+L 387.170686 131.077333 
+L 392.170686 131.077333 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 289.408494 125.680428 
+L 286.908494 130.680428 
+L 291.908494 130.680428 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 312.424334 131.633998 
+L 309.924334 136.633998 
+L 314.924334 136.633998 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_27">
+    <path d="M 255.500058 196.566598 
+L 260.500058 196.566598 
+L 260.500058 191.566598 
+L 255.500058 191.566598 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 238.158312 123.536145 
+L 243.158312 123.536145 
+L 243.158312 118.536145 
+L 238.158312 118.536145 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 235.74026 152.907088 
+L 240.74026 152.907088 
+L 240.74026 147.907088 
+L 235.74026 147.907088 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 171.738189 123.13924 
+L 176.738189 123.13924 
+L 176.738189 118.13924 
+L 171.738189 118.13924 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 401.3591 34.629505 
+L 406.3591 34.629505 
+L 406.3591 29.629505 
+L 401.3591 29.629505 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 290.664334 149.461956 
+L 295.664334 149.461956 
+L 295.664334 144.461956 
+L 290.664334 144.461956 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 205.612301 146.953518 
+L 210.612301 146.953518 
+L 210.612301 141.953518 
+L 205.612301 141.953518 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 248.885037 99.721866 
+L 253.885037 99.721866 
+L 253.885037 94.721866 
+L 248.885037 94.721866 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_28">
+    <path d="M 183.220986 240.782773 
+L 181.055923 242.032773 
+L 181.055923 244.532773 
+L 183.220986 245.782773 
+L 185.38605 244.532773 
+L 185.38605 242.032773 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 231.305881 241.179678 
+L 229.140817 242.429678 
+L 229.140817 244.929678 
+L 231.305881 246.179678 
+L 233.470944 244.929678 
+L 233.470944 242.429678 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 213.651908 238.401345 
+L 211.486844 239.651345 
+L 211.486844 242.151345 
+L 213.651908 243.401345 
+L 215.816971 242.151345 
+L 215.816971 239.651345 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_29">
+    <defs>
+     <path id="survey_enob_vs_energy-C9_0_c6352aba9d" d="M -0.833333 2.5 
+L 0.833333 2.5 
+L 0.833333 0.833333 
+L 2.5 0.833333 
+L 2.5 -0.833333 
+L 0.833333 -0.833333 
+L 0.833333 -2.5 
+L -0.833333 -2.5 
+L -0.833333 -0.833333 
+L -2.5 -0.833333 
+L -2.5 0.833333 
+L -0.833333 0.833333 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_enob_vs_energy-C9_0_c6352aba9d" x="335.01485" y="148.422565" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C9_0_c6352aba9d" x="377.212227" y="124.608286" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C9_0_c6352aba9d" x="152.159502" y="223.834446" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-C9_0_c6352aba9d" x="193.325666" y="248.442534" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_30">
+    <path d="M 332.748775 99.963591 
+L 336.284309 96.428057 
+L 332.748775 92.892523 
+L 329.213241 96.428057 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 404.451724 41.221704 
+L 407.987258 37.68617 
+L 404.451724 34.150636 
+L 400.91619 37.68617 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_31">
+    <defs>
+     <path id="survey_enob_vs_energy-Ca_0_97d1eacd62" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_enob_vs_energy-Ca_0_97d1eacd62" x="383.209895" y="184.143982" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-Ca_0_97d1eacd62" x="227.180043" y="218.642933" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-Ca_0_97d1eacd62" x="241.693234" y="190.891361" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-Ca_0_97d1eacd62" x="265.293731" y="172.236843" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-Ca_0_97d1eacd62" x="291.39792" y="136.158211" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-Ca_0_97d1eacd62" x="195.060908" y="210.339688" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-Ca_0_97d1eacd62" x="176.815162" y="170.855615" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-Ca_0_97d1eacd62" x="300.805827" y="128.180428" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-Ca_0_97d1eacd62" x="115.100655" y="186.922315" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-Ca_0_97d1eacd62" x="151.141619" y="110.438791" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-Ca_0_97d1eacd62" x="287.738465" y="176.801246" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-Ca_0_97d1eacd62" x="208.112301" y="196.051121" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-Ca_0_97d1eacd62" x="222.603263" y="188.906838" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-Ca_0_97d1eacd62" x="210.760267" y="163.147727" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-Ca_0_97d1eacd62" x="212.436977" y="187.820113" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-Ca_0_97d1eacd62" x="158.6268" y="225.811031" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-Ca_0_97d1eacd62" x="137.340439" y="178.984222" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-Ca_0_97d1eacd62" x="105.748223" y="189.303742" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-Ca_0_97d1eacd62" x="122.742148" y="216.293258" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-Ca_0_97d1eacd62" x="66.238558" y="169.421995" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_32">
+    <path d="M 391.141439 211.493794 
+L 394.676973 207.95826 
+L 391.141439 204.422727 
+L 387.605905 207.95826 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 357.513353 226.576171 
+L 361.048887 223.040637 
+L 357.513353 219.505103 
+L 353.977819 223.040637 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 379.324243 151.958099 
+L 382.859776 148.422565 
+L 379.324243 144.887031 
+L 375.788709 148.422565 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_33">
+    <path d="M 360.806071 197.917072 
+L 358.306071 202.917072 
+L 363.306071 202.917072 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 327.812232 147.907088 
+L 325.312232 152.907088 
+L 330.312232 152.907088 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 330.353142 132.030902 
+L 327.853142 137.030902 
+L 332.853142 137.030902 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 338.875602 118.536145 
+L 336.375602 123.536145 
+L 341.375602 123.536145 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 364.066157 80.830204 
+L 361.566157 85.830204 
+L 366.566157 85.830204 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 402.90877 161.79875 
+L 400.40877 166.79875 
+L 405.40877 166.79875 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 347.007302 133.221616 
+L 344.507302 138.221616 
+L 349.507302 138.221616 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 361.800082 101.07234 
+L 359.300082 106.07234 
+L 364.300082 106.07234 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_34">
+    <defs>
+     <path id="survey_enob_vs_energy-Cb_0_683360ae5a" d="M 0 -2.5 
+L -2.165064 -1.25 
+L -2.165064 1.25 
+L -0 2.5 
+L 2.165064 1.25 
+L 2.165064 -1.25 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_enob_vs_energy-Cb_0_683360ae5a" x="358.574477" y="216.253567" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-Cb_0_683360ae5a" x="329.857134" y="213.864201" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-Cb_0_683360ae5a" x="110.216469" y="243.679678" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-Cb_0_683360ae5a" x="247.119103" y="206.370642" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_35">
+    <path d="M 325.107282 217.205639 
+L 327.607282 212.205639 
+L 322.607282 212.205639 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 354.158589 177.91208 
+L 356.658589 172.91208 
+L 351.658589 172.91208 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 272.250529 245.036593 
+L 274.750529 240.036593 
+L 269.750529 240.036593 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 274.646162 191.009933 
+L 277.146162 186.009933 
+L 272.146162 186.009933 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 301.137151 125.520668 
+L 303.637151 120.520668 
+L 298.637151 120.520668 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 271.572689 242.647227 
+L 274.072689 237.647227 
+L 269.072689 237.647227 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 255.941299 215.618021 
+L 258.441299 210.618021 
+L 253.441299 210.618021 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_36">
+    <defs>
+     <path id="survey_enob_vs_energy-Cc_0_7764e16587" d="M -1.25 2.5 
+L 0 1.25 
+L 1.25 2.5 
+L 2.5 1.25 
+L 1.25 -0 
+L 2.5 -1.25 
+L 1.25 -2.5 
+L 0 -1.25 
+L -1.25 -2.5 
+L -2.5 -1.25 
+L -1.25 0 
+L -2.5 1.25 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_enob_vs_energy-Cc_0_7764e16587" x="263.103047" y="194.860407" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-Cc_0_7764e16587" x="267.559805" y="204.783023" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_37">
+    <defs>
+     <path id="survey_enob_vs_energy-Cd_0_c6352aba9d" d="M -0.833333 2.5 
+L 0.833333 2.5 
+L 0.833333 0.833333 
+L 2.5 0.833333 
+L 2.5 -0.833333 
+L 0.833333 -0.833333 
+L 0.833333 -2.5 
+L -0.833333 -2.5 
+L -0.833333 -0.833333 
+L -2.5 -0.833333 
+L -2.5 0.833333 
+L -0.833333 0.833333 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_enob_vs_energy-Cd_0_c6352aba9d" x="349.548212" y="167.870892" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_enob_vs_energy-Cd_0_c6352aba9d" x="367.250891" y="109.129005" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_38">
+    <defs>
+     <path id="survey_enob_vs_energy-m4cb4bc1498" d="M -2.5 2.5 
+L 2.5 2.5 
+L 2.5 -2.5 
+L -2.5 -2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    </defs>
+    <g>
+     <use xlink:href="#survey_enob_vs_energy-m4cb4bc1498" x="335.380898" y="49.990214" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    </g>
+   </g>
+   <g id="survey_enob_vs_energy-legend_1">
+    <g id="survey_enob_vs_energy-patch_7">
+     <path d="M 352.09702 257.65152 
+L 416.79952 257.65152 
+Q 418.39952 257.65152 418.39952 256.05152 
+L 418.39952 171.05952 
+Q 418.39952 169.45952 416.79952 169.45952 
+L 352.09702 169.45952 
+Q 350.49702 169.45952 350.49702 171.05952 
+L 350.49702 256.05152 
+Q 350.49702 257.65152 352.09702 257.65152 
+z
+" style="fill: Canvas; opacity: 0.85"/>
+    </g>
+    <g id="survey_enob_vs_energy-text_13">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="361.67202" y="179.10752" transform="rotate(-0 361.67202 179.10752)">Process node</text>
+    </g>
+    <g id="survey_enob_vs_energy-line2d_115">
+     <defs>
+      <path id="survey_enob_vs_energy-m1ac5eb4035" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_enob_vs_energy-m1ac5eb4035" x="361.69702" y="188.30752" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-text_14">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="376.09702" y="191.10752" transform="rotate(-0 376.09702 191.10752)">≤ 16 nm</text>
+    </g>
+    <g id="survey_enob_vs_energy-line2d_116">
+     <defs>
+      <path id="survey_enob_vs_energy-m4b11d8d88e" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_enob_vs_energy-m4b11d8d88e" x="361.69702" y="200.30752" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-text_15">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="376.09702" y="203.10752" transform="rotate(-0 376.09702 203.10752)">20 / 22 nm</text>
+    </g>
+    <g id="survey_enob_vs_energy-line2d_117">
+     <defs>
+      <path id="survey_enob_vs_energy-ma00c52b7cc" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_enob_vs_energy-ma00c52b7cc" x="361.69702" y="212.75552" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-text_16">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="376.09702" y="215.55552" transform="rotate(-0 376.09702 215.55552)">28 / 32 nm</text>
+    </g>
+    <g id="survey_enob_vs_energy-line2d_118">
+     <defs>
+      <path id="survey_enob_vs_energy-m03b7d4d64c" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_enob_vs_energy-m03b7d4d64c" x="361.69702" y="225.20352" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-text_17">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="376.09702" y="228.00352" transform="rotate(-0 376.09702 228.00352)">40 / 45 nm</text>
+    </g>
+    <g id="survey_enob_vs_energy-line2d_119">
+     <defs>
+      <path id="survey_enob_vs_energy-mdaea7f3828" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_enob_vs_energy-mdaea7f3828" x="361.69702" y="237.65152" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-text_18">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="376.09702" y="240.45152" transform="rotate(-0 376.09702 240.45152)">55 / 65 nm</text>
+    </g>
+    <g id="survey_enob_vs_energy-line2d_120">
+     <defs>
+      <path id="survey_enob_vs_energy-m0476a56ca8" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_enob_vs_energy-m0476a56ca8" x="361.69702" y="250.09952" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-text_19">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="376.09702" y="252.89952" transform="rotate(-0 376.09702 252.89952)">≥ 90 nm</text>
+    </g>
+   </g>
+   <g id="survey_enob_vs_energy-legend_2">
+    <g id="survey_enob_vs_energy-patch_8">
+     <path d="M 33.148 119.345 
+L 126.8755 119.345 
+Q 128.4755 119.345 128.4755 117.745 
+L 128.4755 9.2 
+Q 128.4755 7.6 126.8755 7.6 
+L 33.148 7.6 
+Q 31.548 7.6 31.548 9.2 
+L 31.548 117.745 
+Q 31.548 119.345 33.148 119.345 
+z
+" style="fill: Canvas; opacity: 0.85"/>
+    </g>
+    <g id="survey_enob_vs_energy-text_20">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="58.2105" y="17.248" transform="rotate(-0 58.2105 17.248)">Architecture</text>
+    </g>
+    <g id="survey_enob_vs_energy-line2d_121">
+     <defs>
+      <path id="survey_enob_vs_energy-mf6c85f3796" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_enob_vs_energy-mf6c85f3796" x="42.748" y="26.448" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-text_21">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="57.148" y="29.248" transform="rotate(-0 57.148 29.248)">SAR</text>
+    </g>
+    <g id="survey_enob_vs_energy-line2d_122">
+     <defs>
+      <path id="survey_enob_vs_energy-m292634211c" d="M -2.5 2.5 
+L 2.5 2.5 
+L 2.5 -2.5 
+L -2.5 -2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_enob_vs_energy-m292634211c" x="42.748" y="38.448" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-text_22">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="57.148" y="41.248" transform="rotate(-0 57.148 41.248)">Pipeline SAR</text>
+    </g>
+    <g id="survey_enob_vs_energy-line2d_123">
+     <defs>
+      <path id="survey_enob_vs_energy-mdf290b9318" d="M -0 2.5 
+L 2.5 -2.5 
+L -2.5 -2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_enob_vs_energy-mdf290b9318" x="42.748" y="50.4485" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-text_23">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="57.148" y="53.2485" transform="rotate(-0 57.148 53.2485)">Pipeline</text>
+    </g>
+    <g id="survey_enob_vs_energy-line2d_124">
+     <defs>
+      <path id="survey_enob_vs_energy-mbcb5f80f96" d="M 0 -2.5 
+L -2.5 2.5 
+L 2.5 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_enob_vs_energy-mbcb5f80f96" x="42.748" y="62.449" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-text_24">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="57.148" y="65.249" transform="rotate(-0 57.148 65.249)">CT ΔΣ</text>
+    </g>
+    <g id="survey_enob_vs_energy-line2d_125">
+     <defs>
+      <path id="survey_enob_vs_energy-m8e1f455b41" d="M -0 3.535534 
+L 3.535534 0 
+L 0 -3.535534 
+L -3.535534 -0 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_enob_vs_energy-m8e1f455b41" x="42.748" y="74.449" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-text_25">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="57.148" y="77.249" transform="rotate(-0 57.148 77.249)">DT / incrmntl. ΔΣ</text>
+    </g>
+    <g id="survey_enob_vs_energy-line2d_126">
+     <defs>
+      <path id="survey_enob_vs_energy-m666e770670" d="M -1.25 2.5 
+L 0 1.25 
+L 1.25 2.5 
+L 2.5 1.25 
+L 1.25 0 
+L 2.5 -1.25 
+L 1.25 -2.5 
+L 0 -1.25 
+L -1.25 -2.5 
+L -2.5 -1.25 
+L -1.25 0 
+L -2.5 1.25 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_enob_vs_energy-m666e770670" x="42.748" y="86.897" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-text_26">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="57.148" y="89.697" transform="rotate(-0 57.148 89.697)">Slope / ramp</text>
+    </g>
+    <g id="survey_enob_vs_energy-line2d_127">
+     <defs>
+      <path id="survey_enob_vs_energy-m4032053fdc" d="M -0.833333 2.5 
+L 0.833333 2.5 
+L 0.833333 0.833333 
+L 2.5 0.833333 
+L 2.5 -0.833333 
+L 0.833333 -0.833333 
+L 0.833333 -2.5 
+L -0.833333 -2.5 
+L -0.833333 -0.833333 
+L -2.5 -0.833333 
+L -2.5 0.833333 
+L -0.833333 0.833333 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_enob_vs_energy-m4032053fdc" x="42.748" y="99.345" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-text_27">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="57.148" y="102.145" transform="rotate(-0 57.148 102.145)">VCO / time-based</text>
+    </g>
+    <g id="survey_enob_vs_energy-line2d_128">
+     <defs>
+      <path id="survey_enob_vs_energy-m536f934e42" d="M 0 -2.5 
+L -2.165064 -1.25 
+L -2.165064 1.25 
+L -0 2.5 
+L 2.165064 1.25 
+L 2.165064 -1.25 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_enob_vs_energy-m536f934e42" x="42.748" y="111.793" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="survey_enob_vs_energy-text_28">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="57.148" y="114.593" transform="rotate(-0 57.148 114.593)">Other</text>
+    </g>
+   </g>
+   <g id="survey_enob_vs_energy-PathCollection_39">
+    <defs>
+     <path id="survey_enob_vs_energy-m504f38f0d7" d="M 0 5.5 
+C 1.458617 5.5 2.857689 4.920485 3.889087 3.889087 
+C 4.920485 2.857689 5.5 1.458617 5.5 0 
+C 5.5 -1.458617 4.920485 -2.857689 3.889087 -3.889087 
+C 2.857689 -4.920485 1.458617 -5.5 0 -5.5 
+C -1.458617 -5.5 -2.857689 -4.920485 -3.889087 -3.889087 
+C -4.920485 -2.857689 -5.5 -1.458617 -5.5 0 
+C -5.5 1.458617 -4.920485 2.857689 -3.889087 3.889087 
+C -2.857689 4.920485 -1.458617 5.5 0 5.5 
+z
+" style="stroke: var(--ink, currentColor); stroke-width: 1.2"/>
+    </defs>
+    <g>
+     <use xlink:href="#survey_enob_vs_energy-m504f38f0d7" x="211.607006" y="132.62576" style="fill: var(--s5, #9141ac); stroke: var(--ink, currentColor); stroke-width: 1.2"/>
+    </g>
+   </g>
+   <g id="survey_enob_vs_energy-text_29">
+    <g id="survey_enob_vs_energy-patch_9">
+     <path d="M 193.942397 125.02576 
+L 229.271615 125.02576 
+Q 230.671615 125.02576 230.671615 123.62576 
+L 230.671615 116.542197 
+Q 230.671615 115.142197 229.271615 115.142197 
+L 193.942397 115.142197 
+Q 192.542397 115.142197 192.542397 116.542197 
+L 192.542397 123.62576 
+Q 192.542397 125.02576 193.942397 125.02576 
+z
+" style="fill: Canvas; opacity: 0.85"/>
+    </g>
+    <text style="font-size: 7px; text-anchor: middle; fill: var(--ink, currentColor)" x="211.607006" y="122.184197" transform="rotate(-0 211.607006 122.184197)">Design goal</text>
+   </g>
+  </g>
+ </g>
+</svg>

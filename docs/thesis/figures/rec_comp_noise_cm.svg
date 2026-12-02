@@ -1,0 +1,25 @@
+<svg class="plot" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" style="--rows:1" role="img" aria-label="Input-referred noise over the common mode"><style>:root { color-scheme: light dark; --ink: light-dark(#241F31, #F6F5F4); --quiet: light-dark(#9A9996, #77767B); --guide: light-dark(#5E5C64, #DEDDDA); --s1: light-dark(#3584E4, #62A0EA); --s2: light-dark(#E01B24, #ED333B); --s3: light-dark(#2EC27E, #57E389); --s4: light-dark(#FF7800, #FFA348); --s5: light-dark(#9141AC, #C061CB); --s6: light-dark(#986A44, #B5835A); --s7: light-dark(#E5A50A, #F8E45C); --s8: light-dark(#5E5C64, #DEDDDA); }
+.plot text { fill: var(--ink); font-size: 14px; stroke: none; }
+.plot .small { font-size: 12px; } .plot .title { text-anchor: middle; }
+.plot .frame, .plot .ticks path { fill: none; stroke: var(--ink); stroke-width: 1; }
+.plot .scalebar path { fill: none; stroke: var(--ink); stroke-width: 1.5; }
+.plot .band { fill: var(--guide); fill-opacity: .15; stroke: none; }
+.plot .marker { stroke: var(--guide); stroke-width: 1.2; stroke-dasharray: 5 4; fill: none; }
+.plot .guided { fill: var(--guide); font-size: 12px; }
+.plot .trail { fill: none; stroke: var(--guide); }
+.plot .curve { fill: none; stroke-width: 2; stroke-linejoin: round; }
+.plot .dashed .curve { stroke-dasharray: 6 4; }
+.plot .dot { r: 3; stroke: none; } .plot .key text { fill: var(--ink); }
+.plot .s1 { stroke: var(--s1); fill: var(--s1); } .plot .s2 { stroke: var(--s2); fill: var(--s2); } .plot .s3 { stroke: var(--s3); fill: var(--s3); } .plot .s4 { stroke: var(--s4); fill: var(--s4); } .plot .s5 { stroke: var(--s5); fill: var(--s5); } .plot .s6 { stroke: var(--s6); fill: var(--s6); } .plot .s7 { stroke: var(--s7); fill: var(--s7); } .plot .s8 { stroke: var(--s8); fill: var(--s8); }
+.plot .hit { fill: transparent; stroke: none; }
+.plot .tip, .plot .drop { visibility: hidden; pointer-events: none; }
+.plot .tip rect { fill: Canvas; stroke-width: 1; } .plot .tip text { font-size: 13px; }
+.plot .pt:hover .tip, .plot .pt:hover .drop { visibility: visible; } .plot .pt:hover .dot { r: 5; }
+.plot .drop { stroke-dasharray: 3 3; stroke-width: 1; fill: none; }
+svg.plot:has(.series:hover) .series:not(:hover) { opacity: .2; }
+.plot .shape { fill: none; stroke: var(--ink); stroke-width: 1.2; stroke-dasharray: 5 4; }
+.plot .shape.filled { fill: Canvas; stroke-dasharray: none; }
+.plot .shape.outline { fill: color-mix(in srgb, var(--quiet) 35%, Canvas); stroke: none; }
+.plot .cell { fill: #241F31; font-size: 11px; text-anchor: middle; }
+.plot .cell.light { fill: #fff; }
+.plot text { font-family: serif; }</style><g class="series s1"><path class="curve" d="M426.3 370L598.2 50"/><g class="pt"><path class="drop" d="M426.3 370V386"/><circle class="hit" cx="426.3" cy="370" r="10"/><circle class="dot" cx="426.3" cy="370"/><g class="tip"><rect x="332.8" y="338" width="187" height="20" rx="3"/><text x="426.3" y="352.5" text-anchor="middle">noise: 245.5 µV at 650 mV</text></g></g><g class="pt"><path class="drop" d="M598.2 50V386"/><circle class="hit" cx="598.2" cy="50" r="10"/><circle class="dot" cx="598.2" cy="50"/><g class="tip"><rect x="435" y="62" width="187" height="20" rx="3"/><text x="528.5" y="76.5" text-anchor="middle">noise: 287.6 µV at 750 mV</text></g></g></g><rect class="frame" x="56.8" y="34" width="567.2" height="352"/><g class="ticks"><path d="M168.5 386v-6M168.5 34v6M340.4 386v-6M340.4 34v6M512.3 386v-6M512.3 34v6M65.4 386v-3M65.4 34v3M99.8 386v-3M99.8 34v3M134.1 386v-3M134.1 34v3M202.9 386v-3M202.9 34v3M237.3 386v-3M237.3 34v3M271.6 386v-3M271.6 34v3M306 386v-3M306 34v3M374.8 386v-3M374.8 34v3M409.2 386v-3M409.2 34v3M443.5 386v-3M443.5 34v3M477.9 386v-3M477.9 34v3M546.7 386v-3M546.7 34v3M581 386v-3M581 34v3M615.4 386v-3M615.4 34v3M56.8 336h6M624 336h-6M56.8 260h6M624 260h-6M56.8 184h6M624 184h-6M56.8 108h6M624 108h-6M56.8 381.6h3M624 381.6h-3M56.8 366.4h3M624 366.4h-3M56.8 351.2h3M624 351.2h-3M56.8 320.8h3M624 320.8h-3M56.8 305.6h3M624 305.6h-3M56.8 290.4h3M624 290.4h-3M56.8 275.2h3M624 275.2h-3M56.8 244.8h3M624 244.8h-3M56.8 229.6h3M624 229.6h-3M56.8 214.4h3M624 214.4h-3M56.8 199.2h3M624 199.2h-3M56.8 168.8h3M624 168.8h-3M56.8 153.6h3M624 153.6h-3M56.8 138.4h3M624 138.4h-3M56.8 123.2h3M624 123.2h-3M56.8 92.8h3M624 92.8h-3M56.8 77.6h3M624 77.6h-3M56.8 62.4h3M624 62.4h-3M56.8 47.2h3M624 47.2h-3"/></g><text x="168.5" y="406" text-anchor="middle">500</text><text x="340.4" y="406" text-anchor="middle">600</text><text x="512.3" y="406" text-anchor="middle">700</text><text x="340.4" y="430" text-anchor="middle">Input common mode (mV)</text><text x="48.8" y="341" text-anchor="end">250</text><text x="48.8" y="265" text-anchor="end">260</text><text x="48.8" y="189" text-anchor="end">270</text><text x="48.8" y="113" text-anchor="end">280</text><text transform="translate(16 210) rotate(-90)" text-anchor="middle">Input-referred noise (µV)</text><text class="title" x="340.4" y="26">Input-referred noise over the common mode</text></svg>

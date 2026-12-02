@@ -1,0 +1,1770 @@
+<svg class="drawn" role="img" aria-label="capdac_gap_redundancy" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 425.99952 245.99952" xmlns="http://www.w3.org/2000/svg" version="1.1"><g id="capdac_gap_redundancy-figure_1">
+  <g id="capdac_gap_redundancy-patch_1">
+   <path d="M 0 245.99952 
+L 425.99952 245.99952 
+L 425.99952 0 
+L 0 0 
+L 0 245.99952 
+z
+" style="fill: none"/>
+  </g>
+  <g id="capdac_gap_redundancy-axes_1">
+   <g id="capdac_gap_redundancy-patch_2">
+    <path d="M 29.77175 218.89952 
+L 422.39952 218.89952 
+L 422.39952 6.824 
+L 29.77175 6.824 
+L 29.77175 218.89952 
+z
+" style="fill: none"/>
+   </g>
+   <g id="capdac_gap_redundancy-matplotlib.axis_1">
+    <g id="capdac_gap_redundancy-xtick_1">
+     <g id="capdac_gap_redundancy-line2d_1">
+      <defs>
+       <path id="capdac_gap_redundancy-md5132fc6e0" d="M 0 0 
+L 0 -3 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-md5132fc6e0" x="57.816591" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_2">
+      <defs>
+       <path id="capdac_gap_redundancy-m4b4e71063a" d="M 0 0 
+L 0 3 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m4b4e71063a" x="57.816591" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-text_1">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="57.816591" y="228.84752" transform="rotate(-0 57.816591 228.84752)">0</text>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_2">
+     <g id="capdac_gap_redundancy-line2d_3">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-md5132fc6e0" x="113.906272" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_4">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m4b4e71063a" x="113.906272" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-text_2">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="113.906272" y="228.84752" transform="rotate(-0 113.906272 228.84752)">1</text>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_3">
+     <g id="capdac_gap_redundancy-line2d_5">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-md5132fc6e0" x="169.995954" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_6">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m4b4e71063a" x="169.995954" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-text_3">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="169.995954" y="228.84752" transform="rotate(-0 169.995954 228.84752)">2</text>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_4">
+     <g id="capdac_gap_redundancy-line2d_7">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-md5132fc6e0" x="226.085635" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_8">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m4b4e71063a" x="226.085635" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-text_4">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="226.085635" y="228.84752" transform="rotate(-0 226.085635 228.84752)">3</text>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_5">
+     <g id="capdac_gap_redundancy-line2d_9">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-md5132fc6e0" x="282.175316" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_10">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m4b4e71063a" x="282.175316" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-text_5">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="282.175316" y="228.84752" transform="rotate(-0 282.175316 228.84752)">4</text>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_6">
+     <g id="capdac_gap_redundancy-line2d_11">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-md5132fc6e0" x="338.264998" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_12">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m4b4e71063a" x="338.264998" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-text_6">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="338.264998" y="228.84752" transform="rotate(-0 338.264998 228.84752)">5</text>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_7">
+     <g id="capdac_gap_redundancy-line2d_13">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-md5132fc6e0" x="394.354679" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_14">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m4b4e71063a" x="394.354679" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-text_7">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="394.354679" y="228.84752" transform="rotate(-0 394.354679 228.84752)">6</text>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_8">
+     <g id="capdac_gap_redundancy-line2d_15">
+      <defs>
+       <path id="capdac_gap_redundancy-m15d41336ec" d="M 0 0 
+L 0 -1.5 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="35.380718" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_16">
+      <defs>
+       <path id="capdac_gap_redundancy-m60c64d3b4e" d="M 0 0 
+L 0 1.5 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="35.380718" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_9">
+     <g id="capdac_gap_redundancy-line2d_17">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="46.598654" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_18">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="46.598654" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_10">
+     <g id="capdac_gap_redundancy-line2d_19">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="69.034527" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_20">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="69.034527" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_11">
+     <g id="capdac_gap_redundancy-line2d_21">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="80.252463" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_22">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="80.252463" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_12">
+     <g id="capdac_gap_redundancy-line2d_23">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="91.4704" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_24">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="91.4704" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_13">
+     <g id="capdac_gap_redundancy-line2d_25">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="102.688336" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_26">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="102.688336" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_14">
+     <g id="capdac_gap_redundancy-line2d_27">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="125.124208" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_28">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="125.124208" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_15">
+     <g id="capdac_gap_redundancy-line2d_29">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="136.342145" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_30">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="136.342145" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_16">
+     <g id="capdac_gap_redundancy-line2d_31">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="147.560081" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_32">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="147.560081" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_17">
+     <g id="capdac_gap_redundancy-line2d_33">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="158.778017" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_34">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="158.778017" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_18">
+     <g id="capdac_gap_redundancy-line2d_35">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="181.21389" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_36">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="181.21389" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_19">
+     <g id="capdac_gap_redundancy-line2d_37">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="192.431826" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_38">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="192.431826" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_20">
+     <g id="capdac_gap_redundancy-line2d_39">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="203.649762" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_40">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="203.649762" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_21">
+     <g id="capdac_gap_redundancy-line2d_41">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="214.867699" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_42">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="214.867699" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_22">
+     <g id="capdac_gap_redundancy-line2d_43">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="237.303571" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_44">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="237.303571" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_23">
+     <g id="capdac_gap_redundancy-line2d_45">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="248.521508" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_46">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="248.521508" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_24">
+     <g id="capdac_gap_redundancy-line2d_47">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="259.739444" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_48">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="259.739444" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_25">
+     <g id="capdac_gap_redundancy-line2d_49">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="270.95738" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_50">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="270.95738" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_26">
+     <g id="capdac_gap_redundancy-line2d_51">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="293.393253" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_52">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="293.393253" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_27">
+     <g id="capdac_gap_redundancy-line2d_53">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="304.611189" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_54">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="304.611189" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_28">
+     <g id="capdac_gap_redundancy-line2d_55">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="315.829125" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_56">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="315.829125" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_29">
+     <g id="capdac_gap_redundancy-line2d_57">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="327.047062" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_58">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="327.047062" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_30">
+     <g id="capdac_gap_redundancy-line2d_59">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="349.482934" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_60">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="349.482934" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_31">
+     <g id="capdac_gap_redundancy-line2d_61">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="360.70087" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_62">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="360.70087" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_32">
+     <g id="capdac_gap_redundancy-line2d_63">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="371.918807" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_64">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="371.918807" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_33">
+     <g id="capdac_gap_redundancy-line2d_65">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="383.136743" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_66">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="383.136743" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_34">
+     <g id="capdac_gap_redundancy-line2d_67">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="405.572616" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_68">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="405.572616" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-xtick_35">
+     <g id="capdac_gap_redundancy-line2d_69">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m15d41336ec" x="416.790552" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_70">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m60c64d3b4e" x="416.790552" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-text_8">
+     <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="226.085635" y="240.84752" transform="rotate(-0 226.085635 240.84752)">Redundant decisions</text>
+    </g>
+   </g>
+   <g id="capdac_gap_redundancy-matplotlib.axis_2">
+    <g id="capdac_gap_redundancy-ytick_1">
+     <g id="capdac_gap_redundancy-line2d_71">
+      <defs>
+       <path id="capdac_gap_redundancy-m237f6ecf3b" d="M 0 0 
+L 3 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m237f6ecf3b" x="29.77175" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_72">
+      <defs>
+       <path id="capdac_gap_redundancy-m8a052fdae3" d="M 0 0 
+L -3 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m8a052fdae3" x="422.39952" y="218.89952" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-text_9">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="26.27175" y="222.12352" transform="rotate(-0 26.27175 222.12352)">0.0</text>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_2">
+     <g id="capdac_gap_redundancy-line2d_73">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m237f6ecf3b" x="29.77175" y="192.39008" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_74">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m8a052fdae3" x="422.39952" y="192.39008" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-text_10">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="26.27175" y="195.61408" transform="rotate(-0 26.27175 195.61408)">0.5</text>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_3">
+     <g id="capdac_gap_redundancy-line2d_75">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m237f6ecf3b" x="29.77175" y="165.88064" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_76">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m8a052fdae3" x="422.39952" y="165.88064" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-text_11">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="26.27175" y="169.10464" transform="rotate(-0 26.27175 169.10464)">1.0</text>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_4">
+     <g id="capdac_gap_redundancy-line2d_77">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m237f6ecf3b" x="29.77175" y="139.3712" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_78">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m8a052fdae3" x="422.39952" y="139.3712" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-text_12">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="26.27175" y="142.5952" transform="rotate(-0 26.27175 142.5952)">1.5</text>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_5">
+     <g id="capdac_gap_redundancy-line2d_79">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m237f6ecf3b" x="29.77175" y="112.86176" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_80">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m8a052fdae3" x="422.39952" y="112.86176" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-text_13">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="26.27175" y="116.08576" transform="rotate(-0 26.27175 116.08576)">2.0</text>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_6">
+     <g id="capdac_gap_redundancy-line2d_81">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m237f6ecf3b" x="29.77175" y="86.35232" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_82">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m8a052fdae3" x="422.39952" y="86.35232" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-text_14">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="26.27175" y="89.57632" transform="rotate(-0 26.27175 89.57632)">2.5</text>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_7">
+     <g id="capdac_gap_redundancy-line2d_83">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m237f6ecf3b" x="29.77175" y="59.84288" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_84">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m8a052fdae3" x="422.39952" y="59.84288" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-text_15">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="26.27175" y="63.06688" transform="rotate(-0 26.27175 63.06688)">3.0</text>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_8">
+     <g id="capdac_gap_redundancy-line2d_85">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m237f6ecf3b" x="29.77175" y="33.33344" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_86">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m8a052fdae3" x="422.39952" y="33.33344" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-text_16">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="26.27175" y="36.55744" transform="rotate(-0 26.27175 36.55744)">3.5</text>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_9">
+     <g id="capdac_gap_redundancy-line2d_87">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m237f6ecf3b" x="29.77175" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_88">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-m8a052fdae3" x="422.39952" y="6.824" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-text_17">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="26.27175" y="10.048" transform="rotate(-0 26.27175 10.048)">4.0</text>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_10">
+     <g id="capdac_gap_redundancy-line2d_89">
+      <defs>
+       <path id="capdac_gap_redundancy-mfdb51ade81" d="M 0 0 
+L 1.5 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="213.597632" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_90">
+      <defs>
+       <path id="capdac_gap_redundancy-mea884299f8" d="M 0 0 
+L -1.5 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="213.597632" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_11">
+     <g id="capdac_gap_redundancy-line2d_91">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="208.295744" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_92">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="208.295744" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_12">
+     <g id="capdac_gap_redundancy-line2d_93">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="202.993856" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_94">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="202.993856" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_13">
+     <g id="capdac_gap_redundancy-line2d_95">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="197.691968" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_96">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="197.691968" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_14">
+     <g id="capdac_gap_redundancy-line2d_97">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="187.088192" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_98">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="187.088192" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_15">
+     <g id="capdac_gap_redundancy-line2d_99">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="181.786304" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_100">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="181.786304" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_16">
+     <g id="capdac_gap_redundancy-line2d_101">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="176.484416" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_102">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="176.484416" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_17">
+     <g id="capdac_gap_redundancy-line2d_103">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="171.182528" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_104">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="171.182528" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_18">
+     <g id="capdac_gap_redundancy-line2d_105">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="160.578752" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_106">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="160.578752" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_19">
+     <g id="capdac_gap_redundancy-line2d_107">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="155.276864" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_108">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="155.276864" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_20">
+     <g id="capdac_gap_redundancy-line2d_109">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="149.974976" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_110">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="149.974976" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_21">
+     <g id="capdac_gap_redundancy-line2d_111">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="144.673088" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_112">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="144.673088" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_22">
+     <g id="capdac_gap_redundancy-line2d_113">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="134.069312" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_114">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="134.069312" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_23">
+     <g id="capdac_gap_redundancy-line2d_115">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="128.767424" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_116">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="128.767424" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_24">
+     <g id="capdac_gap_redundancy-line2d_117">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="123.465536" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_118">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="123.465536" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_25">
+     <g id="capdac_gap_redundancy-line2d_119">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="118.163648" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_120">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="118.163648" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_26">
+     <g id="capdac_gap_redundancy-line2d_121">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="107.559872" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_122">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="107.559872" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_27">
+     <g id="capdac_gap_redundancy-line2d_123">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="102.257984" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_124">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="102.257984" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_28">
+     <g id="capdac_gap_redundancy-line2d_125">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="96.956096" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_126">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="96.956096" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_29">
+     <g id="capdac_gap_redundancy-line2d_127">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="91.654208" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_128">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="91.654208" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_30">
+     <g id="capdac_gap_redundancy-line2d_129">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="81.050432" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_130">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="81.050432" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_31">
+     <g id="capdac_gap_redundancy-line2d_131">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="75.748544" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_132">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="75.748544" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_32">
+     <g id="capdac_gap_redundancy-line2d_133">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="70.446656" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_134">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="70.446656" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_33">
+     <g id="capdac_gap_redundancy-line2d_135">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="65.144768" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_136">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="65.144768" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_34">
+     <g id="capdac_gap_redundancy-line2d_137">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="54.540992" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_138">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="54.540992" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_35">
+     <g id="capdac_gap_redundancy-line2d_139">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="49.239104" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_140">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="49.239104" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_36">
+     <g id="capdac_gap_redundancy-line2d_141">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="43.937216" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_142">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="43.937216" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_37">
+     <g id="capdac_gap_redundancy-line2d_143">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="38.635328" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_144">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="38.635328" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_38">
+     <g id="capdac_gap_redundancy-line2d_145">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="28.031552" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_146">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="28.031552" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_39">
+     <g id="capdac_gap_redundancy-line2d_147">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="22.729664" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_148">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="22.729664" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_40">
+     <g id="capdac_gap_redundancy-line2d_149">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="17.427776" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_150">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="17.427776" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-ytick_41">
+     <g id="capdac_gap_redundancy-line2d_151">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mfdb51ade81" x="29.77175" y="12.125888" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="capdac_gap_redundancy-line2d_152">
+      <g>
+       <use xlink:href="#capdac_gap_redundancy-mea884299f8" x="422.39952" y="12.125888" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-text_18">
+     <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="10.048" y="112.86176" transform="rotate(-90 10.048 112.86176)">Uncalibratable gap, 95th percentile (LSB)</text>
+    </g>
+   </g>
+   <g id="capdac_gap_redundancy-patch_3">
+    <path d="M 29.77175 218.89952 
+L 29.77175 6.824 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="capdac_gap_redundancy-patch_4">
+    <path d="M 422.39952 218.89952 
+L 422.39952 6.824 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="capdac_gap_redundancy-patch_5">
+    <path d="M 29.77175 218.89952 
+L 422.39952 218.89952 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="capdac_gap_redundancy-patch_6">
+    <path d="M 29.77175 6.824 
+L 422.39952 6.824 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="capdac_gap_redundancy-PathCollection_1">
+    <defs>
+     <path id="capdac_gap_redundancy-C0_0_6cdf0d6960" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#capdac_gap_redundancy-C0_0_6cdf0d6960" x="57.816591" y="62.439609" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C0_0_6cdf0d6960" x="57.816591" y="123.353731" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C0_0_6cdf0d6960" x="57.816591" y="83.775336" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C0_0_6cdf0d6960" x="57.816591" y="108.328451" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="capdac_gap_redundancy-PathCollection_2">
+    <defs>
+     <path id="capdac_gap_redundancy-C1_0_1f9ee01aa7" d="M -2.5 2.5 
+L 2.5 2.5 
+L 2.5 -2.5 
+L -2.5 -2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#capdac_gap_redundancy-C1_0_1f9ee01aa7" x="169.995954" y="170.852626" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C1_0_1f9ee01aa7" x="282.175316" y="115.877624" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C1_0_1f9ee01aa7" x="394.354679" y="208.352448" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C1_0_1f9ee01aa7" x="169.995954" y="125.161879" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C1_0_1f9ee01aa7" x="282.175316" y="186.105187" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C1_0_1f9ee01aa7" x="394.354679" y="203.972895" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C1_0_1f9ee01aa7" x="282.175316" y="146.120567" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C1_0_1f9ee01aa7" x="169.995954" y="150.9767" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C1_0_1f9ee01aa7" x="282.175316" y="195.714275" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C1_0_1f9ee01aa7" x="394.354679" y="159.797734" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C1_0_1f9ee01aa7" x="169.995954" y="86.320429" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C1_0_1f9ee01aa7" x="394.354679" y="135.330534" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="capdac_gap_redundancy-PathCollection_3">
+    <path d="M 282.175316 111.341215 
+L 284.675316 106.341215 
+L 279.675316 106.341215 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 394.354679 72.614179 
+L 396.854679 67.614179 
+L 391.854679 67.614179 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 169.995954 44.98498 
+L 172.495954 39.98498 
+L 167.495954 39.98498 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 394.354679 96.735232 
+L 396.854679 91.735232 
+L 391.854679 91.735232 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 394.354679 133.147198 
+L 396.854679 128.147198 
+L 391.854679 128.147198 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 282.175316 21.314255 
+L 284.675316 16.314255 
+L 279.675316 16.314255 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 282.175316 78.80679 
+L 284.675316 73.80679 
+L 279.675316 73.80679 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 394.354679 10.934258 
+L 396.854679 5.934258 
+L 391.854679 5.934258 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 169.995954 96.705868 
+L 172.495954 91.705868 
+L 167.495954 91.705868 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 169.995954 130.060913 
+L 172.495954 125.060913 
+L 167.495954 125.060913 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 169.995954 92.078172 
+L 172.495954 87.078172 
+L 167.495954 87.078172 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 282.175316 143.576407 
+L 284.675316 138.576407 
+L 279.675316 138.576407 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="capdac_gap_redundancy-PathCollection_4">
+    <path d="M 394.354679 171.629699 
+L 391.854679 176.629699 
+L 396.854679 176.629699 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 282.175316 210.97028 
+L 279.675316 215.97028 
+L 284.675316 215.97028 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 169.995954 162.218687 
+L 167.495954 167.218687 
+L 172.495954 167.218687 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 394.354679 185.911304 
+L 391.854679 190.911304 
+L 396.854679 190.911304 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 394.354679 212.046977 
+L 391.854679 217.046977 
+L 396.854679 217.046977 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 169.995954 139.776183 
+L 167.495954 144.776183 
+L 172.495954 144.776183 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 282.175316 212.560177 
+L 279.675316 217.560177 
+L 284.675316 217.560177 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 282.175316 170.704963 
+L 279.675316 175.704963 
+L 284.675316 175.704963 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 282.175316 184.656402 
+L 279.675316 189.656402 
+L 284.675316 189.656402 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 169.995954 206.670349 
+L 167.495954 211.670349 
+L 172.495954 211.670349 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 394.354679 213.322933 
+L 391.854679 218.322933 
+L 396.854679 218.322933 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 169.995954 202.641793 
+L 167.495954 207.641793 
+L 172.495954 207.641793 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="capdac_gap_redundancy-PathCollection_5">
+    <defs>
+     <path id="capdac_gap_redundancy-C2_0_6cdf0d6960" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#capdac_gap_redundancy-C2_0_6cdf0d6960" x="57.816591" y="111.96379" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C2_0_6cdf0d6960" x="57.816591" y="91.767842" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C2_0_6cdf0d6960" x="57.816591" y="129.02916" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C2_0_6cdf0d6960" x="57.816591" y="67.637508" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="capdac_gap_redundancy-PathCollection_6">
+    <defs>
+     <path id="capdac_gap_redundancy-C3_0_1f9ee01aa7" d="M -2.5 2.5 
+L 2.5 2.5 
+L 2.5 -2.5 
+L -2.5 -2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#capdac_gap_redundancy-C3_0_1f9ee01aa7" x="169.995954" y="161.004866" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C3_0_1f9ee01aa7" x="282.175316" y="166.470793" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C3_0_1f9ee01aa7" x="282.175316" y="144.742898" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C3_0_1f9ee01aa7" x="394.354679" y="168.766085" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C3_0_1f9ee01aa7" x="169.995954" y="169.476316" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C3_0_1f9ee01aa7" x="394.354679" y="209.055029" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C3_0_1f9ee01aa7" x="394.354679" y="183.449391" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C3_0_1f9ee01aa7" x="282.175316" y="196.300277" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C3_0_1f9ee01aa7" x="169.995954" y="137.024962" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C3_0_1f9ee01aa7" x="394.354679" y="204.976435" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C3_0_1f9ee01aa7" x="282.175316" y="186.936771" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C3_0_1f9ee01aa7" x="169.995954" y="149.013815" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="capdac_gap_redundancy-PathCollection_7">
+    <path d="M 282.175316 85.425252 
+L 284.675316 80.425252 
+L 279.675316 80.425252 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 282.175316 100.474494 
+L 284.675316 95.474494 
+L 279.675316 95.474494 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 282.175316 135.889049 
+L 284.675316 130.889049 
+L 279.675316 130.889049 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 169.995954 145.152698 
+L 172.495954 140.152698 
+L 167.495954 140.152698 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 169.995954 113.58998 
+L 172.495954 108.58998 
+L 167.495954 108.58998 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 394.354679 122.076259 
+L 396.854679 117.076259 
+L 391.854679 117.076259 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 394.354679 62.755367 
+L 396.854679 57.755367 
+L 391.854679 57.755367 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 394.354679 80.926207 
+L 396.854679 75.926207 
+L 391.854679 75.926207 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 169.995954 68.773794 
+L 172.495954 63.773794 
+L 167.495954 63.773794 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 394.354679 109.237246 
+L 396.854679 104.237246 
+L 391.854679 104.237246 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 169.995954 113.487737 
+L 172.495954 108.487737 
+L 167.495954 108.487737 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 282.175316 125.252651 
+L 284.675316 120.252651 
+L 279.675316 120.252651 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="capdac_gap_redundancy-PathCollection_8">
+    <path d="M 394.354679 192.34409 
+L 391.854679 197.34409 
+L 396.854679 197.34409 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 169.995954 187.899159 
+L 167.495954 192.899159 
+L 172.495954 192.899159 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 282.175316 196.379813 
+L 279.675316 201.379813 
+L 284.675316 201.379813 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 394.354679 214.524613 
+L 391.854679 219.524613 
+L 396.854679 219.524613 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 282.175316 202.246686 
+L 279.675316 207.246686 
+L 284.675316 207.246686 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 394.354679 213.747931 
+L 391.854679 218.747931 
+L 396.854679 218.747931 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 282.175316 214.872751 
+L 279.675316 219.872751 
+L 284.675316 219.872751 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 169.995954 212.342521 
+L 167.495954 217.342521 
+L 172.495954 217.342521 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 394.354679 199.387153 
+L 391.854679 204.387153 
+L 396.854679 204.387153 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 282.175316 214.240145 
+L 279.675316 219.240145 
+L 284.675316 219.240145 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 338.264998 202.052507 
+L 335.764998 207.052507 
+L 340.764998 207.052507 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 169.995954 210.662768 
+L 167.495954 215.662768 
+L 172.495954 215.662768 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 169.995954 176.099206 
+L 167.495954 181.099206 
+L 172.495954 181.099206 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="capdac_gap_redundancy-PathCollection_9">
+    <defs>
+     <path id="capdac_gap_redundancy-C4_0_6cdf0d6960" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#capdac_gap_redundancy-C4_0_6cdf0d6960" x="57.816591" y="110.218826" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C4_0_6cdf0d6960" x="57.816591" y="95.970051" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C4_0_6cdf0d6960" x="57.816591" y="131.971884" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C4_0_6cdf0d6960" x="57.816591" y="142.047156" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="capdac_gap_redundancy-PathCollection_10">
+    <defs>
+     <path id="capdac_gap_redundancy-C5_0_1f9ee01aa7" d="M -2.5 2.5 
+L 2.5 2.5 
+L 2.5 -2.5 
+L -2.5 -2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#capdac_gap_redundancy-C5_0_1f9ee01aa7" x="169.995954" y="145.379307" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C5_0_1f9ee01aa7" x="282.175316" y="185.677024" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C5_0_1f9ee01aa7" x="169.995954" y="173.764849" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C5_0_1f9ee01aa7" x="394.354679" y="202.825727" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C5_0_1f9ee01aa7" x="282.175316" y="186.05286" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C5_0_1f9ee01aa7" x="394.354679" y="207.533174" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C5_0_1f9ee01aa7" x="282.175316" y="195.407537" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C5_0_1f9ee01aa7" x="169.995954" y="166.914137" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C5_0_1f9ee01aa7" x="394.354679" y="197.618754" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C5_0_1f9ee01aa7" x="394.354679" y="188.804541" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C5_0_1f9ee01aa7" x="282.175316" y="172.447329" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#capdac_gap_redundancy-C5_0_1f9ee01aa7" x="169.995954" y="155.071362" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="capdac_gap_redundancy-PathCollection_11">
+    <path d="M 169.995954 79.879394 
+L 172.495954 74.879394 
+L 167.495954 74.879394 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 169.995954 121.337175 
+L 172.495954 116.337175 
+L 167.495954 116.337175 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 282.175316 127.293708 
+L 284.675316 122.293708 
+L 279.675316 122.293708 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 169.995954 97.703177 
+L 172.495954 92.703177 
+L 167.495954 92.703177 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 282.175316 125.027898 
+L 284.675316 120.027898 
+L 279.675316 120.027898 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 394.354679 134.397762 
+L 396.854679 129.397762 
+L 391.854679 129.397762 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 169.995954 133.930969 
+L 172.495954 128.930969 
+L 167.495954 128.930969 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 394.354679 121.168928 
+L 396.854679 116.168928 
+L 391.854679 116.168928 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 282.175316 85.11325 
+L 284.675316 80.11325 
+L 279.675316 80.11325 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 282.175316 88.309327 
+L 284.675316 83.309327 
+L 279.675316 83.309327 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 394.354679 79.644375 
+L 396.854679 74.644375 
+L 391.854679 74.644375 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 394.354679 98.362842 
+L 396.854679 93.362842 
+L 391.854679 93.362842 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="capdac_gap_redundancy-PathCollection_12">
+    <path d="M 394.354679 209.521859 
+L 391.854679 214.521859 
+L 396.854679 214.521859 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 282.175316 204.482317 
+L 279.675316 209.482317 
+L 284.675316 209.482317 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 169.995954 214.038599 
+L 167.495954 219.038599 
+L 172.495954 219.038599 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 394.354679 215.130756 
+L 391.854679 220.130756 
+L 396.854679 220.130756 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 394.354679 215.502378 
+L 391.854679 220.502378 
+L 396.854679 220.502378 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 282.175316 207.972723 
+L 279.675316 212.972723 
+L 284.675316 212.972723 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 169.995954 213.060803 
+L 167.495954 218.060803 
+L 172.495954 218.060803 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 394.354679 206.673274 
+L 391.854679 211.673274 
+L 396.854679 211.673274 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 282.175316 215.462275 
+L 279.675316 220.462275 
+L 284.675316 220.462275 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 169.995954 197.407614 
+L 167.495954 202.407614 
+L 172.495954 202.407614 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 169.995954 202.969802 
+L 167.495954 207.969802 
+L 172.495954 207.969802 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 282.175316 215.074041 
+L 279.675316 220.074041 
+L 284.675316 220.074041 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="capdac_gap_redundancy-line2d_153">
+    <path d="M 29.77175 165.88064 
+L 422.39952 165.88064 
+" clip-path="url(#capdac_gap_redundancy-p109bda2f1a)" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: var(--guide, #5e5c64); stroke-width: 1.2"/>
+   </g>
+   <g id="capdac_gap_redundancy-legend_1">
+    <g id="capdac_gap_redundancy-patch_7">
+     <path d="M 358.64827 73.224 
+L 416.79952 73.224 
+Q 418.39952 73.224 418.39952 71.624 
+L 418.39952 12.424 
+Q 418.39952 10.824 416.79952 10.824 
+L 358.64827 10.824 
+Q 357.04827 10.824 357.04827 12.424 
+L 357.04827 71.624 
+Q 357.04827 73.224 358.64827 73.224 
+z
+" style="fill: Canvas; opacity: 0.85"/>
+    </g>
+    <g id="capdac_gap_redundancy-text_19">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="369.200145" y="20.472" transform="rotate(-0 369.200145 20.472)">Resolution</text>
+    </g>
+    <g id="capdac_gap_redundancy-line2d_154">
+     <defs>
+      <path id="capdac_gap_redundancy-m1df2cd82a8" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#capdac_gap_redundancy-m1df2cd82a8" x="368.24827" y="29.672" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-text_20">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="382.64827" y="32.472" transform="rotate(-0 382.64827 32.472)">10 bit</text>
+    </g>
+    <g id="capdac_gap_redundancy-line2d_155">
+     <defs>
+      <path id="capdac_gap_redundancy-m30b9bb3e7f" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#capdac_gap_redundancy-m30b9bb3e7f" x="368.24827" y="41.672" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-text_21">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="382.64827" y="44.472" transform="rotate(-0 382.64827 44.472)">12 bit</text>
+    </g>
+    <g id="capdac_gap_redundancy-line2d_156">
+     <defs>
+      <path id="capdac_gap_redundancy-m0b538c7c30" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#capdac_gap_redundancy-m0b538c7c30" x="368.24827" y="53.672" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-text_22">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="382.64827" y="56.472" transform="rotate(-0 382.64827 56.472)">14 bit</text>
+    </g>
+    <g id="capdac_gap_redundancy-line2d_157">
+     <defs>
+      <path id="capdac_gap_redundancy-m92cf66a29e" d="M 0 -2.5 
+L -0.561285 -0.772542 
+L -2.377641 -0.772542 
+L -0.908178 0.295085 
+L -1.469463 2.022542 
+L -0 0.954915 
+L 1.469463 2.022542 
+L 0.908178 0.295085 
+L 2.377641 -0.772542 
+L 0.561285 -0.772542 
+z
+" style="stroke: var(--ink, currentColor); stroke-width: 0.6; stroke-linejoin: bevel"/>
+     </defs>
+     <g>
+      <use xlink:href="#capdac_gap_redundancy-m92cf66a29e" x="368.24827" y="65.672" style="fill: Canvas; stroke: var(--ink, currentColor); stroke-width: 0.6; stroke-linejoin: bevel"/>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-text_23">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="382.64827" y="68.472" transform="rotate(-0 382.64827 68.472)">FRIDA-1</text>
+    </g>
+   </g>
+   <g id="capdac_gap_redundancy-legend_2">
+    <g id="capdac_gap_redundancy-patch_8">
+     <path d="M 35.37175 73.313 
+L 100.948 73.313 
+Q 102.548 73.313 102.548 71.713 
+L 102.548 12.424 
+Q 102.548 10.824 100.948 10.824 
+L 35.37175 10.824 
+Q 33.77175 10.824 33.77175 12.424 
+L 33.77175 71.713 
+Q 33.77175 73.313 35.37175 73.313 
+z
+" style="fill: Canvas; opacity: 0.85"/>
+    </g>
+    <g id="capdac_gap_redundancy-text_24">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="55.163625" y="20.472" transform="rotate(-0 55.163625 20.472)">Scheme</text>
+    </g>
+    <g id="capdac_gap_redundancy-line2d_158">
+     <defs>
+      <path id="capdac_gap_redundancy-m3d42c5111d" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#capdac_gap_redundancy-m3d42c5111d" x="44.97175" y="29.672" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-text_25">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="59.37175" y="32.472" transform="rotate(-0 59.37175 32.472)">Binary</text>
+    </g>
+    <g id="capdac_gap_redundancy-line2d_159">
+     <defs>
+      <path id="capdac_gap_redundancy-mc3d984e973" d="M -2.5 2.5 
+L 2.5 2.5 
+L 2.5 -2.5 
+L -2.5 -2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#capdac_gap_redundancy-mc3d984e973" x="44.97175" y="41.76" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-text_26">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="59.37175" y="44.56" transform="rotate(-0 59.37175 44.56)">Msb Split</text>
+    </g>
+    <g id="capdac_gap_redundancy-line2d_160">
+     <defs>
+      <path id="capdac_gap_redundancy-ma9e732a053" d="M -0 2.5 
+L 2.5 -2.5 
+L -2.5 -2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#capdac_gap_redundancy-ma9e732a053" x="44.97175" y="53.7605" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-text_27">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="59.37175" y="56.5605" transform="rotate(-0 59.37175 56.5605)">Lsb Split</text>
+    </g>
+    <g id="capdac_gap_redundancy-line2d_161">
+     <defs>
+      <path id="capdac_gap_redundancy-ma3a32a7173" d="M 0 -2.5 
+L -2.5 2.5 
+L 2.5 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#capdac_gap_redundancy-ma3a32a7173" x="44.97175" y="65.761" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="capdac_gap_redundancy-text_28">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="59.37175" y="68.561" transform="rotate(-0 59.37175 68.561)">Msb Redist</text>
+    </g>
+   </g>
+   <g id="capdac_gap_redundancy-PathCollection_13">
+    <defs>
+     <path id="capdac_gap_redundancy-mf867b74238" d="M 0 -5.5 
+L -1.234827 -1.699593 
+L -5.230811 -1.699593 
+L -1.997992 0.649187 
+L -3.232819 4.449593 
+L -0 2.100813 
+L 3.232819 4.449593 
+L 1.997992 0.649187 
+L 5.230811 -1.699593 
+L 1.234827 -1.699593 
+z
+" style="stroke: var(--ink, currentColor)"/>
+    </defs>
+    <g>
+     <use xlink:href="#capdac_gap_redundancy-mf867b74238" x="338.264998" y="204.552507" style="fill: Canvas; stroke: var(--ink, currentColor)"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="capdac_gap_redundancy-p109bda2f1a">
+   <rect x="29.77175" y="6.824" width="392.62777" height="212.07552"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,3068 @@
+<svg class="drawn" role="img" aria-label="top_level" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 425.99952 260.39952" xmlns="http://www.w3.org/2000/svg" version="1.1"><g id="top_level-figure_1">
+  <g id="top_level-patch_1">
+   <path d="M 0 260.39952 
+L 425.99952 260.39952 
+L 425.99952 0 
+L 0 0 
+L 0 260.39952 
+z
+" style="fill: none"/>
+  </g>
+  <g id="top_level-axes_1">
+   <g id="top_level-patch_2">
+    <path d="M 35.548 232.85152 
+L 209.99952 232.85152 
+L 209.99952 16.048 
+L 35.548 16.048 
+L 35.548 232.85152 
+z
+" style="fill: none"/>
+   </g>
+   <g id="top_level-matplotlib.axis_1">
+    <g id="top_level-xtick_1">
+     <g id="top_level-line2d_1">
+      <defs>
+       <path id="top_level-mb57dce60e3" d="M 0 0 
+L 0 -3 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#top_level-mb57dce60e3" x="59.267785" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_2">
+      <defs>
+       <path id="top_level-mebadc48fd5" d="M 0 0 
+L 0 3 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#top_level-mebadc48fd5" x="59.267785" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-text_1">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="59.267785" y="242.79952" transform="rotate(-0 59.267785 242.79952)">10</text>
+     </g>
+    </g>
+    <g id="top_level-xtick_2">
+     <g id="top_level-line2d_3">
+      <g>
+       <use xlink:href="#top_level-mb57dce60e3" x="134.753752" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_4">
+      <g>
+       <use xlink:href="#top_level-mebadc48fd5" x="134.753752" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-text_2">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="134.753752" y="242.79952" transform="rotate(-0 134.753752 242.79952)">100</text>
+     </g>
+    </g>
+    <g id="top_level-xtick_3">
+     <g id="top_level-line2d_5">
+      <defs>
+       <path id="top_level-ma5d1c5fb86" d="M 0 0 
+L 0 -1.5 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="36.544245" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_6">
+      <defs>
+       <path id="top_level-m0da660d1cc" d="M 0 0 
+L 0 1.5 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="36.544245" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_4">
+     <g id="top_level-line2d_7">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="42.521318" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_8">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="42.521318" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_5">
+     <g id="top_level-line2d_9">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="47.574861" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_10">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="47.574861" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_6">
+     <g id="top_level-line2d_11">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="51.952439" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_12">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="51.952439" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_7">
+     <g id="top_level-line2d_13">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="55.813737" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_14">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="55.813737" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_8">
+     <g id="top_level-line2d_15">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="81.991326" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_16">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="81.991326" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_9">
+     <g id="top_level-line2d_17">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="95.283745" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_18">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="95.283745" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_10">
+     <g id="top_level-line2d_19">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="104.714866" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_20">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="104.714866" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_11">
+     <g id="top_level-line2d_21">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="112.030212" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_22">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="112.030212" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_12">
+     <g id="top_level-line2d_23">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="118.007285" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_24">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="118.007285" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_13">
+     <g id="top_level-line2d_25">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="123.060828" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_26">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="123.060828" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_14">
+     <g id="top_level-line2d_27">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="127.438406" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_28">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="127.438406" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_15">
+     <g id="top_level-line2d_29">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="131.299704" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_30">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="131.299704" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_16">
+     <g id="top_level-line2d_31">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="157.477293" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_32">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="157.477293" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_17">
+     <g id="top_level-line2d_33">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="170.769711" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_34">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="170.769711" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_18">
+     <g id="top_level-line2d_35">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="180.200833" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_36">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="180.200833" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_19">
+     <g id="top_level-line2d_37">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="187.516179" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_38">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="187.516179" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_20">
+     <g id="top_level-line2d_39">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="193.493252" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_40">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="193.493252" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_21">
+     <g id="top_level-line2d_41">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="198.546795" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_42">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="198.546795" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_22">
+     <g id="top_level-line2d_43">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="202.924373" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_44">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="202.924373" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_23">
+     <g id="top_level-line2d_45">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="206.785671" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_46">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="206.785671" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-text_3">
+     <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="122.77376" y="254.79952" transform="rotate(-0 122.77376 254.79952)">Layout area (µm²)</text>
+    </g>
+   </g>
+   <g id="top_level-matplotlib.axis_2">
+    <g id="top_level-ytick_1">
+     <g id="top_level-line2d_47">
+      <defs>
+       <path id="top_level-mc55da5e1fd" d="M 0 0 
+L 3 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#top_level-mc55da5e1fd" x="35.548" y="166.756296" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_48">
+      <defs>
+       <path id="top_level-md5657ad40b" d="M 0 0 
+L -3 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#top_level-md5657ad40b" x="209.99952" y="166.756296" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-text_4">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="32.048" y="169.980296" transform="rotate(-0 32.048 169.980296)">100</text>
+     </g>
+    </g>
+    <g id="top_level-ytick_2">
+     <g id="top_level-line2d_49">
+      <g>
+       <use xlink:href="#top_level-mc55da5e1fd" x="35.548" y="65.669265" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_50">
+      <g>
+       <use xlink:href="#top_level-md5657ad40b" x="209.99952" y="65.669265" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-text_5">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="32.048" y="68.893265" transform="rotate(-0 32.048 68.893265)">1000</text>
+     </g>
+    </g>
+    <g id="top_level-ytick_3">
+     <g id="top_level-line2d_51">
+      <defs>
+       <path id="top_level-m8150f7abc5" d="M 0 0 
+L 1.5 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="35.548" y="219.612556" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_52">
+      <defs>
+       <path id="top_level-mcb456abd0a" d="M 0 0 
+L -1.5 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="209.99952" y="219.612556" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_4">
+     <g id="top_level-line2d_53">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="35.548" y="206.98287" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_54">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="209.99952" y="206.98287" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_5">
+     <g id="top_level-line2d_55">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="35.548" y="197.186524" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_56">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="209.99952" y="197.186524" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_6">
+     <g id="top_level-line2d_57">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="35.548" y="189.182327" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_58">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="209.99952" y="189.182327" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_7">
+     <g id="top_level-line2d_59">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="35.548" y="182.414875" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_60">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="209.99952" y="182.414875" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_8">
+     <g id="top_level-line2d_61">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="35.548" y="176.552641" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_62">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="209.99952" y="176.552641" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_9">
+     <g id="top_level-line2d_63">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="35.548" y="171.381785" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_64">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="209.99952" y="171.381785" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_10">
+     <g id="top_level-line2d_65">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="35.548" y="136.326068" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_66">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="209.99952" y="136.326068" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_11">
+     <g id="top_level-line2d_67">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="35.548" y="118.525525" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_68">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="209.99952" y="118.525525" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_12">
+     <g id="top_level-line2d_69">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="35.548" y="105.895839" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_70">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="209.99952" y="105.895839" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_13">
+     <g id="top_level-line2d_71">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="35.548" y="96.099494" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_72">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="209.99952" y="96.099494" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_14">
+     <g id="top_level-line2d_73">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="35.548" y="88.095297" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_74">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="209.99952" y="88.095297" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_15">
+     <g id="top_level-line2d_75">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="35.548" y="81.327845" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_76">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="209.99952" y="81.327845" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_16">
+     <g id="top_level-line2d_77">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="35.548" y="75.465611" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_78">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="209.99952" y="75.465611" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_17">
+     <g id="top_level-line2d_79">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="35.548" y="70.294754" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_80">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="209.99952" y="70.294754" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_18">
+     <g id="top_level-line2d_81">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="35.548" y="35.239037" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_82">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="209.99952" y="35.239037" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_19">
+     <g id="top_level-line2d_83">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="35.548" y="17.438495" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_84">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="209.99952" y="17.438495" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-text_6">
+     <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="10.048" y="124.44976" transform="rotate(-90 10.048 124.44976)">On-resistance (Ω)</text>
+    </g>
+   </g>
+   <g id="top_level-patch_3">
+    <path d="M 35.548 232.85152 
+L 35.548 16.048 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="top_level-patch_4">
+    <path d="M 209.99952 232.85152 
+L 209.99952 16.048 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="top_level-patch_5">
+    <path d="M 35.548 232.85152 
+L 209.99952 232.85152 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="top_level-patch_6">
+    <path d="M 35.548 16.048 
+L 209.99952 16.048 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="top_level-PathCollection_1">
+    <defs>
+     <path id="top_level-C0_0_a7b79bd0e6" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#top_level-C0_0_a7b79bd0e6" x="53.533195" y="123.503045" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C0_0_a7b79bd0e6" x="43.477615" y="62.715903" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C0_0_a7b79bd0e6" x="48.889447" y="93.123764" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C0_0_a7b79bd0e6" x="64.475328" y="123.410646" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C0_0_a7b79bd0e6" x="48.889447" y="27.47647" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C0_0_a7b79bd0e6" x="43.477615" y="39.086081" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C0_0_a7b79bd0e6" x="57.600031" y="93.076084" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C0_0_a7b79bd0e6" x="57.600031" y="27.425782" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C0_0_a7b79bd0e6" x="61.217586" y="153.824928" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C0_0_a7b79bd0e6" x="53.533195" y="62.687644" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C0_0_a7b79bd0e6" x="53.533195" y="39.068774" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C0_0_a7b79bd0e6" x="72.664943" y="153.652623" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_2">
+    <path d="M 46.389447 98.498707 
+L 51.389447 98.498707 
+L 51.389447 93.498707 
+L 46.389447 93.498707 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 40.977615 68.086999 
+L 45.977615 68.086999 
+L 45.977615 63.086999 
+L 40.977615 63.086999 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 40.977615 37.726545 
+L 45.977615 37.726545 
+L 45.977615 32.726545 
+L 40.977615 32.726545 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 51.033195 128.89279 
+L 56.033195 128.89279 
+L 56.033195 123.89279 
+L 51.033195 123.89279 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_3">
+    <path d="M 82.416055 30.734377 
+L 79.916055 35.734377 
+L 84.916055 35.734377 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 82.416055 49.37218 
+L 79.916055 54.37218 
+L 84.916055 54.37218 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 88.636869 162.467961 
+L 86.136869 167.467961 
+L 91.136869 167.467961 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 93.863411 173.251657 
+L 91.363411 178.251657 
+L 96.363411 178.251657 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 82.416055 130.154062 
+L 79.916055 135.154062 
+L 84.916055 135.154062 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 82.416055 148.02975 
+L 79.916055 153.02975 
+L 84.916055 153.02975 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 102.33154 188.793313 
+L 99.83154 193.793313 
+L 104.83154 193.793313 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 82.416055 117.052285 
+L 79.916055 122.052285 
+L 84.916055 122.052285 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 82.416055 98.230253 
+L 79.916055 103.230253 
+L 84.916055 103.230253 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_4">
+    <defs>
+     <path id="top_level-C1_0_a7b79bd0e6" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#top_level-C1_0_a7b79bd0e6" x="83.198835" y="129.82697" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C1_0_a7b79bd0e6" x="52.659433" y="69.458356" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C1_0_a7b79bd0e6" x="67.591351" y="99.724179" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C1_0_a7b79bd0e6" x="97.146939" y="129.503962" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C1_0_a7b79bd0e6" x="71.363685" y="91.831381" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C1_0_a7b79bd0e6" x="45.657804" y="39.107778" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C1_0_a7b79bd0e6" x="80.616151" y="99.55419" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C1_0_a7b79bd0e6" x="85.592828" y="91.661544" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C1_0_a7b79bd0e6" x="97.146939" y="159.595153" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C1_0_a7b79bd0e6" x="67.591351" y="69.365994" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C1_0_a7b79bd0e6" x="63.327801" y="39.032853" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C1_0_a7b79bd0e6" x="112.433187" y="158.984394" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_5">
+    <path d="M 65.091351 114.243885 
+L 70.091351 114.243885 
+L 70.091351 109.243885 
+L 65.091351 109.243885 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 50.316667 83.93399 
+L 55.316667 83.93399 
+L 55.316667 78.93399 
+L 50.316667 78.93399 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 50.316667 53.574225 
+L 55.316667 53.574225 
+L 55.316667 48.574225 
+L 50.316667 48.574225 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 55.925681 73.812246 
+L 60.925681 73.812246 
+L 60.925681 68.812246 
+L 55.925681 68.812246 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 75.312465 144.898563 
+L 80.312465 144.898563 
+L 80.312465 139.898563 
+L 75.312465 139.898563 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_6">
+    <path d="M 101.933571 96.476212 
+L 99.433571 101.476212 
+L 104.433571 101.476212 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 96.063808 72.501231 
+L 93.563808 77.501231 
+L 98.563808 77.501231 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 131.648404 183.183727 
+L 129.148404 188.183727 
+L 134.148404 188.183727 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 131.648404 196.671708 
+L 129.148404 201.671708 
+L 134.148404 201.671708 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 111.230059 152.266464 
+L 108.730059 157.266464 
+L 113.730059 157.266464 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 131.648404 172.070116 
+L 129.148404 177.070116 
+L 134.148404 177.070116 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 146.287779 209.150448 
+L 143.787779 214.150448 
+L 148.787779 214.150448 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 111.230059 141.887319 
+L 108.730059 146.887319 
+L 113.730059 146.887319 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 99.129886 121.055376 
+L 96.629886 126.055376 
+L 101.629886 126.055376 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_7">
+    <defs>
+     <path id="top_level-C2_0_a7b79bd0e6" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#top_level-C2_0_a7b79bd0e6" x="105.661609" y="144.198843" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C2_0_a7b79bd0e6" x="79.633374" y="84.080114" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C2_0_a7b79bd0e6" x="89.801226" y="114.261955" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C2_0_a7b79bd0e6" x="118.80399" y="143.530414" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C2_0_a7b79bd0e6" x="95.165512" y="101.309401" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C2_0_a7b79bd0e6" x="70.531734" y="53.770106" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C2_0_a7b79bd0e6" x="103.814183" y="113.922881" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C2_0_a7b79bd0e6" x="109.070718" y="100.972218" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C2_0_a7b79bd0e6" x="118.80399" y="173.17699" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C2_0_a7b79bd0e6" x="92.592966" y="83.909799" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C2_0_a7b79bd0e6" x="86.74943" y="53.68361" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C2_0_a7b79bd0e6" x="133.947955" y="171.881414" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_8">
+    <path d="M 87.301226 127.030652 
+L 92.301226 127.030652 
+L 92.301226 122.030652 
+L 87.301226 122.030652 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 62.315883 36.06329 
+L 67.315883 36.06329 
+L 67.315883 31.06329 
+L 62.315883 31.06329 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 77.133374 96.745529 
+L 82.133374 96.745529 
+L 82.133374 91.745529 
+L 77.133374 91.745529 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 68.031734 66.389453 
+L 73.031734 66.389453 
+L 73.031734 61.389453 
+L 68.031734 61.389453 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 80.884105 88.956481 
+L 85.884105 88.956481 
+L 85.884105 83.956481 
+L 80.884105 83.956481 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 99.356399 156.040886 
+L 104.356399 156.040886 
+L 104.356399 151.040886 
+L 99.356399 151.040886 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_9">
+    <path d="M 117.737355 48.5402 
+L 115.237355 53.5402 
+L 120.237355 53.5402 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 124.000745 116.007703 
+L 121.500745 121.007703 
+L 126.500745 121.007703 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 117.737355 105.965781 
+L 115.237355 110.965781 
+L 120.237355 110.965781 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 156.333094 202.963527 
+L 153.833094 207.963527 
+L 158.833094 207.963527 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 166.072868 208.394046 
+L 163.572868 213.394046 
+L 168.572868 213.394046 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 136.491581 176.486162 
+L 133.991581 181.486162 
+L 138.991581 181.486162 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 156.333094 188.005483 
+L 153.833094 193.005483 
+L 158.833094 193.005483 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 177.884072 220.496815 
+L 175.384072 225.496815 
+L 180.384072 225.496815 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 136.491581 159.862804 
+L 133.991581 164.862804 
+L 138.991581 164.862804 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 119.960792 147.139675 
+L 117.460792 152.139675 
+L 122.460792 152.139675 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_10">
+    <defs>
+     <path id="top_level-C3_0_a7b79bd0e6" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#top_level-C3_0_a7b79bd0e6" x="127.699628" y="111.489876" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C3_0_a7b79bd0e6" x="99.922544" y="51.703697" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C3_0_a7b79bd0e6" x="111.977717" y="81.776151" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C3_0_a7b79bd0e6" x="142.517119" y="110.428934" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C3_0_a7b79bd0e6" x="116.669012" y="96.70208" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C3_0_a7b79bd0e6" x="127.699628" y="81.197552" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C3_0_a7b79bd0e6" x="130.681968" y="96.123974" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C3_0_a7b79bd0e6" x="140.467505" y="142.405838" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C3_0_a7b79bd0e6" x="116.669012" y="51.378742" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C3_0_a7b79bd0e6" x="156.788212" y="140.440838" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_11">
+    <path d="M 109.477717 75.928602 
+L 114.477717 75.928602 
+L 114.477717 70.928602 
+L 109.477717 70.928602 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 97.422544 45.602157 
+L 102.422544 45.602157 
+L 102.422544 40.602157 
+L 97.422544 40.602157 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 97.422544 86.32207 
+L 102.422544 86.32207 
+L 102.422544 81.32207 
+L 97.422544 81.32207 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 118.272252 109.694591 
+L 123.272252 109.694591 
+L 123.272252 104.694591 
+L 118.272252 104.694591 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_12">
+    <path d="M 146.227954 23.402705 
+L 143.727954 28.402705 
+L 148.727954 28.402705 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 149.509004 124.945612 
+L 147.009004 129.945612 
+L 152.009004 129.945612 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 146.227954 95.566205 
+L 143.727954 100.566205 
+L 148.727954 100.566205 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 178.597587 187.130969 
+L 176.097587 192.130969 
+L 181.097587 192.130969 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 188.507303 196.512026 
+L 186.007303 201.512026 
+L 191.007303 201.512026 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 157.747879 162.942722 
+L 155.247879 167.942722 
+L 160.247879 167.942722 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 178.597587 177.317081 
+L 176.097587 182.317081 
+L 181.097587 182.317081 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 200.342454 206.545161 
+L 197.842454 211.545161 
+L 202.842454 211.545161 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 157.747879 152.911986 
+L 155.247879 157.911986 
+L 160.247879 157.911986 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 146.227954 137.515952 
+L 143.727954 142.515952 
+L 148.727954 142.515952 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_13">
+    <defs>
+     <path id="top_level-C4_0_a7b79bd0e6" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#top_level-C4_0_a7b79bd0e6" x="140.455496" y="154.925048" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C4_0_a7b79bd0e6" x="127.534157" y="95.700716" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C4_0_a7b79bd0e6" x="132.42918" y="125.577927" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C4_0_a7b79bd0e6" x="149.69949" y="153.461993" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C4_0_a7b79bd0e6" x="136.687363" y="116.168898" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C4_0_a7b79bd0e6" x="127.534157" y="65.854459" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C4_0_a7b79bd0e6" x="140.455496" y="124.822578" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C4_0_a7b79bd0e6" x="143.834822" y="115.422868" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C4_0_a7b79bd0e6" x="152.280206" y="183.257586" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C4_0_a7b79bd0e6" x="136.687363" y="95.270066" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C4_0_a7b79bd0e6" x="136.687363" y="65.585923" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C4_0_a7b79bd0e6" x="162.803708" y="180.520906" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_14">
+    <path d="M 129.92918 151.549736 
+L 134.92918 151.549736 
+L 134.92918 146.549736 
+L 129.92918 146.549736 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 125.034157 60.910152 
+L 130.034157 60.910152 
+L 130.034157 55.910152 
+L 125.034157 55.910152 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 125.034157 121.355968 
+L 130.034157 121.355968 
+L 130.034157 116.355968 
+L 125.034157 116.355968 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 125.034157 91.043777 
+L 130.034157 91.043777 
+L 130.034157 86.043777 
+L 125.034157 86.043777 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 125.034157 116.341549 
+L 130.034157 116.341549 
+L 130.034157 111.341549 
+L 125.034157 111.341549 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 137.955496 181.501711 
+L 142.955496 181.501711 
+L 142.955496 176.501711 
+L 137.955496 176.501711 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_15">
+    <path d="M 165.438282 38.639792 
+L 162.938282 43.639792 
+L 167.938282 43.639792 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 165.438282 126.82165 
+L 162.938282 131.82165 
+L 167.938282 131.82165 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 165.438282 107.116539 
+L 162.938282 112.116539 
+L 167.938282 112.116539 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 180.593023 205.112133 
+L 178.093023 210.112133 
+L 183.093023 210.112133 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 193.743782 208.24766 
+L 191.243782 213.24766 
+L 196.243782 213.24766 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 168.501585 179.484914 
+L 166.001585 184.484914 
+L 171.001585 184.484914 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 180.593023 188.504683 
+L 178.093023 193.504683 
+L 183.093023 193.504683 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 202.069905 219.455301 
+L 199.569905 224.455301 
+L 204.569905 224.455301 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 165.438282 161.398379 
+L 162.938282 166.398379 
+L 167.938282 166.398379 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 165.438282 150.466609 
+L 162.938282 155.466609 
+L 167.938282 155.466609 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_16">
+    <defs>
+     <path id="top_level-C5_0_a7b79bd0e6" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#top_level-C5_0_a7b79bd0e6" x="138.167794" y="158.841364" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C5_0_a7b79bd0e6" x="124.550416" y="98.980403" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C5_0_a7b79bd0e6" x="128.520391" y="129.074487" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C5_0_a7b79bd0e6" x="147.760195" y="157.982349" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C5_0_a7b79bd0e6" x="132.061124" y="97.974643" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C5_0_a7b79bd0e6" x="124.550416" y="64.448512" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C5_0_a7b79bd0e6" x="138.167794" y="128.633232" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C5_0_a7b79bd0e6" x="140.841554" y="97.539581" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C5_0_a7b79bd0e6" x="149.776039" y="188.010849" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C5_0_a7b79bd0e6" x="135.256443" y="98.753998" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C5_0_a7b79bd0e6" x="135.256443" y="64.330024" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C5_0_a7b79bd0e6" x="161.213104" y="186.331514" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_17">
+    <path d="M 126.020391 148.84524 
+L 131.020391 148.84524 
+L 131.020391 143.84524 
+L 126.020391 143.84524 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 117.532577 54.585401 
+L 122.532577 54.585401 
+L 122.532577 49.585401 
+L 117.532577 49.585401 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 122.050416 118.700667 
+L 127.050416 118.700667 
+L 127.050416 113.700667 
+L 122.050416 113.700667 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 117.532577 88.414125 
+L 122.532577 88.414125 
+L 122.532577 83.414125 
+L 117.532577 83.414125 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 122.050416 88.614532 
+L 127.050416 88.614532 
+L 127.050416 83.614532 
+L 122.050416 83.614532 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 135.667794 178.709894 
+L 140.667794 178.709894 
+L 140.667794 173.709894 
+L 135.667794 173.709894 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_18">
+    <path d="M 164.888121 55.281639 
+L 162.388121 60.281639 
+L 167.388121 60.281639 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 164.888121 107.934827 
+L 162.388121 112.934827 
+L 167.388121 112.934827 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 164.888121 107.427376 
+L 162.388121 112.427376 
+L 167.388121 112.427376 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 178.364279 200.231711 
+L 175.864279 205.231711 
+L 180.864279 205.231711 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 191.250153 202.058039 
+L 188.750153 207.058039 
+L 193.750153 207.058039 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 167.186754 173.628263 
+L 164.686754 178.628263 
+L 169.686754 178.628263 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 178.364279 181.249819 
+L 175.864279 186.249819 
+L 180.864279 186.249819 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 201.270534 213.179437 
+L 198.770534 218.179437 
+L 203.770534 218.179437 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 164.888121 153.617275 
+L 162.388121 158.617275 
+L 167.388121 158.617275 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 164.888121 144.843002 
+L 162.388121 149.843002 
+L 167.388121 149.843002 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-text_7">
+    <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="122.77376" y="10.048" transform="rotate(-0 122.77376 10.048)">Sampling switch</text>
+   </g>
+   <g id="top_level-legend_1">
+    <g id="top_level-patch_7">
+     <path d="M 143.00577 106.448 
+L 204.39952 106.448 
+Q 205.99952 106.448 205.99952 104.848 
+L 205.99952 21.648 
+Q 205.99952 20.048 204.39952 20.048 
+L 143.00577 20.048 
+Q 141.40577 20.048 141.40577 21.648 
+L 141.40577 104.848 
+Q 141.40577 106.448 143.00577 106.448 
+z
+" style="fill: Canvas; opacity: 0.85"/>
+    </g>
+    <g id="top_level-text_8">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="160.593895" y="29.696" transform="rotate(-0 160.593895 29.696)">Process</text>
+    </g>
+    <g id="top_level-line2d_85">
+     <defs>
+      <path id="top_level-m88218ee28d" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#top_level-m88218ee28d" x="152.60577" y="38.896" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="top_level-text_9">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="167.00577" y="41.696" transform="rotate(-0 167.00577 41.696)">TSMC 28</text>
+    </g>
+    <g id="top_level-line2d_86">
+     <defs>
+      <path id="top_level-m74a1d86022" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#top_level-m74a1d86022" x="152.60577" y="50.896" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="top_level-text_10">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="167.00577" y="53.696" transform="rotate(-0 167.00577 53.696)">TSMC 65</text>
+    </g>
+    <g id="top_level-line2d_87">
+     <defs>
+      <path id="top_level-m04eda74c37" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#top_level-m04eda74c37" x="152.60577" y="62.896" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="top_level-text_11">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="167.00577" y="65.696" transform="rotate(-0 167.00577 65.696)">TPSC 65</text>
+    </g>
+    <g id="top_level-line2d_88">
+     <defs>
+      <path id="top_level-m57b9a23076" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#top_level-m57b9a23076" x="152.60577" y="74.896" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="top_level-text_12">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="167.00577" y="77.696" transform="rotate(-0 167.00577 77.696)">IHP 130</text>
+    </g>
+    <g id="top_level-line2d_89">
+     <defs>
+      <path id="top_level-m0c57d5447c" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#top_level-m0c57d5447c" x="152.60577" y="86.896" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="top_level-text_13">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="167.00577" y="89.696" transform="rotate(-0 167.00577 89.696)">LF 150</text>
+    </g>
+    <g id="top_level-line2d_90">
+     <defs>
+      <path id="top_level-mbd64dd76e8" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#top_level-mbd64dd76e8" x="152.60577" y="98.896" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="top_level-text_14">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="167.00577" y="101.696" transform="rotate(-0 167.00577 101.696)">Tower 180</text>
+    </g>
+   </g>
+   <g id="top_level-legend_2">
+    <g id="top_level-patch_8">
+     <path d="M 41.148 228.85152 
+L 129.78925 228.85152 
+Q 131.38925 228.85152 131.38925 227.25152 
+L 131.38925 167.95552 
+Q 131.38925 166.35552 129.78925 166.35552 
+L 41.148 166.35552 
+Q 39.548 166.35552 39.548 167.95552 
+L 39.548 227.25152 
+Q 39.548 228.85152 41.148 228.85152 
+z
+" style="fill: Canvas; opacity: 0.85"/>
+    </g>
+    <g id="top_level-text_15">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="73.8005" y="176.00352" transform="rotate(-0 73.8005 176.00352)">Switch</text>
+    </g>
+    <g id="top_level-line2d_91">
+     <defs>
+      <path id="top_level-m5d84bb906a" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#top_level-m5d84bb906a" x="50.748" y="185.20352" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="top_level-text_16">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="65.148" y="188.00352" transform="rotate(-0 65.148 188.00352)">Transmission gate</text>
+    </g>
+    <g id="top_level-line2d_92">
+     <defs>
+      <path id="top_level-m137b8f233e" d="M -2.5 2.5 
+L 2.5 2.5 
+L 2.5 -2.5 
+L -2.5 -2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#top_level-m137b8f233e" x="50.748" y="197.29902" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="top_level-text_17">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="65.148" y="200.09902" transform="rotate(-0 65.148 200.09902)">Nmos</text>
+    </g>
+    <g id="top_level-line2d_93">
+     <defs>
+      <path id="top_level-m91ea83522e" d="M -0 2.5 
+L 2.5 -2.5 
+L -2.5 -2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#top_level-m91ea83522e" x="50.748" y="209.29902" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="top_level-text_18">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="65.148" y="212.09902" transform="rotate(-0 65.148 212.09902)">Pmos</text>
+    </g>
+    <g id="top_level-line2d_94">
+     <defs>
+      <path id="top_level-m805e3ac276" d="M 0 -2.5 
+L -2.5 2.5 
+L 2.5 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#top_level-m805e3ac276" x="50.748" y="221.29902" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="top_level-text_19">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="65.148" y="224.09902" transform="rotate(-0 65.148 224.09902)">Bootstrap</text>
+    </g>
+   </g>
+  </g>
+  <g id="top_level-axes_2">
+   <g id="top_level-patch_9">
+    <path d="M 247.948 232.85152 
+L 422.39952 232.85152 
+L 422.39952 16.048 
+L 247.948 16.048 
+L 247.948 232.85152 
+z
+" style="fill: none"/>
+   </g>
+   <g id="top_level-matplotlib.axis_3">
+    <g id="top_level-xtick_24">
+     <g id="top_level-line2d_95">
+      <g>
+       <use xlink:href="#top_level-mb57dce60e3" x="269.312972" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_96">
+      <g>
+       <use xlink:href="#top_level-mebadc48fd5" x="269.312972" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-text_20">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="269.312972" y="242.79952" transform="rotate(-0 269.312972 242.79952)">100</text>
+     </g>
+    </g>
+    <g id="top_level-xtick_25">
+     <g id="top_level-line2d_97">
+      <g>
+       <use xlink:href="#top_level-mb57dce60e3" x="347.745234" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_98">
+      <g>
+       <use xlink:href="#top_level-mebadc48fd5" x="347.745234" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-text_21">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="347.745234" y="242.79952" transform="rotate(-0 347.745234 242.79952)">1000</text>
+     </g>
+    </g>
+    <g id="top_level-xtick_26">
+     <g id="top_level-line2d_99">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="251.912873" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_100">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="251.912873" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_27">
+     <g id="top_level-line2d_101">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="257.163661" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_102">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="257.163661" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_28">
+     <g id="top_level-line2d_103">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="261.712101" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_104">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="261.712101" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_29">
+     <g id="top_level-line2d_105">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="265.724109" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_106">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="265.724109" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_30">
+     <g id="top_level-line2d_107">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="292.923435" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_108">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="292.923435" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_31">
+     <g id="top_level-line2d_109">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="306.734671" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_110">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="306.734671" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_32">
+     <g id="top_level-line2d_111">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="316.533899" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_112">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="316.533899" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_33">
+     <g id="top_level-line2d_113">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="324.13477" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_114">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="324.13477" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_34">
+     <g id="top_level-line2d_115">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="330.345134" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_116">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="330.345134" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_35">
+     <g id="top_level-line2d_117">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="335.595922" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_118">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="335.595922" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_36">
+     <g id="top_level-line2d_119">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="340.144362" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_120">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="340.144362" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_37">
+     <g id="top_level-line2d_121">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="344.15637" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_122">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="344.15637" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_38">
+     <g id="top_level-line2d_123">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="371.355697" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_124">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="371.355697" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_39">
+     <g id="top_level-line2d_125">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="385.166933" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_126">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="385.166933" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_40">
+     <g id="top_level-line2d_127">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="394.96616" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_128">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="394.96616" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_41">
+     <g id="top_level-line2d_129">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="402.567032" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_130">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="402.567032" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_42">
+     <g id="top_level-line2d_131">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="408.777396" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_132">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="408.777396" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_43">
+     <g id="top_level-line2d_133">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="414.028184" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_134">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="414.028184" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-xtick_44">
+     <g id="top_level-line2d_135">
+      <g>
+       <use xlink:href="#top_level-ma5d1c5fb86" x="418.576624" y="232.85152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_136">
+      <g>
+       <use xlink:href="#top_level-m0da660d1cc" x="418.576624" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-text_22">
+     <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="335.17376" y="254.79952" transform="rotate(-0 335.17376 254.79952)">Layout area (µm²)</text>
+    </g>
+   </g>
+   <g id="top_level-matplotlib.axis_4">
+    <g id="top_level-ytick_20">
+     <g id="top_level-line2d_137">
+      <g>
+       <use xlink:href="#top_level-mc55da5e1fd" x="247.948" y="184.436336" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_138">
+      <g>
+       <use xlink:href="#top_level-md5657ad40b" x="422.39952" y="184.436336" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-text_23">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="244.448" y="187.660336" transform="rotate(-0 244.448 187.660336)">10</text>
+     </g>
+    </g>
+    <g id="top_level-ytick_21">
+     <g id="top_level-line2d_139">
+      <g>
+       <use xlink:href="#top_level-mc55da5e1fd" x="247.948" y="104.525906" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_140">
+      <g>
+       <use xlink:href="#top_level-md5657ad40b" x="422.39952" y="104.525906" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-text_24">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="244.448" y="107.749906" transform="rotate(-0 244.448 107.749906)">100</text>
+     </g>
+    </g>
+    <g id="top_level-ytick_22">
+     <g id="top_level-line2d_141">
+      <g>
+       <use xlink:href="#top_level-mc55da5e1fd" x="247.948" y="24.615475" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_142">
+      <g>
+       <use xlink:href="#top_level-md5657ad40b" x="422.39952" y="24.615475" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-text_25">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="244.448" y="27.839475" transform="rotate(-0 244.448 27.839475)">1000</text>
+     </g>
+    </g>
+    <g id="top_level-ytick_23">
+     <g id="top_level-line2d_143">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="247.948" y="226.219802" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_144">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="422.39952" y="226.219802" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_24">
+     <g id="top_level-line2d_145">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="247.948" y="216.235894" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_146">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="422.39952" y="216.235894" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_25">
+     <g id="top_level-line2d_147">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="247.948" y="208.491773" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_148">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="422.39952" y="208.491773" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_26">
+     <g id="top_level-line2d_149">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="247.948" y="202.164365" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_150">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="422.39952" y="202.164365" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_27">
+     <g id="top_level-line2d_151">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="247.948" y="196.814619" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_152">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="422.39952" y="196.814619" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_28">
+     <g id="top_level-line2d_153">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="247.948" y="192.180457" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_154">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="422.39952" y="192.180457" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_29">
+     <g id="top_level-line2d_155">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="247.948" y="188.092837" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_156">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="422.39952" y="188.092837" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_30">
+     <g id="top_level-line2d_157">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="247.948" y="160.3809" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_158">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="422.39952" y="160.3809" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_31">
+     <g id="top_level-line2d_159">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="247.948" y="146.309371" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_160">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="422.39952" y="146.309371" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_32">
+     <g id="top_level-line2d_161">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="247.948" y="136.325463" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_162">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="422.39952" y="136.325463" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_33">
+     <g id="top_level-line2d_163">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="247.948" y="128.581342" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_164">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="422.39952" y="128.581342" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_34">
+     <g id="top_level-line2d_165">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="247.948" y="122.253935" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_166">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="422.39952" y="122.253935" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_35">
+     <g id="top_level-line2d_167">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="247.948" y="116.904188" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_168">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="422.39952" y="116.904188" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_36">
+     <g id="top_level-line2d_169">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="247.948" y="112.270027" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_170">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="422.39952" y="112.270027" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_37">
+     <g id="top_level-line2d_171">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="247.948" y="108.182406" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_172">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="422.39952" y="108.182406" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_38">
+     <g id="top_level-line2d_173">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="247.948" y="80.470469" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_174">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="422.39952" y="80.470469" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_39">
+     <g id="top_level-line2d_175">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="247.948" y="66.398941" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_176">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="422.39952" y="66.398941" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_40">
+     <g id="top_level-line2d_177">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="247.948" y="56.415033" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_178">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="422.39952" y="56.415033" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_41">
+     <g id="top_level-line2d_179">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="247.948" y="48.670912" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_180">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="422.39952" y="48.670912" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_42">
+     <g id="top_level-line2d_181">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="247.948" y="42.343504" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_182">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="422.39952" y="42.343504" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_43">
+     <g id="top_level-line2d_183">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="247.948" y="36.993757" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_184">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="422.39952" y="36.993757" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_44">
+     <g id="top_level-line2d_185">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="247.948" y="32.359596" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_186">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="422.39952" y="32.359596" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-ytick_45">
+     <g id="top_level-line2d_187">
+      <g>
+       <use xlink:href="#top_level-m8150f7abc5" x="247.948" y="28.271976" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="top_level-line2d_188">
+      <g>
+       <use xlink:href="#top_level-mcb456abd0a" x="422.39952" y="28.271976" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="top_level-text_26">
+     <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="222.448" y="124.44976" transform="rotate(-90 222.448 124.44976)">E·σ² (fJ·mV²)</text>
+    </g>
+   </g>
+   <g id="top_level-patch_10">
+    <path d="M 247.948 232.85152 
+L 247.948 16.048 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="top_level-patch_11">
+    <path d="M 422.39952 232.85152 
+L 422.39952 16.048 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="top_level-patch_12">
+    <path d="M 247.948 232.85152 
+L 422.39952 232.85152 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="top_level-patch_13">
+    <path d="M 247.948 16.048 
+L 422.39952 16.048 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="top_level-PathCollection_19">
+    <path d="M 255.877615 195.927238 
+L 258.377615 190.927238 
+L 253.377615 190.927238 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 255.877615 172.955707 
+L 258.377615 167.955707 
+L 253.377615 167.955707 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 289.315491 213.520398 
+L 291.815491 208.520398 
+L 286.815491 208.520398 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_20">
+    <path d="M 255.877615 163.581675 
+L 259.413148 160.046141 
+L 255.877615 156.510607 
+L 252.342081 160.046141 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 255.877615 201.004581 
+L 259.413148 197.469047 
+L 255.877615 193.933513 
+L 252.342081 197.469047 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 289.315491 201.406909 
+L 292.851025 197.871375 
+L 289.315491 194.335842 
+L 285.779958 197.871375 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_21">
+    <path d="M 303.773212 117.983201 
+L 308.773212 117.983201 
+L 308.773212 112.983201 
+L 303.773212 112.983201 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 286.815491 147.496647 
+L 291.815491 147.496647 
+L 291.815491 142.496647 
+L 286.815491 142.496647 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 278.694674 87.324568 
+L 283.694674 87.324568 
+L 283.694674 82.324568 
+L 278.694674 82.324568 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 253.377615 163.164946 
+L 258.377615 163.164946 
+L 258.377615 158.164946 
+L 253.377615 158.164946 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 278.694674 104.971239 
+L 283.694674 104.971239 
+L 283.694674 99.971239 
+L 278.694674 99.971239 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 253.377615 151.905863 
+L 258.377615 151.905863 
+L 258.377615 146.905863 
+L 253.377615 146.905863 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_22">
+    <defs>
+     <path id="top_level-C6_0_a7b79bd0e6" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#top_level-C6_0_a7b79bd0e6" x="258.897805" y="156.552446" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C6_0_a7b79bd0e6" x="341.135006" y="178.614457" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C6_0_a7b79bd0e6" x="258.897805" y="171.312479" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C6_0_a7b79bd0e6" x="374.042535" y="173.323308" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C6_0_a7b79bd0e6" x="289.315491" y="200.250091" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C6_0_a7b79bd0e6" x="296.250621" y="174.268415" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C6_0_a7b79bd0e6" x="258.897805" y="197.815585" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C6_0_a7b79bd0e6" x="318.739578" y="177.659702" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_23">
+    <defs>
+     <path id="top_level-C7_0_f1529effe0" d="M -1.25 2.5 
+L 0 1.25 
+L 1.25 2.5 
+L 2.5 1.25 
+L 1.25 -0 
+L 2.5 -1.25 
+L 1.25 -2.5 
+L 0 -1.25 
+L -1.25 -2.5 
+L -2.5 -1.25 
+L -1.25 0 
+L -2.5 1.25 
+z
+"/>
+    </defs>
+    <use xlink:href="#top_level-C7_0_f1529effe0" x="287.90146" y="151.19777" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C7_0_f1529effe0" x="299.171248" y="93.474078" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C7_0_f1529effe0" x="275.855526" y="116.248953" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C7_0_f1529effe0" x="322.817419" y="154.861478" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C7_0_f1529effe0" x="292.464462" y="79.964696" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C7_0_f1529effe0" x="334.087207" y="107.90478" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_24">
+    <path d="M 255.877615 153.577808 
+L 253.377615 158.577808 
+L 258.377615 158.577808 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 306.273212 215.432115 
+L 303.773212 220.432115 
+L 308.773212 220.432115 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 281.194674 184.37199 
+L 278.694674 189.37199 
+L 283.694674 189.37199 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 255.877615 188.019808 
+L 253.377615 193.019808 
+L 258.377615 193.019808 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 289.315491 200.298001 
+L 286.815491 205.298001 
+L 291.815491 205.298001 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 281.194674 201.950888 
+L 278.694674 206.950888 
+L 283.694674 206.950888 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_25">
+    <path d="M 340.482724 212.676265 
+L 337.982724 217.676265 
+L 342.982724 217.676265 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 348.684105 214.174708 
+L 346.184105 219.174708 
+L 351.184105 219.174708 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 372.02626 207.382171 
+L 369.52626 212.382171 
+L 374.52626 212.382171 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 310.126054 209.961237 
+L 307.626054 214.961237 
+L 312.626054 214.961237 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 378.779177 208.047927 
+L 376.279177 213.047927 
+L 381.279177 213.047927 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 355.488554 216.547229 
+L 352.988554 221.547229 
+L 357.988554 221.547229 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 299.616103 209.719788 
+L 297.116103 214.719788 
+L 302.116103 214.719788 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 386.795258 204.974394 
+L 384.295258 209.974394 
+L 389.295258 209.974394 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 363.595004 212.358121 
+L 361.095004 217.358121 
+L 366.095004 217.358121 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 318.146348 208.699886 
+L 315.646348 213.699886 
+L 320.646348 213.699886 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 332.897304 214.257206 
+L 330.397304 219.257206 
+L 335.397304 219.257206 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 282.622397 137.468137 
+L 280.122397 142.468137 
+L 285.122397 142.468137 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 299.616103 209.053859 
+L 297.116103 214.053859 
+L 302.116103 214.053859 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 299.616103 211.945392 
+L 297.116103 216.945392 
+L 302.116103 216.945392 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 299.616103 199.32548 
+L 297.116103 204.32548 
+L 302.116103 204.32548 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 326.079078 212.638282 
+L 323.579078 217.638282 
+L 328.579078 217.638282 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 307.786734 208.979858 
+L 305.286734 213.979858 
+L 310.286734 213.979858 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 298.036879 153.70437 
+L 295.536879 158.70437 
+L 300.536879 158.70437 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 328.642521 172.708854 
+L 326.142521 177.708854 
+L 331.142521 177.708854 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 315.030585 207.543929 
+L 312.530585 212.543929 
+L 317.530585 212.543929 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_26">
+    <path d="M 298.036879 182.926346 
+L 300.536879 177.926346 
+L 295.536879 177.926346 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 282.622397 162.420467 
+L 285.122397 157.420467 
+L 280.122397 157.420467 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 328.642521 196.022844 
+L 331.142521 191.022844 
+L 326.142521 191.022844 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_27">
+    <path d="M 282.622397 138.790577 
+L 286.15793 135.255043 
+L 282.622397 131.719509 
+L 279.086863 135.255043 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 298.036879 153.051529 
+L 301.572413 149.515995 
+L 298.036879 145.980461 
+L 294.501345 149.515995 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 328.642521 184.937377 
+L 332.178055 181.401844 
+L 328.642521 177.86631 
+L 325.106987 181.401844 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_28">
+    <defs>
+     <path id="top_level-C8_0_a7b79bd0e6" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#top_level-C8_0_a7b79bd0e6" x="284.614935" y="164.865807" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C8_0_a7b79bd0e6" x="284.614935" y="147.348666" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C8_0_a7b79bd0e6" x="306.640801" y="179.815807" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C8_0_a7b79bd0e6" x="326.729919" y="173.599442" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C8_0_a7b79bd0e6" x="380.42019" y="184.029094" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C8_0_a7b79bd0e6" x="287.400904" y="178.732526" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C8_0_a7b79bd0e6" x="358.741197" y="180.15364" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C8_0_a7b79bd0e6" x="298.036879" y="172.500229" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C8_0_a7b79bd0e6" x="325.876173" y="184.079272" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_29">
+    <path d="M 326.142521 158.162843 
+L 331.142521 158.162843 
+L 331.142521 153.162843 
+L 326.142521 153.162843 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 297.116103 135.521126 
+L 302.116103 135.521126 
+L 302.116103 130.521126 
+L 297.116103 130.521126 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 295.536879 146.469735 
+L 300.536879 146.469735 
+L 300.536879 141.469735 
+L 295.536879 141.469735 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 312.530585 146.225813 
+L 317.530585 146.225813 
+L 317.530585 141.225813 
+L 312.530585 141.225813 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 280.122397 123.749849 
+L 285.122397 123.749849 
+L 285.122397 118.749849 
+L 280.122397 118.749849 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_30">
+    <defs>
+     <path id="top_level-C9_0_f1529effe0" d="M -1.25 2.5 
+L 0 1.25 
+L 1.25 2.5 
+L 2.5 1.25 
+L 1.25 -0 
+L 2.5 -1.25 
+L 1.25 -2.5 
+L 0 -1.25 
+L -1.25 -2.5 
+L -2.5 -1.25 
+L -1.25 0 
+L -2.5 1.25 
+z
+"/>
+    </defs>
+    <use xlink:href="#top_level-C9_0_f1529effe0" x="333.661073" y="106.332312" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C9_0_f1529effe0" x="302.562841" y="70.991011" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C9_0_f1529effe0" x="313.84833" y="108.779141" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_31">
+    <path d="M 320.28238 154.948055 
+L 322.78238 149.948055 
+L 317.78238 149.948055 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 301.538566 131.819555 
+L 304.038566 126.819555 
+L 299.038566 126.819555 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 356.360365 190.429525 
+L 358.860365 185.429525 
+L 353.860365 185.429525 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_32">
+    <path d="M 301.538566 125.444445 
+L 305.0741 121.908911 
+L 301.538566 118.373378 
+L 298.003033 121.908911 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 320.28238 152.970492 
+L 323.817914 149.434958 
+L 320.28238 145.899424 
+L 316.746846 149.434958 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 356.360365 187.774659 
+L 359.895898 184.239125 
+L 356.360365 180.703591 
+L 352.824831 184.239125 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_33">
+    <path d="M 353.860365 161.784124 
+L 358.860365 161.784124 
+L 358.860365 156.784124 
+L 353.860365 156.784124 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 317.78238 134.424854 
+L 322.78238 134.424854 
+L 322.78238 129.424854 
+L 317.78238 129.424854 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 299.038566 113.238981 
+L 304.038566 113.238981 
+L 304.038566 108.238981 
+L 299.038566 108.238981 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_34">
+    <defs>
+     <path id="top_level-Ca_0_a7b79bd0e6" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#top_level-Ca_0_a7b79bd0e6" x="360.742115" y="173.801506" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ca_0_a7b79bd0e6" x="304.61978" y="141.092937" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ca_0_a7b79bd0e6" x="312.477452" y="157.377673" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ca_0_a7b79bd0e6" x="315.282551" y="164.464362" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ca_0_a7b79bd0e6" x="322.093448" y="172.845205" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ca_0_a7b79bd0e6" x="356.360365" y="164.961996" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ca_0_a7b79bd0e6" x="309.420452" y="163.330596" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ca_0_a7b79bd0e6" x="374.541533" y="154.32587" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ca_0_a7b79bd0e6" x="342.649757" y="174.036907" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ca_0_a7b79bd0e6" x="354.708516" y="152.802456" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ca_0_a7b79bd0e6" x="382.885926" y="173.170387" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ca_0_a7b79bd0e6" x="320.28238" y="155.225762" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ca_0_a7b79bd0e6" x="402.108804" y="155.313542" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ca_0_a7b79bd0e6" x="306.061802" y="167.53296" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ca_0_a7b79bd0e6" x="333.269953" y="156.29064" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_35">
+    <defs>
+     <path id="top_level-Cb_0_f1529effe0" d="M -1.25 2.5 
+L 0 1.25 
+L 1.25 2.5 
+L 2.5 1.25 
+L 1.25 -0 
+L 2.5 -1.25 
+L 1.25 -2.5 
+L 0 -1.25 
+L -1.25 -2.5 
+L -2.5 -1.25 
+L -1.25 0 
+L -2.5 1.25 
+z
+"/>
+    </defs>
+    <use xlink:href="#top_level-Cb_0_f1529effe0" x="354.647156" y="112.07403" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Cb_0_f1529effe0" x="323.401257" y="53.95586" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_36">
+    <path d="M 318.179275 216.626763 
+L 315.679275 221.626763 
+L 320.679275 221.626763 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 365.450553 220.496815 
+L 362.950553 225.496815 
+L 367.950553 225.496815 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 370.665383 215.694247 
+L 368.165383 220.694247 
+L 373.165383 220.694247 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 348.284447 213.914405 
+L 345.784447 218.914405 
+L 350.784447 218.914405 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 301.538566 113.910347 
+L 299.038566 118.910347 
+L 304.038566 118.910347 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 318.179275 213.489296 
+L 315.679275 218.489296 
+L 320.679275 218.489296 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 318.179275 185.511865 
+L 315.679275 190.511865 
+L 320.679275 190.511865 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 348.284447 213.283713 
+L 345.784447 218.283713 
+L 350.784447 218.283713 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 320.28238 140.581913 
+L 317.78238 145.581913 
+L 322.78238 145.581913 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 356.360365 160.270361 
+L 353.860365 165.270361 
+L 358.860365 165.270361 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 331.380416 213.499835 
+L 328.880416 218.499835 
+L 333.880416 218.499835 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 327.928076 218.3787 
+L 325.428076 223.3787 
+L 330.428076 223.3787 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_37">
+    <path d="M 345.756818 141.249711 
+L 348.256818 136.249711 
+L 343.256818 136.249711 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 329.666984 134.743851 
+L 332.166984 129.743851 
+L 327.166984 129.743851 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 381.815828 160.320048 
+L 384.315828 155.320048 
+L 379.315828 155.320048 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_38">
+    <defs>
+     <path id="top_level-Cc_0_a7b79bd0e6" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#top_level-Cc_0_a7b79bd0e6" x="400.897707" y="155.566384" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Cc_0_a7b79bd0e6" x="402.601197" y="158.870586" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Cc_0_a7b79bd0e6" x="329.666984" y="155.133557" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Cc_0_a7b79bd0e6" x="414.469905" y="148.451682" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Cc_0_a7b79bd0e6" x="359.966453" y="158.385578" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Cc_0_a7b79bd0e6" x="346.54901" y="149.958365" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Cc_0_a7b79bd0e6" x="391.440821" y="145.242621" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Cc_0_a7b79bd0e6" x="329.666984" y="110.961578" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Cc_0_a7b79bd0e6" x="338.653221" y="161.004801" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Cc_0_a7b79bd0e6" x="379.515362" y="160.841331" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Cc_0_a7b79bd0e6" x="333.320057" y="153.115655" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Cc_0_a7b79bd0e6" x="354.847435" y="156.660277" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Cc_0_a7b79bd0e6" x="380.105207" y="142.938869" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Cc_0_a7b79bd0e6" x="368.760808" y="145.739798" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Cc_0_a7b79bd0e6" x="357.785695" y="153.355235" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Cc_0_a7b79bd0e6" x="399.603007" y="156.828765" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Cc_0_a7b79bd0e6" x="330.92871" y="151.13347" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Cc_0_a7b79bd0e6" x="377.994453" y="153.3608" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Cc_0_a7b79bd0e6" x="336.619023" y="151.493733" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Cc_0_a7b79bd0e6" x="345.756818" y="134.174541" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Cc_0_a7b79bd0e6" x="329.666984" y="157.420212" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Cc_0_a7b79bd0e6" x="329.666984" y="153.149904" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Cc_0_a7b79bd0e6" x="376.726858" y="154.845804" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_39">
+    <path d="M 329.666984 126.831388 
+L 333.202518 123.295854 
+L 329.666984 119.76032 
+L 326.131451 123.295854 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 345.756818 127.868567 
+L 349.292352 124.333033 
+L 345.756818 120.797499 
+L 342.221284 124.333033 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 359.887213 154.545151 
+L 363.422747 151.009617 
+L 359.887213 147.474083 
+L 356.35168 151.009617 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_40">
+    <path d="M 379.315828 127.933032 
+L 384.315828 127.933032 
+L 384.315828 122.933032 
+L 379.315828 122.933032 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 343.256818 102.490508 
+L 348.256818 102.490508 
+L 348.256818 97.490508 
+L 343.256818 97.490508 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 327.166984 81.947745 
+L 332.166984 81.947745 
+L 332.166984 76.947745 
+L 327.166984 76.947745 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_41">
+    <defs>
+     <path id="top_level-Cd_0_f1529effe0" d="M -1.25 2.5 
+L 0 1.25 
+L 1.25 2.5 
+L 2.5 1.25 
+L 1.25 -0 
+L 2.5 -1.25 
+L 1.25 -2.5 
+L 0 -1.25 
+L -1.25 -2.5 
+L -2.5 -1.25 
+L -1.25 0 
+L -2.5 1.25 
+z
+"/>
+    </defs>
+    <use xlink:href="#top_level-Cd_0_f1529effe0" x="381.088915" y="86.910653" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Cd_0_f1529effe0" x="351.595391" y="32.862604" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_42">
+    <path d="M 329.666984 102.700485 
+L 327.166984 107.700485 
+L 332.166984 107.700485 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 345.756818 124.86999 
+L 343.256818 129.86999 
+L 348.256818 129.86999 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 381.815828 140.087595 
+L 379.315828 145.087595 
+L 384.315828 145.087595 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_43">
+    <path d="M 349.681626 125.82837 
+L 352.181626 120.82837 
+L 347.181626 120.82837 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 347.176779 90.784027 
+L 349.676779 85.784027 
+L 344.676779 85.784027 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 386.115359 159.351503 
+L 388.615359 154.351503 
+L 383.615359 154.351503 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_44">
+    <defs>
+     <path id="top_level-Ce_0_a7b79bd0e6" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#top_level-Ce_0_a7b79bd0e6" x="388.898843" y="153.901362" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ce_0_a7b79bd0e6" x="349.681626" y="153.290882" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ce_0_a7b79bd0e6" x="349.681626" y="160.733616" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ce_0_a7b79bd0e6" x="349.681626" y="161.167504" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ce_0_a7b79bd0e6" x="336.104603" y="117.056425" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ce_0_a7b79bd0e6" x="349.681626" y="145.92936" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ce_0_a7b79bd0e6" x="349.681626" y="141.832818" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ce_0_a7b79bd0e6" x="364.985269" y="151.388114" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ce_0_a7b79bd0e6" x="386.115359" y="146.826303" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ce_0_a7b79bd0e6" x="401.517267" y="160.042686" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ce_0_a7b79bd0e6" x="357.231824" y="162.980307" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ce_0_a7b79bd0e6" x="349.681626" y="145.816825" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ce_0_a7b79bd0e6" x="368.63497" y="144.884727" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ce_0_a7b79bd0e6" x="394.840253" y="155.799414" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ce_0_a7b79bd0e6" x="349.681626" y="143.475344" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ce_0_a7b79bd0e6" x="341.535976" y="143.090234" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Ce_0_a7b79bd0e6" x="349.681626" y="156.249963" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_45">
+    <path d="M 347.176779 67.196068 
+L 350.712313 63.660534 
+L 347.176779 60.125 
+L 343.641245 63.660534 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 349.681626 102.676864 
+L 353.21716 99.14133 
+L 349.681626 95.605797 
+L 346.146092 99.14133 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 386.115359 143.559355 
+L 389.650893 140.023821 
+L 386.115359 136.488288 
+L 382.579825 140.023821 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_46">
+    <path d="M 383.615359 144.55345 
+L 388.615359 144.55345 
+L 388.615359 139.55345 
+L 383.615359 139.55345 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 347.181626 112.05802 
+L 352.181626 112.05802 
+L 352.181626 107.05802 
+L 347.181626 107.05802 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 344.676779 66.978188 
+L 349.676779 66.978188 
+L 349.676779 61.978188 
+L 344.676779 61.978188 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_47">
+    <defs>
+     <path id="top_level-Cf_0_f1529effe0" d="M -1.25 2.5 
+L 0 1.25 
+L 1.25 2.5 
+L 2.5 1.25 
+L 1.25 -0 
+L 2.5 -1.25 
+L 1.25 -2.5 
+L 0 -1.25 
+L -1.25 -2.5 
+L -2.5 -1.25 
+L -1.25 0 
+L -2.5 1.25 
+z
+"/>
+    </defs>
+    <use xlink:href="#top_level-Cf_0_f1529effe0" x="383.39356" y="108.987407" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-Cf_0_f1529effe0" x="366.582796" y="32.726056" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_48">
+    <path d="M 347.176779 60.129635 
+L 344.676779 65.129635 
+L 349.676779 65.129635 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 368.915996 189.37206 
+L 366.415996 194.37206 
+L 371.415996 194.37206 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 364.077948 201.858989 
+L 361.577948 206.858989 
+L 366.577948 206.858989 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 349.681626 87.790572 
+L 347.181626 92.790572 
+L 352.181626 92.790572 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 386.115359 121.232043 
+L 383.615359 126.232043 
+L 388.615359 126.232043 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_49">
+    <defs>
+     <path id="top_level-C10_0_a7b79bd0e6" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#top_level-C10_0_a7b79bd0e6" x="340.292807" y="140.317641" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C10_0_a7b79bd0e6" x="331.161298" y="142.061443" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C10_0_a7b79bd0e6" x="340.292807" y="139.172916" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C10_0_a7b79bd0e6" x="399.994999" y="142.005497" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C10_0_a7b79bd0e6" x="361.676295" y="140.45522" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C10_0_a7b79bd0e6" x="331.161298" y="104.872687" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C10_0_a7b79bd0e6" x="355.191809" y="140.75496" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C10_0_a7b79bd0e6" x="332.625462" y="132.058287" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C10_0_a7b79bd0e6" x="331.047005" y="135.529164" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C10_0_a7b79bd0e6" x="331.047005" y="147.733428" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C10_0_a7b79bd0e6" x="370.175391" y="145.804632" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C10_0_a7b79bd0e6" x="386.188558" y="135.522603" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C10_0_a7b79bd0e6" x="356.281286" y="142.106629" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C10_0_a7b79bd0e6" x="340.292807" y="141.984958" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C10_0_a7b79bd0e6" x="355.175189" y="68.177736" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C10_0_a7b79bd0e6" x="368.866982" y="134.052731" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C10_0_a7b79bd0e6" x="355.704288" y="144.879" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C10_0_a7b79bd0e6" x="346.547415" y="121.48786" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C10_0_a7b79bd0e6" x="332.625462" y="142.316345" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C10_0_a7b79bd0e6" x="402.10937" y="145.0357" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C10_0_a7b79bd0e6" x="351.011952" y="136.945848" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C10_0_a7b79bd0e6" x="332.625462" y="138.711945" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C10_0_a7b79bd0e6" x="331.047005" y="141.65496" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_50">
+    <path d="M 346.547415 123.241899 
+L 349.047415 118.241899 
+L 344.047415 118.241899 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 331.161298 98.607059 
+L 333.661298 93.607059 
+L 328.661298 93.607059 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 355.175189 153.521786 
+L 357.675189 148.521786 
+L 352.675189 148.521786 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_51">
+    <path d="M 331.161298 82.966545 
+L 334.696832 79.431011 
+L 331.161298 75.895477 
+L 327.625764 79.431011 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 346.547415 120.807821 
+L 350.082949 117.272287 
+L 346.547415 113.736754 
+L 343.011881 117.272287 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 355.191809 135.514801 
+L 358.727343 131.979267 
+L 355.191809 128.443733 
+L 351.656275 131.979267 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_52">
+    <path d="M 353.781286 137.101082 
+L 358.781286 137.101082 
+L 358.781286 132.101082 
+L 353.781286 132.101082 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 344.047415 110.640223 
+L 349.047415 110.640223 
+L 349.047415 105.640223 
+L 344.047415 105.640223 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 328.661298 76.046386 
+L 333.661298 76.046386 
+L 333.661298 71.046386 
+L 328.661298 71.046386 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_53">
+    <defs>
+     <path id="top_level-C11_0_f1529effe0" d="M -1.25 2.5 
+L 0 1.25 
+L 1.25 2.5 
+L 2.5 1.25 
+L 1.25 -0 
+L 2.5 -1.25 
+L 1.25 -2.5 
+L 0 -1.25 
+L -1.25 -2.5 
+L -2.5 -1.25 
+L -1.25 0 
+L -2.5 1.25 
+z
+"/>
+    </defs>
+    <use xlink:href="#top_level-C11_0_f1529effe0" x="351.697269" y="75.343412" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#top_level-C11_0_f1529effe0" x="352.448119" y="25.902705" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-PathCollection_54">
+    <path d="M 331.161298 60.884088 
+L 328.661298 65.884088 
+L 333.661298 65.884088 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 348.231903 148.529465 
+L 345.731903 153.529465 
+L 350.731903 153.529465 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 385.961717 118.214849 
+L 383.461717 123.214849 
+L 388.461717 123.214849 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 363.618019 166.413701 
+L 361.118019 171.413701 
+L 366.118019 171.413701 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="top_level-text_27">
+    <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="335.17376" y="10.048" transform="rotate(-0 335.17376 10.048)">Comparator</text>
+   </g>
+  </g>
+ </g>
+</svg>

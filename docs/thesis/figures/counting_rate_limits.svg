@@ -1,0 +1,2541 @@
+<svg class="drawn" role="img" aria-label="counting_rate_limits" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 425.99952 245.99952" xmlns="http://www.w3.org/2000/svg" version="1.1"><g id="counting_rate_limits-figure_1">
+  <g id="counting_rate_limits-patch_1">
+   <path d="M 0 245.99952 
+L 425.99952 245.99952 
+L 425.99952 0 
+L 0 0 
+L 0 245.99952 
+z
+" style="fill: none"/>
+  </g>
+  <g id="counting_rate_limits-axes_1">
+   <g id="counting_rate_limits-patch_2">
+    <path d="M 38.88425 218.45152 
+L 226.638269 218.45152 
+L 226.638269 16.048 
+L 38.88425 16.048 
+L 38.88425 218.45152 
+z
+" style="fill: none"/>
+   </g>
+   <g id="counting_rate_limits-matplotlib.axis_1">
+    <g id="counting_rate_limits-xtick_1">
+     <g id="counting_rate_limits-line2d_1">
+      <defs>
+       <path id="counting_rate_limits-m44f128f165" d="M 0 0 
+L 0 -3 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#counting_rate_limits-m44f128f165" x="74.368861" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_2">
+      <defs>
+       <path id="counting_rate_limits-m8bf164dade" d="M 0 0 
+L 0 3 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#counting_rate_limits-m8bf164dade" x="74.368861" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-text_1">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="74.368861" y="228.39952" transform="rotate(-0 74.368861 228.39952)">20</text>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_2">
+     <g id="counting_rate_limits-line2d_3">
+      <g>
+       <use xlink:href="#counting_rate_limits-m44f128f165" x="110.302645" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_4">
+      <g>
+       <use xlink:href="#counting_rate_limits-m8bf164dade" x="110.302645" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-text_2">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="110.302645" y="228.39952" transform="rotate(-0 110.302645 228.39952)">40</text>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_3">
+     <g id="counting_rate_limits-line2d_5">
+      <g>
+       <use xlink:href="#counting_rate_limits-m44f128f165" x="146.236428" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_6">
+      <g>
+       <use xlink:href="#counting_rate_limits-m8bf164dade" x="146.236428" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-text_3">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="146.236428" y="228.39952" transform="rotate(-0 146.236428 228.39952)">60</text>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_4">
+     <g id="counting_rate_limits-line2d_7">
+      <g>
+       <use xlink:href="#counting_rate_limits-m44f128f165" x="182.170212" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_8">
+      <g>
+       <use xlink:href="#counting_rate_limits-m8bf164dade" x="182.170212" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-text_4">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="182.170212" y="228.39952" transform="rotate(-0 182.170212 228.39952)">80</text>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_5">
+     <g id="counting_rate_limits-line2d_9">
+      <g>
+       <use xlink:href="#counting_rate_limits-m44f128f165" x="218.103995" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_10">
+      <g>
+       <use xlink:href="#counting_rate_limits-m8bf164dade" x="218.103995" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-text_5">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="218.103995" y="228.39952" transform="rotate(-0 218.103995 228.39952)">100</text>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_6">
+     <g id="counting_rate_limits-line2d_11">
+      <defs>
+       <path id="counting_rate_limits-mde2de4f968" d="M 0 0 
+L 0 -1.5 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="47.418524" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_12">
+      <defs>
+       <path id="counting_rate_limits-md475f053c6" d="M 0 0 
+L 0 1.5 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="47.418524" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_7">
+     <g id="counting_rate_limits-line2d_13">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="56.401969" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_14">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="56.401969" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_8">
+     <g id="counting_rate_limits-line2d_15">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="65.385415" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_16">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="65.385415" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_9">
+     <g id="counting_rate_limits-line2d_17">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="83.352307" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_18">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="83.352307" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_10">
+     <g id="counting_rate_limits-line2d_19">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="92.335753" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_20">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="92.335753" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_11">
+     <g id="counting_rate_limits-line2d_21">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="101.319199" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_22">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="101.319199" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_12">
+     <g id="counting_rate_limits-line2d_23">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="119.286091" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_24">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="119.286091" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_13">
+     <g id="counting_rate_limits-line2d_25">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="128.269537" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_26">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="128.269537" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_14">
+     <g id="counting_rate_limits-line2d_27">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="137.252982" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_28">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="137.252982" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_15">
+     <g id="counting_rate_limits-line2d_29">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="155.219874" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_30">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="155.219874" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_16">
+     <g id="counting_rate_limits-line2d_31">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="164.20332" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_32">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="164.20332" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_17">
+     <g id="counting_rate_limits-line2d_33">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="173.186766" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_34">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="173.186766" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_18">
+     <g id="counting_rate_limits-line2d_35">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="191.153658" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_36">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="191.153658" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_19">
+     <g id="counting_rate_limits-line2d_37">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="200.137104" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_38">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="200.137104" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_20">
+     <g id="counting_rate_limits-line2d_39">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="209.12055" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_40">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="209.12055" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-text_6">
+     <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="132.761259" y="240.39952" transform="rotate(-0 132.761259 240.39952)">Frame time (µs)</text>
+    </g>
+   </g>
+   <g id="counting_rate_limits-matplotlib.axis_2">
+    <g id="counting_rate_limits-ytick_1">
+     <g id="counting_rate_limits-line2d_41">
+      <defs>
+       <path id="counting_rate_limits-mbaa09a0ad2" d="M 0 0 
+L 3 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#counting_rate_limits-mbaa09a0ad2" x="38.88425" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_42">
+      <defs>
+       <path id="counting_rate_limits-m6fc037f3a1" d="M 0 0 
+L -3 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#counting_rate_limits-m6fc037f3a1" x="226.638269" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-text_7">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="35.38425" y="221.67552" transform="rotate(-0 35.38425 221.67552)">10k</text>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_2">
+     <g id="counting_rate_limits-line2d_43">
+      <g>
+       <use xlink:href="#counting_rate_limits-mbaa09a0ad2" x="38.88425" y="177.970816" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_44">
+      <g>
+       <use xlink:href="#counting_rate_limits-m6fc037f3a1" x="226.638269" y="177.970816" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-text_8">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="35.38425" y="181.194816" transform="rotate(-0 35.38425 181.194816)">100k</text>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_3">
+     <g id="counting_rate_limits-line2d_45">
+      <g>
+       <use xlink:href="#counting_rate_limits-mbaa09a0ad2" x="38.88425" y="137.490112" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_46">
+      <g>
+       <use xlink:href="#counting_rate_limits-m6fc037f3a1" x="226.638269" y="137.490112" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-text_9">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="35.38425" y="140.714112" transform="rotate(-0 35.38425 140.714112)">1M</text>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_4">
+     <g id="counting_rate_limits-line2d_47">
+      <g>
+       <use xlink:href="#counting_rate_limits-mbaa09a0ad2" x="38.88425" y="97.009408" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_48">
+      <g>
+       <use xlink:href="#counting_rate_limits-m6fc037f3a1" x="226.638269" y="97.009408" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-text_10">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="35.38425" y="100.233408" transform="rotate(-0 35.38425 100.233408)">10M</text>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_5">
+     <g id="counting_rate_limits-line2d_49">
+      <g>
+       <use xlink:href="#counting_rate_limits-mbaa09a0ad2" x="38.88425" y="56.528704" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_50">
+      <g>
+       <use xlink:href="#counting_rate_limits-m6fc037f3a1" x="226.638269" y="56.528704" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-text_11">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="35.38425" y="59.752704" transform="rotate(-0 35.38425 59.752704)">100M</text>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_6">
+     <g id="counting_rate_limits-line2d_51">
+      <g>
+       <use xlink:href="#counting_rate_limits-mbaa09a0ad2" x="38.88425" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_52">
+      <g>
+       <use xlink:href="#counting_rate_limits-m6fc037f3a1" x="226.638269" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-text_12">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="35.38425" y="19.272" transform="rotate(-0 35.38425 19.272)">1G</text>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_7">
+     <g id="counting_rate_limits-line2d_53">
+      <defs>
+       <path id="counting_rate_limits-m5a4d4953f2" d="M 0 0 
+L 1.5 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="206.265614" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_54">
+      <defs>
+       <path id="counting_rate_limits-mae9e99f4b4" d="M 0 0 
+L -1.5 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="206.265614" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_8">
+     <g id="counting_rate_limits-line2d_55">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="199.137316" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_56">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="199.137316" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_9">
+     <g id="counting_rate_limits-line2d_57">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="194.079708" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_58">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="194.079708" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_10">
+     <g id="counting_rate_limits-line2d_59">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="190.156722" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_60">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="190.156722" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_11">
+     <g id="counting_rate_limits-line2d_61">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="186.95141" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_62">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="186.95141" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_12">
+     <g id="counting_rate_limits-line2d_63">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="184.241356" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_64">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="184.241356" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_13">
+     <g id="counting_rate_limits-line2d_65">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="181.893802" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_66">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="181.893802" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_14">
+     <g id="counting_rate_limits-line2d_67">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="179.823111" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_68">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="179.823111" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_15">
+     <g id="counting_rate_limits-line2d_69">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="165.78491" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_70">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="165.78491" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_16">
+     <g id="counting_rate_limits-line2d_71">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="158.656612" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_72">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="158.656612" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_17">
+     <g id="counting_rate_limits-line2d_73">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="153.599004" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_74">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="153.599004" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_18">
+     <g id="counting_rate_limits-line2d_75">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="149.676018" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_76">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="149.676018" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_19">
+     <g id="counting_rate_limits-line2d_77">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="146.470706" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_78">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="146.470706" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_20">
+     <g id="counting_rate_limits-line2d_79">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="143.760652" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_80">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="143.760652" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_21">
+     <g id="counting_rate_limits-line2d_81">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="141.413098" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_82">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="141.413098" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_22">
+     <g id="counting_rate_limits-line2d_83">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="139.342407" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_84">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="139.342407" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_23">
+     <g id="counting_rate_limits-line2d_85">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="125.304206" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_86">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="125.304206" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_24">
+     <g id="counting_rate_limits-line2d_87">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="118.175908" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_88">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="118.175908" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_25">
+     <g id="counting_rate_limits-line2d_89">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="113.1183" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_90">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="113.1183" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_26">
+     <g id="counting_rate_limits-line2d_91">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="109.195314" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_92">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="109.195314" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_27">
+     <g id="counting_rate_limits-line2d_93">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="105.990002" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_94">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="105.990002" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_28">
+     <g id="counting_rate_limits-line2d_95">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="103.279948" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_96">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="103.279948" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_29">
+     <g id="counting_rate_limits-line2d_97">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="100.932394" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_98">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="100.932394" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_30">
+     <g id="counting_rate_limits-line2d_99">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="98.861703" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_100">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="98.861703" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_31">
+     <g id="counting_rate_limits-line2d_101">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="84.823502" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_102">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="84.823502" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_32">
+     <g id="counting_rate_limits-line2d_103">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="77.695204" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_104">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="77.695204" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_33">
+     <g id="counting_rate_limits-line2d_105">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="72.637596" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_106">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="72.637596" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_34">
+     <g id="counting_rate_limits-line2d_107">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="68.71461" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_108">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="68.71461" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_35">
+     <g id="counting_rate_limits-line2d_109">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="65.509298" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_110">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="65.509298" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_36">
+     <g id="counting_rate_limits-line2d_111">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="62.799244" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_112">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="62.799244" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_37">
+     <g id="counting_rate_limits-line2d_113">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="60.45169" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_114">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="60.45169" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_38">
+     <g id="counting_rate_limits-line2d_115">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="58.380999" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_116">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="58.380999" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_39">
+     <g id="counting_rate_limits-line2d_117">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="44.342798" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_118">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="44.342798" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_40">
+     <g id="counting_rate_limits-line2d_119">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="37.2145" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_120">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="37.2145" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_41">
+     <g id="counting_rate_limits-line2d_121">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="32.156892" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_122">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="32.156892" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_42">
+     <g id="counting_rate_limits-line2d_123">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="28.233906" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_124">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="28.233906" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_43">
+     <g id="counting_rate_limits-line2d_125">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="25.028594" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_126">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="25.028594" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_44">
+     <g id="counting_rate_limits-line2d_127">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="22.31854" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_128">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="22.31854" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_45">
+     <g id="counting_rate_limits-line2d_129">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="19.970986" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_130">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="19.970986" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_46">
+     <g id="counting_rate_limits-line2d_131">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="38.88425" y="17.900295" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_132">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="226.638269" y="17.900295" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-text_13">
+     <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="10.048" y="117.24976" transform="rotate(-90 10.048 117.24976)">Max hit rate per pixel (cps)</text>
+    </g>
+   </g>
+   <g id="counting_rate_limits-patch_3">
+    <path d="M 38.88425 218.45152 
+L 38.88425 16.048 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="counting_rate_limits-patch_4">
+    <path d="M 226.638269 218.45152 
+L 226.638269 16.048 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="counting_rate_limits-patch_5">
+    <path d="M 38.88425 218.45152 
+L 226.638269 218.45152 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="counting_rate_limits-patch_6">
+    <path d="M 38.88425 16.048 
+L 226.638269 16.048 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="counting_rate_limits-line2d_133">
+    <path d="M 47.418524 19.558329 
+L 49.215213 22.763641 
+L 51.011902 25.473694 
+L 52.808591 27.821249 
+L 54.60528 29.891939 
+L 56.401969 31.744235 
+L 58.198659 33.41984 
+L 59.995348 34.949547 
+L 61.792037 36.356742 
+L 63.588726 37.659601 
+L 65.385415 38.872533 
+L 67.182105 40.007155 
+L 68.978794 41.072969 
+L 70.775483 42.077846 
+L 72.572172 43.028377 
+L 74.368861 43.930141 
+L 76.16555 44.787899 
+L 77.96224 45.605746 
+L 79.758929 46.387232 
+L 81.555618 47.135454 
+L 83.352307 47.853127 
+L 85.148996 48.542648 
+L 86.945685 49.206144 
+L 88.742375 49.845507 
+L 90.539064 50.462431 
+L 92.335753 51.058439 
+L 94.132442 51.634902 
+L 95.929131 52.193062 
+L 97.725821 52.734044 
+L 99.52251 53.258876 
+L 101.319199 53.768492 
+L 103.115888 54.263752 
+L 104.912577 54.745441 
+L 106.709266 55.214283 
+L 108.505956 55.670946 
+L 110.302645 56.116047 
+L 112.099334 56.550157 
+L 113.896023 56.973805 
+L 115.692712 57.387484 
+L 117.489401 57.791652 
+L 119.286091 58.186737 
+L 121.08278 58.573138 
+L 122.879469 58.951229 
+L 124.676158 59.32136 
+L 126.472847 59.683858 
+L 128.269537 60.039033 
+L 130.066226 60.387174 
+L 131.862915 60.728554 
+L 133.659604 61.063432 
+L 135.456293 61.39205 
+L 137.252982 61.714638 
+L 139.049672 62.031413 
+L 140.846361 62.342581 
+L 142.64305 62.648337 
+L 144.439739 62.948867 
+L 146.236428 63.244345 
+L 148.033117 63.534939 
+L 149.829807 63.820808 
+L 151.626496 64.102103 
+L 153.423185 64.378968 
+L 155.219874 64.65154 
+L 157.016563 64.91995 
+L 158.813253 65.184324 
+L 160.609942 65.444782 
+L 162.406631 65.701437 
+L 164.20332 65.954398 
+L 166.000009 66.203772 
+L 167.796698 66.449658 
+L 169.593388 66.692152 
+L 171.390077 66.931347 
+L 173.186766 67.167331 
+L 174.983455 67.400189 
+L 176.780144 67.630003 
+L 178.576834 67.856852 
+L 180.373523 68.080811 
+L 182.170212 68.301953 
+L 183.966901 68.520348 
+L 185.76359 68.736063 
+L 187.560279 68.949163 
+L 189.356969 69.159711 
+L 191.153658 69.367767 
+L 192.950347 69.57339 
+L 194.747036 69.776636 
+L 196.543725 69.977558 
+L 198.340414 70.176211 
+L 200.137104 70.372643 
+L 201.933793 70.566906 
+L 203.730482 70.759045 
+L 205.527171 70.949106 
+L 207.32386 71.137135 
+L 209.12055 71.323175 
+L 210.917239 71.507266 
+L 212.713928 71.689449 
+L 214.510617 71.869764 
+L 216.307306 72.048248 
+L 218.103995 72.224939 
+" clip-path="url(#counting_rate_limits-p038fd3a178)" style="fill: none; stroke: var(--s1, #3584e4); stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="counting_rate_limits-line2d_134">
+    <path d="M 47.418524 43.943025 
+L 49.215213 47.148338 
+L 51.011902 49.858391 
+L 52.808591 52.205946 
+L 54.60528 54.276636 
+L 56.401969 56.128931 
+L 58.198659 57.804536 
+L 59.995348 59.334244 
+L 61.792037 60.741439 
+L 63.588726 62.044297 
+L 65.385415 63.25723 
+L 67.182105 64.391852 
+L 68.978794 65.457666 
+L 70.775483 66.462542 
+L 72.572172 67.413073 
+L 74.368861 68.314838 
+L 76.16555 69.172595 
+L 77.96224 69.990443 
+L 79.758929 70.771929 
+L 81.555618 71.52015 
+L 83.352307 72.237823 
+L 85.148996 72.927345 
+L 86.945685 73.59084 
+L 88.742375 74.230203 
+L 90.539064 74.847128 
+L 92.335753 75.443136 
+L 94.132442 76.019599 
+L 95.929131 76.577758 
+L 97.725821 77.118741 
+L 99.52251 77.643572 
+L 101.319199 78.153189 
+L 103.115888 78.648448 
+L 104.912577 79.130137 
+L 106.709266 79.59898 
+L 108.505956 80.055643 
+L 110.302645 80.500744 
+L 112.099334 80.934853 
+L 113.896023 81.358501 
+L 115.692712 81.77218 
+L 117.489401 82.176349 
+L 119.286091 82.571434 
+L 121.08278 82.957835 
+L 122.879469 83.335926 
+L 124.676158 83.706056 
+L 126.472847 84.068555 
+L 128.269537 84.423729 
+L 130.066226 84.77187 
+L 131.862915 85.113251 
+L 133.659604 85.448128 
+L 135.456293 85.776746 
+L 137.252982 86.099334 
+L 139.049672 86.416109 
+L 140.846361 86.727278 
+L 142.64305 87.033034 
+L 144.439739 87.333564 
+L 146.236428 87.629042 
+L 148.033117 87.919636 
+L 149.829807 88.205505 
+L 151.626496 88.4868 
+L 153.423185 88.763664 
+L 155.219874 89.036236 
+L 157.016563 89.304647 
+L 158.813253 89.569021 
+L 160.609942 89.829478 
+L 162.406631 90.086133 
+L 164.20332 90.339095 
+L 166.000009 90.588469 
+L 167.796698 90.834354 
+L 169.593388 91.076849 
+L 171.390077 91.316043 
+L 173.186766 91.552027 
+L 174.983455 91.784886 
+L 176.780144 92.0147 
+L 178.576834 92.241549 
+L 180.373523 92.465508 
+L 182.170212 92.68665 
+L 183.966901 92.905045 
+L 185.76359 93.120759 
+L 187.560279 93.33386 
+L 189.356969 93.544408 
+L 191.153658 93.752464 
+L 192.950347 93.958087 
+L 194.747036 94.161332 
+L 196.543725 94.362255 
+L 198.340414 94.560907 
+L 200.137104 94.75734 
+L 201.933793 94.951602 
+L 203.730482 95.143741 
+L 205.527171 95.333803 
+L 207.32386 95.521832 
+L 209.12055 95.707871 
+L 210.917239 95.891962 
+L 212.713928 96.074146 
+L 214.510617 96.254461 
+L 216.307306 96.432945 
+L 218.103995 96.609635 
+" clip-path="url(#counting_rate_limits-p038fd3a178)" style="fill: none; stroke: var(--s2, #e01b24); stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="counting_rate_limits-line2d_135">
+    <path d="M 47.418524 68.366469 
+L 49.215213 71.571782 
+L 51.011902 74.281835 
+L 52.808591 76.62939 
+L 54.60528 78.70008 
+L 56.401969 80.552375 
+L 58.198659 82.22798 
+L 59.995348 83.757688 
+L 61.792037 85.164882 
+L 63.588726 86.467741 
+L 65.385415 87.680673 
+L 67.182105 88.815296 
+L 68.978794 89.88111 
+L 70.775483 90.885986 
+L 72.572172 91.836517 
+L 74.368861 92.738281 
+L 76.16555 93.596039 
+L 77.96224 94.413886 
+L 79.758929 95.195373 
+L 81.555618 95.943594 
+L 83.352307 96.661267 
+L 85.148996 97.350789 
+L 86.945685 98.014284 
+L 88.742375 98.653647 
+L 90.539064 99.270572 
+L 92.335753 99.86658 
+L 94.132442 100.443043 
+L 95.929131 101.001202 
+L 97.725821 101.542185 
+L 99.52251 102.067016 
+L 101.319199 102.576633 
+L 103.115888 103.071892 
+L 104.912577 103.553581 
+L 106.709266 104.022423 
+L 108.505956 104.479087 
+L 110.302645 104.924188 
+L 112.099334 105.358297 
+L 113.896023 105.781945 
+L 115.692712 106.195624 
+L 117.489401 106.599793 
+L 119.286091 106.994878 
+L 121.08278 107.381279 
+L 122.879469 107.75937 
+L 124.676158 108.1295 
+L 126.472847 108.491999 
+L 128.269537 108.847173 
+L 130.066226 109.195314 
+L 131.862915 109.536695 
+L 133.659604 109.871572 
+L 135.456293 110.20019 
+L 137.252982 110.522778 
+L 139.049672 110.839553 
+L 140.846361 111.150722 
+L 142.64305 111.456478 
+L 144.439739 111.757007 
+L 146.236428 112.052486 
+L 148.033117 112.34308 
+L 149.829807 112.628949 
+L 151.626496 112.910243 
+L 153.423185 113.187108 
+L 155.219874 113.45968 
+L 157.016563 113.728091 
+L 158.813253 113.992465 
+L 160.609942 114.252922 
+L 162.406631 114.509577 
+L 164.20332 114.762539 
+L 166.000009 115.011913 
+L 167.796698 115.257798 
+L 169.593388 115.500292 
+L 171.390077 115.739487 
+L 173.186766 115.975471 
+L 174.983455 116.20833 
+L 176.780144 116.438144 
+L 178.576834 116.664993 
+L 180.373523 116.888952 
+L 182.170212 117.110094 
+L 183.966901 117.328488 
+L 185.76359 117.544203 
+L 187.560279 117.757304 
+L 189.356969 117.967851 
+L 191.153658 118.175908 
+L 192.950347 118.38153 
+L 194.747036 118.584776 
+L 196.543725 118.785699 
+L 198.340414 118.984351 
+L 200.137104 119.180784 
+L 201.933793 119.375046 
+L 203.730482 119.567185 
+L 205.527171 119.757247 
+L 207.32386 119.945276 
+L 209.12055 120.131315 
+L 210.917239 120.315406 
+L 212.713928 120.49759 
+L 214.510617 120.677905 
+L 216.307306 120.856389 
+L 218.103995 121.033079 
+" clip-path="url(#counting_rate_limits-p038fd3a178)" style="fill: none; stroke: var(--s3, #2ec27e); stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="counting_rate_limits-line2d_136">
+    <path d="M 47.418524 92.946338 
+L 49.215213 96.15165 
+L 51.011902 98.861703 
+L 52.808591 101.209258 
+L 54.60528 103.279948 
+L 56.401969 105.132244 
+L 58.198659 106.807849 
+L 59.995348 108.337556 
+L 61.792037 109.744751 
+L 63.588726 111.04761 
+L 65.385415 112.260542 
+L 67.182105 113.395164 
+L 68.978794 114.460978 
+L 70.775483 115.465855 
+L 72.572172 116.416386 
+L 74.368861 117.31815 
+L 76.16555 118.175908 
+L 77.96224 118.993755 
+L 79.758929 119.775241 
+L 81.555618 120.523463 
+L 83.352307 121.241136 
+L 85.148996 121.930657 
+L 86.945685 122.594153 
+L 88.742375 123.233516 
+L 90.539064 123.85044 
+L 92.335753 124.446448 
+L 94.132442 125.022911 
+L 95.929131 125.581071 
+L 97.725821 126.122053 
+L 99.52251 126.646885 
+L 101.319199 127.156501 
+L 103.115888 127.651761 
+L 104.912577 128.13345 
+L 106.709266 128.602292 
+L 108.505956 129.058955 
+L 110.302645 129.504056 
+L 112.099334 129.938166 
+L 113.896023 130.361814 
+L 115.692712 130.775493 
+L 117.489401 131.179661 
+L 119.286091 131.574746 
+L 121.08278 131.961147 
+L 122.879469 132.339238 
+L 124.676158 132.709369 
+L 126.472847 133.071867 
+L 128.269537 133.427042 
+L 130.066226 133.775183 
+L 131.862915 134.116563 
+L 133.659604 134.451441 
+L 135.456293 134.780059 
+L 137.252982 135.102647 
+L 139.049672 135.419422 
+L 140.846361 135.73059 
+L 142.64305 136.036346 
+L 144.439739 136.336876 
+L 146.236428 136.632354 
+L 148.033117 136.922948 
+L 149.829807 137.208817 
+L 151.626496 137.490112 
+L 153.423185 137.766977 
+L 155.219874 138.039549 
+L 157.016563 138.307959 
+L 158.813253 138.572333 
+L 160.609942 138.832791 
+L 162.406631 139.089446 
+L 164.20332 139.342407 
+L 166.000009 139.591781 
+L 167.796698 139.837667 
+L 169.593388 140.080161 
+L 171.390077 140.319356 
+L 173.186766 140.55534 
+L 174.983455 140.788198 
+L 176.780144 141.018012 
+L 178.576834 141.244861 
+L 180.373523 141.46882 
+L 182.170212 141.689962 
+L 183.966901 141.908357 
+L 185.76359 142.124072 
+L 187.560279 142.337172 
+L 189.356969 142.54772 
+L 191.153658 142.755776 
+L 192.950347 142.961399 
+L 194.747036 143.164645 
+L 196.543725 143.365567 
+L 198.340414 143.56422 
+L 200.137104 143.760652 
+L 201.933793 143.954915 
+L 203.730482 144.147054 
+L 205.527171 144.337115 
+L 207.32386 144.525144 
+L 209.12055 144.711184 
+L 210.917239 144.895275 
+L 212.713928 145.077458 
+L 214.510617 145.257773 
+L 216.307306 145.436257 
+L 218.103995 145.612948 
+" clip-path="url(#counting_rate_limits-p038fd3a178)" style="fill: none; stroke: var(--s4, #ff7800); stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="counting_rate_limits-line2d_137">
+    <path d="M 47.418524 118.175908 
+L 49.215213 121.38122 
+L 51.011902 124.091273 
+L 52.808591 126.438828 
+L 54.60528 128.509518 
+L 56.401969 130.361814 
+L 58.198659 132.037419 
+L 59.995348 133.567126 
+L 61.792037 134.974321 
+L 63.588726 136.27718 
+L 65.385415 137.490112 
+L 67.182105 138.624734 
+L 68.978794 139.690548 
+L 70.775483 140.695425 
+L 72.572172 141.645956 
+L 74.368861 142.54772 
+L 76.16555 143.405478 
+L 77.96224 144.223325 
+L 79.758929 145.004811 
+L 81.555618 145.753033 
+L 83.352307 146.470706 
+L 85.148996 147.160227 
+L 86.945685 147.823723 
+L 88.742375 148.463086 
+L 90.539064 149.08001 
+L 92.335753 149.676018 
+L 94.132442 150.252481 
+L 95.929131 150.810641 
+L 97.725821 151.351623 
+L 99.52251 151.876455 
+L 101.319199 152.386071 
+L 103.115888 152.881331 
+L 104.912577 153.36302 
+L 106.709266 153.831862 
+L 108.505956 154.288525 
+L 110.302645 154.733626 
+L 112.099334 155.167736 
+L 113.896023 155.591384 
+L 115.692712 156.005063 
+L 117.489401 156.409231 
+L 119.286091 156.804316 
+L 121.08278 157.190717 
+L 122.879469 157.568808 
+L 124.676158 157.938939 
+L 126.472847 158.301437 
+L 128.269537 158.656612 
+L 130.066226 159.004753 
+L 131.862915 159.346133 
+L 133.659604 159.681011 
+L 135.456293 160.009629 
+L 137.252982 160.332217 
+L 139.049672 160.648992 
+L 140.846361 160.96016 
+L 142.64305 161.265916 
+L 144.439739 161.566446 
+L 146.236428 161.861924 
+L 148.033117 162.152518 
+L 149.829807 162.438387 
+L 151.626496 162.719682 
+L 153.423185 162.996547 
+L 155.219874 163.269119 
+L 157.016563 163.537529 
+L 158.813253 163.801903 
+L 160.609942 164.062361 
+L 162.406631 164.319016 
+L 164.20332 164.571977 
+L 166.000009 164.821351 
+L 167.796698 165.067237 
+L 169.593388 165.309731 
+L 171.390077 165.548926 
+L 173.186766 165.78491 
+L 174.983455 166.017768 
+L 176.780144 166.247583 
+L 178.576834 166.474431 
+L 180.373523 166.69839 
+L 182.170212 166.919532 
+L 183.966901 167.137927 
+L 185.76359 167.353642 
+L 187.560279 167.566742 
+L 189.356969 167.77729 
+L 191.153658 167.985346 
+L 192.950347 168.190969 
+L 194.747036 168.394215 
+L 196.543725 168.595137 
+L 198.340414 168.79379 
+L 200.137104 168.990222 
+L 201.933793 169.184485 
+L 203.730482 169.376624 
+L 205.527171 169.566685 
+L 207.32386 169.754714 
+L 209.12055 169.940754 
+L 210.917239 170.124845 
+L 212.713928 170.307028 
+L 214.510617 170.487343 
+L 216.307306 170.665827 
+L 218.103995 170.842518 
+" clip-path="url(#counting_rate_limits-p038fd3a178)" style="fill: none; stroke: var(--s5, #9141ac); stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="counting_rate_limits-text_14">
+    <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="132.761259" y="10.048" transform="rotate(-0 132.761259 10.048)">Integrating (frame-based)</text>
+   </g>
+   <g id="counting_rate_limits-legend_1">
+    <g id="counting_rate_limits-patch_7">
+     <path d="M 162.989519 94.448 
+L 221.038269 94.448 
+Q 222.638269 94.448 222.638269 92.848 
+L 222.638269 21.648 
+Q 222.638269 20.048 221.038269 20.048 
+L 162.989519 20.048 
+Q 161.389519 20.048 161.389519 21.648 
+L 161.389519 92.848 
+Q 161.389519 94.448 162.989519 94.448 
+z
+" style="fill: Canvas; opacity: 0.85"/>
+    </g>
+    <g id="counting_rate_limits-text_15">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="164.589519" y="29.696" transform="rotate(-0 164.589519 29.696)">ADC resolution</text>
+    </g>
+    <g id="counting_rate_limits-line2d_138">
+     <path d="M 170.590144 38.896 
+L 178.590144 38.896 
+L 186.590144 38.896 
+" style="fill: none; stroke: var(--s1, #3584e4); stroke-width: 1.8; stroke-linecap: square"/>
+    </g>
+    <g id="counting_rate_limits-text_16">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="192.990144" y="41.696" transform="rotate(-0 192.990144 41.696)">12-bit</text>
+    </g>
+    <g id="counting_rate_limits-line2d_139">
+     <path d="M 170.590144 50.896 
+L 178.590144 50.896 
+L 186.590144 50.896 
+" style="fill: none; stroke: var(--s2, #e01b24); stroke-width: 1.8; stroke-linecap: square"/>
+    </g>
+    <g id="counting_rate_limits-text_17">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="192.990144" y="53.696" transform="rotate(-0 192.990144 53.696)">10-bit</text>
+    </g>
+    <g id="counting_rate_limits-line2d_140">
+     <path d="M 170.590144 62.896 
+L 178.590144 62.896 
+L 186.590144 62.896 
+" style="fill: none; stroke: var(--s3, #2ec27e); stroke-width: 1.8; stroke-linecap: square"/>
+    </g>
+    <g id="counting_rate_limits-text_18">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="192.990144" y="65.696" transform="rotate(-0 192.990144 65.696)">8-bit</text>
+    </g>
+    <g id="counting_rate_limits-line2d_141">
+     <path d="M 170.590144 74.896 
+L 178.590144 74.896 
+L 186.590144 74.896 
+" style="fill: none; stroke: var(--s4, #ff7800); stroke-width: 1.8; stroke-linecap: square"/>
+    </g>
+    <g id="counting_rate_limits-text_19">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="192.990144" y="77.696" transform="rotate(-0 192.990144 77.696)">6-bit</text>
+    </g>
+    <g id="counting_rate_limits-line2d_142">
+     <path d="M 170.590144 86.896 
+L 178.590144 86.896 
+L 186.590144 86.896 
+" style="fill: none; stroke: var(--s5, #9141ac); stroke-width: 1.8; stroke-linecap: square"/>
+    </g>
+    <g id="counting_rate_limits-text_20">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="192.990144" y="89.696" transform="rotate(-0 192.990144 89.696)">4-bit</text>
+    </g>
+   </g>
+  </g>
+  <g id="counting_rate_limits-axes_2">
+   <g id="counting_rate_limits-patch_8">
+    <path d="M 234.645501 218.45152 
+L 422.39952 218.45152 
+L 422.39952 16.048 
+L 234.645501 16.048 
+L 234.645501 218.45152 
+z
+" style="fill: none"/>
+   </g>
+   <g id="counting_rate_limits-matplotlib.axis_3">
+    <g id="counting_rate_limits-xtick_21">
+     <g id="counting_rate_limits-line2d_143">
+      <g>
+       <use xlink:href="#counting_rate_limits-m44f128f165" x="241.019199" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_144">
+      <g>
+       <use xlink:href="#counting_rate_limits-m8bf164dade" x="241.019199" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-text_21">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="241.019199" y="228.39952" transform="rotate(-0 241.019199 228.39952)">0</text>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_22">
+     <g id="counting_rate_limits-line2d_145">
+      <g>
+       <use xlink:href="#counting_rate_limits-m44f128f165" x="284.230711" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_146">
+      <g>
+       <use xlink:href="#counting_rate_limits-m8bf164dade" x="284.230711" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-text_22">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="284.230711" y="228.39952" transform="rotate(-0 284.230711 228.39952)">100</text>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_23">
+     <g id="counting_rate_limits-line2d_147">
+      <g>
+       <use xlink:href="#counting_rate_limits-m44f128f165" x="327.442223" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_148">
+      <g>
+       <use xlink:href="#counting_rate_limits-m8bf164dade" x="327.442223" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-text_23">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="327.442223" y="228.39952" transform="rotate(-0 327.442223 228.39952)">200</text>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_24">
+     <g id="counting_rate_limits-line2d_149">
+      <g>
+       <use xlink:href="#counting_rate_limits-m44f128f165" x="370.653735" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_150">
+      <g>
+       <use xlink:href="#counting_rate_limits-m8bf164dade" x="370.653735" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-text_24">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="370.653735" y="228.39952" transform="rotate(-0 370.653735 228.39952)">300</text>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_25">
+     <g id="counting_rate_limits-line2d_151">
+      <g>
+       <use xlink:href="#counting_rate_limits-m44f128f165" x="413.865246" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_152">
+      <g>
+       <use xlink:href="#counting_rate_limits-m8bf164dade" x="413.865246" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-text_25">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="413.865246" y="228.39952" transform="rotate(-0 413.865246 228.39952)">400</text>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_26">
+     <g id="counting_rate_limits-line2d_153">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="249.661501" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_154">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="249.661501" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_27">
+     <g id="counting_rate_limits-line2d_155">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="258.303804" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_156">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="258.303804" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_28">
+     <g id="counting_rate_limits-line2d_157">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="266.946106" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_158">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="266.946106" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_29">
+     <g id="counting_rate_limits-line2d_159">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="275.588408" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_160">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="275.588408" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_30">
+     <g id="counting_rate_limits-line2d_161">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="292.873013" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_162">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="292.873013" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_31">
+     <g id="counting_rate_limits-line2d_163">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="301.515316" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_164">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="301.515316" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_32">
+     <g id="counting_rate_limits-line2d_165">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="310.157618" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_166">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="310.157618" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_33">
+     <g id="counting_rate_limits-line2d_167">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="318.79992" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_168">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="318.79992" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_34">
+     <g id="counting_rate_limits-line2d_169">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="336.084525" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_170">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="336.084525" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_35">
+     <g id="counting_rate_limits-line2d_171">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="344.726827" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_172">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="344.726827" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_36">
+     <g id="counting_rate_limits-line2d_173">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="353.36913" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_174">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="353.36913" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_37">
+     <g id="counting_rate_limits-line2d_175">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="362.011432" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_176">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="362.011432" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_38">
+     <g id="counting_rate_limits-line2d_177">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="379.296037" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_178">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="379.296037" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_39">
+     <g id="counting_rate_limits-line2d_179">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="387.938339" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_180">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="387.938339" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_40">
+     <g id="counting_rate_limits-line2d_181">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="396.580642" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_182">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="396.580642" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-xtick_41">
+     <g id="counting_rate_limits-line2d_183">
+      <g>
+       <use xlink:href="#counting_rate_limits-mde2de4f968" x="405.222944" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_184">
+      <g>
+       <use xlink:href="#counting_rate_limits-md475f053c6" x="405.222944" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-text_26">
+     <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="328.522511" y="240.39952" transform="rotate(-0 328.522511 240.39952)">Front-end dead time (ns)</text>
+    </g>
+   </g>
+   <g id="counting_rate_limits-matplotlib.axis_4">
+    <g id="counting_rate_limits-ytick_47">
+     <g id="counting_rate_limits-line2d_185">
+      <g>
+       <use xlink:href="#counting_rate_limits-mbaa09a0ad2" x="234.645501" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_186">
+      <g>
+       <use xlink:href="#counting_rate_limits-m6fc037f3a1" x="422.39952" y="218.45152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_48">
+     <g id="counting_rate_limits-line2d_187">
+      <g>
+       <use xlink:href="#counting_rate_limits-mbaa09a0ad2" x="234.645501" y="177.970816" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_188">
+      <g>
+       <use xlink:href="#counting_rate_limits-m6fc037f3a1" x="422.39952" y="177.970816" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_49">
+     <g id="counting_rate_limits-line2d_189">
+      <g>
+       <use xlink:href="#counting_rate_limits-mbaa09a0ad2" x="234.645501" y="137.490112" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_190">
+      <g>
+       <use xlink:href="#counting_rate_limits-m6fc037f3a1" x="422.39952" y="137.490112" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_50">
+     <g id="counting_rate_limits-line2d_191">
+      <g>
+       <use xlink:href="#counting_rate_limits-mbaa09a0ad2" x="234.645501" y="97.009408" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_192">
+      <g>
+       <use xlink:href="#counting_rate_limits-m6fc037f3a1" x="422.39952" y="97.009408" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_51">
+     <g id="counting_rate_limits-line2d_193">
+      <g>
+       <use xlink:href="#counting_rate_limits-mbaa09a0ad2" x="234.645501" y="56.528704" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_194">
+      <g>
+       <use xlink:href="#counting_rate_limits-m6fc037f3a1" x="422.39952" y="56.528704" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_52">
+     <g id="counting_rate_limits-line2d_195">
+      <g>
+       <use xlink:href="#counting_rate_limits-mbaa09a0ad2" x="234.645501" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_196">
+      <g>
+       <use xlink:href="#counting_rate_limits-m6fc037f3a1" x="422.39952" y="16.048" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_53">
+     <g id="counting_rate_limits-line2d_197">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="206.265614" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_198">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="206.265614" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_54">
+     <g id="counting_rate_limits-line2d_199">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="199.137316" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_200">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="199.137316" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_55">
+     <g id="counting_rate_limits-line2d_201">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="194.079708" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_202">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="194.079708" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_56">
+     <g id="counting_rate_limits-line2d_203">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="190.156722" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_204">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="190.156722" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_57">
+     <g id="counting_rate_limits-line2d_205">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="186.95141" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_206">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="186.95141" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_58">
+     <g id="counting_rate_limits-line2d_207">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="184.241356" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_208">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="184.241356" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_59">
+     <g id="counting_rate_limits-line2d_209">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="181.893802" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_210">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="181.893802" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_60">
+     <g id="counting_rate_limits-line2d_211">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="179.823111" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_212">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="179.823111" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_61">
+     <g id="counting_rate_limits-line2d_213">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="165.78491" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_214">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="165.78491" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_62">
+     <g id="counting_rate_limits-line2d_215">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="158.656612" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_216">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="158.656612" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_63">
+     <g id="counting_rate_limits-line2d_217">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="153.599004" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_218">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="153.599004" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_64">
+     <g id="counting_rate_limits-line2d_219">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="149.676018" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_220">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="149.676018" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_65">
+     <g id="counting_rate_limits-line2d_221">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="146.470706" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_222">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="146.470706" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_66">
+     <g id="counting_rate_limits-line2d_223">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="143.760652" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_224">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="143.760652" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_67">
+     <g id="counting_rate_limits-line2d_225">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="141.413098" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_226">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="141.413098" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_68">
+     <g id="counting_rate_limits-line2d_227">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="139.342407" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_228">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="139.342407" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_69">
+     <g id="counting_rate_limits-line2d_229">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="125.304206" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_230">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="125.304206" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_70">
+     <g id="counting_rate_limits-line2d_231">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="118.175908" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_232">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="118.175908" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_71">
+     <g id="counting_rate_limits-line2d_233">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="113.1183" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_234">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="113.1183" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_72">
+     <g id="counting_rate_limits-line2d_235">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="109.195314" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_236">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="109.195314" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_73">
+     <g id="counting_rate_limits-line2d_237">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="105.990002" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_238">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="105.990002" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_74">
+     <g id="counting_rate_limits-line2d_239">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="103.279948" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_240">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="103.279948" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_75">
+     <g id="counting_rate_limits-line2d_241">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="100.932394" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_242">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="100.932394" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_76">
+     <g id="counting_rate_limits-line2d_243">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="98.861703" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_244">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="98.861703" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_77">
+     <g id="counting_rate_limits-line2d_245">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="84.823502" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_246">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="84.823502" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_78">
+     <g id="counting_rate_limits-line2d_247">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="77.695204" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_248">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="77.695204" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_79">
+     <g id="counting_rate_limits-line2d_249">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="72.637596" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_250">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="72.637596" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_80">
+     <g id="counting_rate_limits-line2d_251">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="68.71461" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_252">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="68.71461" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_81">
+     <g id="counting_rate_limits-line2d_253">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="65.509298" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_254">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="65.509298" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_82">
+     <g id="counting_rate_limits-line2d_255">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="62.799244" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_256">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="62.799244" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_83">
+     <g id="counting_rate_limits-line2d_257">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="60.45169" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_258">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="60.45169" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_84">
+     <g id="counting_rate_limits-line2d_259">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="58.380999" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_260">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="58.380999" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_85">
+     <g id="counting_rate_limits-line2d_261">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="44.342798" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_262">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="44.342798" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_86">
+     <g id="counting_rate_limits-line2d_263">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="37.2145" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_264">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="37.2145" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_87">
+     <g id="counting_rate_limits-line2d_265">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="32.156892" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_266">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="32.156892" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_88">
+     <g id="counting_rate_limits-line2d_267">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="28.233906" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_268">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="28.233906" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_89">
+     <g id="counting_rate_limits-line2d_269">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="25.028594" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_270">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="25.028594" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_90">
+     <g id="counting_rate_limits-line2d_271">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="22.31854" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_272">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="22.31854" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_91">
+     <g id="counting_rate_limits-line2d_273">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="19.970986" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_274">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="19.970986" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="counting_rate_limits-ytick_92">
+     <g id="counting_rate_limits-line2d_275">
+      <g>
+       <use xlink:href="#counting_rate_limits-m5a4d4953f2" x="234.645501" y="17.900295" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="counting_rate_limits-line2d_276">
+      <g>
+       <use xlink:href="#counting_rate_limits-mae9e99f4b4" x="422.39952" y="17.900295" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="counting_rate_limits-patch_9">
+    <path d="M 234.645501 218.45152 
+L 234.645501 16.048 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="counting_rate_limits-patch_10">
+    <path d="M 422.39952 218.45152 
+L 422.39952 16.048 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="counting_rate_limits-patch_11">
+    <path d="M 234.645501 218.45152 
+L 422.39952 218.45152 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="counting_rate_limits-patch_12">
+    <path d="M 234.645501 16.048 
+L 422.39952 16.048 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="counting_rate_limits-line2d_277">
+    <path d="M 243.179775 83.905485 
+L 244.614106 92.856507 
+L 246.048438 98.759183 
+L 247.48277 103.170375 
+L 248.917101 106.693785 
+L 250.351433 109.627578 
+L 251.785765 112.141089 
+L 253.220096 114.339781 
+L 254.654428 116.293812 
+L 256.08876 118.052219 
+L 257.523092 119.650632 
+L 258.957423 121.115752 
+L 260.391755 122.46811 
+L 261.826087 123.72383 
+L 263.260418 124.895806 
+L 264.69475 125.994513 
+L 266.129082 127.028576 
+L 267.563413 128.005181 
+L 268.997745 128.930378 
+L 270.432077 129.80931 
+L 271.866409 130.646385 
+L 273.30074 131.445408 
+L 274.735072 132.20969 
+L 276.169404 132.942125 
+L 277.603735 133.645263 
+L 279.038067 134.321357 
+L 280.472399 134.97241 
+L 281.90673 135.600211 
+L 283.341062 136.206365 
+L 284.775394 136.792314 
+L 286.209725 137.359361 
+L 287.644057 137.90869 
+L 289.078389 138.441372 
+L 290.512721 138.958388 
+L 291.947052 139.460633 
+L 293.381384 139.948927 
+L 294.815716 140.424024 
+L 296.250047 140.88662 
+L 297.684379 141.337355 
+L 299.118711 141.776822 
+L 300.553042 142.20557 
+L 301.987374 142.624112 
+L 303.421706 143.03292 
+L 304.856038 143.432437 
+L 306.290369 143.823077 
+L 307.724701 144.205226 
+L 309.159033 144.579243 
+L 310.593364 144.94547 
+L 312.027696 145.304223 
+L 313.462028 145.655801 
+L 314.896359 146.000486 
+L 316.330691 146.338542 
+L 317.765023 146.670221 
+L 319.199354 146.995758 
+L 320.633686 147.315376 
+L 322.068018 147.629287 
+L 323.50235 147.937692 
+L 324.936681 148.240779 
+L 326.371013 148.538729 
+L 327.805345 148.831714 
+L 329.239676 149.119897 
+L 330.674008 149.403431 
+L 332.10834 149.682465 
+L 333.542671 149.95714 
+L 334.977003 150.227589 
+L 336.411335 150.49394 
+L 337.845667 150.756316 
+L 339.279998 151.014834 
+L 340.71433 151.269606 
+L 342.148662 151.520738 
+L 343.582993 151.768334 
+L 345.017325 152.01249 
+L 346.451657 152.253303 
+L 347.885988 152.490861 
+L 349.32032 152.725252 
+L 350.754652 152.956559 
+L 352.188983 153.184862 
+L 353.623315 153.410238 
+L 355.057647 153.632762 
+L 356.491979 153.852504 
+L 357.92631 154.069534 
+L 359.360642 154.283917 
+L 360.794974 154.495717 
+L 362.229305 154.704996 
+L 363.663637 154.911813 
+L 365.097969 155.116225 
+L 366.5323 155.318288 
+L 367.966632 155.518055 
+L 369.400964 155.715577 
+L 370.835296 155.910905 
+L 372.269627 156.104086 
+L 373.703959 156.295168 
+L 375.138291 156.484195 
+L 376.572622 156.671211 
+L 378.006954 156.856259 
+L 379.441286 157.039379 
+L 380.875617 157.220612 
+L 382.309949 157.399995 
+L 383.744281 157.577566 
+L 385.178612 157.753362 
+L 386.612944 157.927418 
+L 388.047276 158.099767 
+L 389.481608 158.270442 
+L 390.915939 158.439477 
+L 392.350271 158.606902 
+L 393.784603 158.772748 
+L 395.218934 158.937043 
+L 396.653266 159.099818 
+L 398.087598 159.261099 
+L 399.521929 159.420914 
+L 400.956261 159.579289 
+L 402.390593 159.736251 
+L 403.824925 159.891823 
+L 405.259256 160.046031 
+L 406.693588 160.198898 
+L 408.12792 160.350447 
+L 409.562251 160.5007 
+L 410.996583 160.649681 
+L 412.430915 160.79741 
+L 413.865246 160.943907 
+" clip-path="url(#counting_rate_limits-p3e3fcfaa08)" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: var(--s1, #3584e4); stroke-width: 1.2"/>
+   </g>
+   <g id="counting_rate_limits-PathCollection_1">
+    <defs>
+     <path id="counting_rate_limits-C0_0_4b98a936d1" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 -0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+"/>
+    </defs>
+    <use xlink:href="#counting_rate_limits-C0_0_4b98a936d1" x="244.605754" y="93.804095" style="fill: var(--s2, #e01b24); stroke: Canvas; stroke-width: 0.45"/>
+    <use xlink:href="#counting_rate_limits-C0_0_4b98a936d1" x="250.957847" y="77.118741" style="fill: var(--s2, #e01b24); stroke: Canvas; stroke-width: 0.45"/>
+    <use xlink:href="#counting_rate_limits-C0_0_4b98a936d1" x="256.575343" y="118.771916" style="fill: var(--s2, #e01b24); stroke: Canvas; stroke-width: 0.45"/>
+    <use xlink:href="#counting_rate_limits-C0_0_4b98a936d1" x="262.624955" y="124.446448" style="fill: var(--s2, #e01b24); stroke: Canvas; stroke-width: 0.45"/>
+    <use xlink:href="#counting_rate_limits-C0_0_4b98a936d1" x="284.230711" y="135.814507" style="fill: var(--s2, #e01b24); stroke: Canvas; stroke-width: 0.45"/>
+    <use xlink:href="#counting_rate_limits-C0_0_4b98a936d1" x="295.033589" y="139.53884" style="fill: var(--s2, #e01b24); stroke: Canvas; stroke-width: 0.45"/>
+    <use xlink:href="#counting_rate_limits-C0_0_4b98a936d1" x="343.862597" y="150.763822" style="fill: var(--s2, #e01b24); stroke: Canvas; stroke-width: 0.45"/>
+    <use xlink:href="#counting_rate_limits-C0_0_4b98a936d1" x="413.865246" y="161.861924" style="fill: var(--s2, #e01b24); stroke: Canvas; stroke-width: 0.45"/>
+   </g>
+   <g id="counting_rate_limits-text_27">
+    <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="328.522511" y="10.048" transform="rotate(-0 328.522511 10.048)">Discriminating (counting)</text>
+   </g>
+   <g id="counting_rate_limits-legend_2">
+    <g id="counting_rate_limits-patch_13">
+     <path d="M 328.09077 34.4485 
+L 416.79952 34.4485 
+Q 418.39952 34.4485 418.39952 32.8485 
+L 418.39952 21.648 
+Q 418.39952 20.048 416.79952 20.048 
+L 328.09077 20.048 
+Q 326.49077 20.048 326.49077 21.648 
+L 326.49077 32.8485 
+Q 326.49077 34.4485 328.09077 34.4485 
+z
+" style="fill: Canvas; opacity: 0.85"/>
+    </g>
+    <g id="counting_rate_limits-line2d_278">
+     <path d="M 329.69077 26.896 
+L 337.69077 26.896 
+L 345.69077 26.896 
+" style="fill: none; stroke-dasharray: 6.66,2.88; stroke-dashoffset: 0; stroke: var(--s1, #3584e4); stroke-width: 1.8"/>
+    </g>
+    <g id="counting_rate_limits-text_28">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="352.09077" y="29.696" transform="rotate(-0 352.09077 29.696)">10 % pile-up limit</text>
+    </g>
+   </g>
+   <g id="counting_rate_limits-text_29">
+    <text style="font-size: 7px; text-anchor: start; fill: var(--ink, currentColor)" x="250.605754" y="102.446095" transform="rotate(-0 250.605754 102.446095)">SPHIRD</text>
+   </g>
+   <g id="counting_rate_limits-text_30">
+    <text style="font-size: 7px; text-anchor: start; fill: var(--ink, currentColor)" x="256.957847" y="72.760741" transform="rotate(-0 256.957847 72.760741)">KITE</text>
+   </g>
+   <g id="counting_rate_limits-text_31">
+    <text style="font-size: 7px; text-anchor: end; fill: var(--ink, currentColor)" x="252.575343" y="136.413916" transform="rotate(-0 252.575343 136.413916)">MPX4</text>
+   </g>
+   <g id="counting_rate_limits-text_32">
+    <text style="font-size: 7px; text-anchor: start; fill: var(--ink, currentColor)" x="268.624955" y="120.088448" transform="rotate(-0 268.624955 120.088448)">TPX4</text>
+   </g>
+   <g id="counting_rate_limits-text_33">
+    <text style="font-size: 7px; text-anchor: end; fill: var(--ink, currentColor)" x="280.230711" y="153.456507" transform="rotate(-0 280.230711 153.456507)">IBEX</text>
+   </g>
+   <g id="counting_rate_limits-text_34">
+    <text style="font-size: 7px; text-anchor: start; fill: var(--ink, currentColor)" x="301.033589" y="135.18084" transform="rotate(-0 301.033589 135.18084)">PIL3</text>
+   </g>
+   <g id="counting_rate_limits-text_35">
+    <text style="font-size: 7px; text-anchor: start; fill: var(--ink, currentColor)" x="349.862597" y="146.405822" transform="rotate(-0 349.862597 146.405822)">EIGER</text>
+   </g>
+   <g id="counting_rate_limits-text_36">
+    <text style="font-size: 7px; text-anchor: end; fill: var(--ink, currentColor)" x="409.865246" y="154.503924" transform="rotate(-0 409.865246 154.503924)">MPX3</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="counting_rate_limits-p038fd3a178">
+   <rect x="38.88425" y="16.048" width="187.754019" height="202.40352"/>
+  </clipPath>
+  <clipPath id="counting_rate_limits-p3e3fcfaa08">
+   <rect x="234.645501" y="16.048" width="187.754019" height="202.40352"/>
+  </clipPath>
+ </defs>
+</svg>

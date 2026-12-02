@@ -1,0 +1,2412 @@
+<svg class="drawn" role="img" aria-label="survey_fomw_vs_area" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 425.99952 289.19952" xmlns="http://www.w3.org/2000/svg" version="1.1"><g id="survey_fomw_vs_area-figure_1">
+  <g id="survey_fomw_vs_area-patch_1">
+   <path d="M 0 289.19952 
+L 425.99952 289.19952 
+L 425.99952 0 
+L 0 0 
+L 0 289.19952 
+z
+" style="fill: none"/>
+  </g>
+  <g id="survey_fomw_vs_area-axes_1">
+   <g id="survey_fomw_vs_area-patch_2">
+    <path d="M 35.548 261.65152 
+L 422.39952 261.65152 
+L 422.39952 3.6 
+L 35.548 3.6 
+L 35.548 261.65152 
+z
+" style="fill: none"/>
+   </g>
+   <g id="survey_fomw_vs_area-matplotlib.axis_1">
+    <g id="survey_fomw_vs_area-xtick_1">
+     <g id="survey_fomw_vs_area-line2d_1">
+      <defs>
+       <path id="survey_fomw_vs_area-m28ca51c3e3" d="M 0 0 
+L 0 -3 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m28ca51c3e3" x="120.68334" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_2">
+      <defs>
+       <path id="survey_fomw_vs_area-m249e0ba091" d="M 0 0 
+L 0 3 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m249e0ba091" x="120.68334" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-text_1">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="120.68334" y="271.59952" transform="rotate(-0 120.68334 271.59952)">1000</text>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_2">
+     <g id="survey_fomw_vs_area-line2d_3">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m28ca51c3e3" x="242.484475" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_4">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m249e0ba091" x="242.484475" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-text_2">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="242.484475" y="271.59952" transform="rotate(-0 242.484475 271.59952)">10000</text>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_3">
+     <g id="survey_fomw_vs_area-line2d_5">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m28ca51c3e3" x="364.28561" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_6">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m249e0ba091" x="364.28561" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-text_3">
+      <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="364.28561" y="271.59952" transform="rotate(-0 364.28561 271.59952)">100000</text>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_4">
+     <g id="survey_fomw_vs_area-line2d_7">
+      <defs>
+       <path id="survey_fomw_vs_area-m4494569b79" d="M 0 0 
+L 0 -1.5 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="35.548" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_8">
+      <defs>
+       <path id="survey_fomw_vs_area-mc0236980eb" d="M 0 0 
+L 0 1.5 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="35.548" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_5">
+     <g id="survey_fomw_vs_area-line2d_9">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="56.996115" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_10">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="56.996115" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_6">
+     <g id="survey_fomw_vs_area-line2d_11">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="72.213795" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_12">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="72.213795" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_7">
+     <g id="survey_fomw_vs_area-line2d_13">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="84.017545" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_14">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="84.017545" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_8">
+     <g id="survey_fomw_vs_area-line2d_15">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="93.66191" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_16">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="93.66191" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_9">
+     <g id="survey_fomw_vs_area-line2d_17">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="101.816105" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_18">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="101.816105" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_10">
+     <g id="survey_fomw_vs_area-line2d_19">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="108.87959" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_20">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="108.87959" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_11">
+     <g id="survey_fomw_vs_area-line2d_21">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="115.110026" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_22">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="115.110026" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_12">
+     <g id="survey_fomw_vs_area-line2d_23">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="157.349135" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_24">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="157.349135" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_13">
+     <g id="survey_fomw_vs_area-line2d_25">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="178.79725" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_26">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="178.79725" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_14">
+     <g id="survey_fomw_vs_area-line2d_27">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="194.01493" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_28">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="194.01493" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_15">
+     <g id="survey_fomw_vs_area-line2d_29">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="205.81868" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_30">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="205.81868" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_16">
+     <g id="survey_fomw_vs_area-line2d_31">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="215.463045" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_32">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="215.463045" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_17">
+     <g id="survey_fomw_vs_area-line2d_33">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="223.61724" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_34">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="223.61724" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_18">
+     <g id="survey_fomw_vs_area-line2d_35">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="230.680725" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_36">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="230.680725" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_19">
+     <g id="survey_fomw_vs_area-line2d_37">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="236.91116" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_38">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="236.91116" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_20">
+     <g id="survey_fomw_vs_area-line2d_39">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="279.15027" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_40">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="279.15027" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_21">
+     <g id="survey_fomw_vs_area-line2d_41">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="300.598385" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_42">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="300.598385" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_22">
+     <g id="survey_fomw_vs_area-line2d_43">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="315.816065" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_44">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="315.816065" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_23">
+     <g id="survey_fomw_vs_area-line2d_45">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="327.619815" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_46">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="327.619815" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_24">
+     <g id="survey_fomw_vs_area-line2d_47">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="337.26418" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_48">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="337.26418" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_25">
+     <g id="survey_fomw_vs_area-line2d_49">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="345.418375" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_50">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="345.418375" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_26">
+     <g id="survey_fomw_vs_area-line2d_51">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="352.48186" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_52">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="352.48186" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_27">
+     <g id="survey_fomw_vs_area-line2d_53">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="358.712295" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_54">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="358.712295" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_28">
+     <g id="survey_fomw_vs_area-line2d_55">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="400.951405" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_56">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="400.951405" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-xtick_29">
+     <g id="survey_fomw_vs_area-line2d_57">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m4494569b79" x="422.39952" y="261.65152" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_58">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc0236980eb" x="422.39952" y="3.6" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-text_4">
+     <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="228.97376" y="283.59952" transform="rotate(-0 228.97376 283.59952)">ADC area (µm²)</text>
+    </g>
+   </g>
+   <g id="survey_fomw_vs_area-matplotlib.axis_2">
+    <g id="survey_fomw_vs_area-ytick_1">
+     <g id="survey_fomw_vs_area-line2d_59">
+      <defs>
+       <path id="survey_fomw_vs_area-mf92e071348" d="M 0 0 
+L 3 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mf92e071348" x="35.548" y="223.099764" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_60">
+      <defs>
+       <path id="survey_fomw_vs_area-mc1da93eb66" d="M 0 0 
+L -3 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc1da93eb66" x="422.39952" y="223.099764" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-text_5">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="32.048" y="226.323764" transform="rotate(-0 32.048 226.323764)">1</text>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_2">
+     <g id="survey_fomw_vs_area-line2d_61">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mf92e071348" x="35.548" y="163.704666" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_62">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc1da93eb66" x="422.39952" y="163.704666" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-text_6">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="32.048" y="166.928666" transform="rotate(-0 32.048 166.928666)">10</text>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_3">
+     <g id="survey_fomw_vs_area-line2d_63">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mf92e071348" x="35.548" y="104.309567" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_64">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc1da93eb66" x="422.39952" y="104.309567" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-text_7">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="32.048" y="107.533567" transform="rotate(-0 32.048 107.533567)">100</text>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_4">
+     <g id="survey_fomw_vs_area-line2d_65">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mf92e071348" x="35.548" y="44.914469" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_66">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-mc1da93eb66" x="422.39952" y="44.914469" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-text_8">
+      <text style="font-size: 8px; text-anchor: end; fill: var(--ink, currentColor)" x="32.048" y="48.138469" transform="rotate(-0 32.048 48.138469)">1000</text>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_5">
+     <g id="survey_fomw_vs_area-line2d_67">
+      <defs>
+       <path id="survey_fomw_vs_area-m9735b2843d" d="M 0 0 
+L 1.5 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="254.156199" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_68">
+      <defs>
+       <path id="survey_fomw_vs_area-m654de2de5f" d="M 0 0 
+L -1.5 0 
+" style="stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="254.156199" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_6">
+     <g id="survey_fomw_vs_area-line2d_69">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="246.73545" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_70">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="246.73545" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_7">
+     <g id="survey_fomw_vs_area-line2d_71">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="240.979471" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_72">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="240.979471" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_8">
+     <g id="survey_fomw_vs_area-line2d_73">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="236.276493" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_74">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="236.276493" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_9">
+     <g id="survey_fomw_vs_area-line2d_75">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="232.300182" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_76">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="232.300182" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_10">
+     <g id="survey_fomw_vs_area-line2d_77">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="228.855744" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_78">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="228.855744" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_11">
+     <g id="survey_fomw_vs_area-line2d_79">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="225.817535" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_80">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="225.817535" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_12">
+     <g id="survey_fomw_vs_area-line2d_81">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="205.220058" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_82">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="205.220058" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_13">
+     <g id="survey_fomw_vs_area-line2d_83">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="194.761101" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_84">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="194.761101" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_14">
+     <g id="survey_fomw_vs_area-line2d_85">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="187.340352" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_86">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="187.340352" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_15">
+     <g id="survey_fomw_vs_area-line2d_87">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="181.584372" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_88">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="181.584372" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_16">
+     <g id="survey_fomw_vs_area-line2d_89">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="176.881394" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_90">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="176.881394" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_17">
+     <g id="survey_fomw_vs_area-line2d_91">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="172.905083" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_92">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="172.905083" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_18">
+     <g id="survey_fomw_vs_area-line2d_93">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="169.460646" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_94">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="169.460646" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_19">
+     <g id="survey_fomw_vs_area-line2d_95">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="166.422437" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_96">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="166.422437" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_20">
+     <g id="survey_fomw_vs_area-line2d_97">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="145.82496" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_98">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="145.82496" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_21">
+     <g id="survey_fomw_vs_area-line2d_99">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="135.366002" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_100">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="135.366002" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_22">
+     <g id="survey_fomw_vs_area-line2d_101">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="127.945253" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_102">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="127.945253" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_23">
+     <g id="survey_fomw_vs_area-line2d_103">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="122.189274" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_104">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="122.189274" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_24">
+     <g id="survey_fomw_vs_area-line2d_105">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="117.486296" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_106">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="117.486296" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_25">
+     <g id="survey_fomw_vs_area-line2d_107">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="113.509985" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_108">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="113.509985" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_26">
+     <g id="survey_fomw_vs_area-line2d_109">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="110.065547" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_110">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="110.065547" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_27">
+     <g id="survey_fomw_vs_area-line2d_111">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="107.027338" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_112">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="107.027338" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_28">
+     <g id="survey_fomw_vs_area-line2d_113">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="86.429861" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_114">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="86.429861" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_29">
+     <g id="survey_fomw_vs_area-line2d_115">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="75.970904" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_116">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="75.970904" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_30">
+     <g id="survey_fomw_vs_area-line2d_117">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="68.550155" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_118">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="68.550155" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_31">
+     <g id="survey_fomw_vs_area-line2d_119">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="62.794175" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_120">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="62.794175" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_32">
+     <g id="survey_fomw_vs_area-line2d_121">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="58.091197" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_122">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="58.091197" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_33">
+     <g id="survey_fomw_vs_area-line2d_123">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="54.114886" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_124">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="54.114886" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_34">
+     <g id="survey_fomw_vs_area-line2d_125">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="50.670449" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_126">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="50.670449" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_35">
+     <g id="survey_fomw_vs_area-line2d_127">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="47.63224" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_128">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="47.63224" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_36">
+     <g id="survey_fomw_vs_area-line2d_129">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="27.034763" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_130">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="27.034763" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_37">
+     <g id="survey_fomw_vs_area-line2d_131">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="16.575805" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_132">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="16.575805" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-ytick_38">
+     <g id="survey_fomw_vs_area-line2d_133">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m9735b2843d" x="35.548" y="9.155057" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="survey_fomw_vs_area-line2d_134">
+      <g>
+       <use xlink:href="#survey_fomw_vs_area-m654de2de5f" x="422.39952" y="9.155057" style="fill: var(--ink, currentColor); stroke: var(--ink, currentColor); stroke-width: 0.5"/>
+      </g>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-text_9">
+     <text style="font-size: 8px; text-anchor: middle; fill: var(--ink, currentColor)" x="10.048" y="132.62576" transform="rotate(-90 10.048 132.62576)">Walden FoM (fJ/conversion-step)</text>
+    </g>
+   </g>
+   <g id="survey_fomw_vs_area-patch_3">
+    <path d="M 35.548 261.65152 
+L 35.548 3.6 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="survey_fomw_vs_area-patch_4">
+    <path d="M 422.39952 261.65152 
+L 422.39952 3.6 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="survey_fomw_vs_area-patch_5">
+    <path d="M 35.548 261.65152 
+L 422.39952 261.65152 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="survey_fomw_vs_area-patch_6">
+    <path d="M 35.548 3.6 
+L 422.39952 3.6 
+" style="fill: none; stroke: var(--ink, currentColor); stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_1">
+    <path d="M 387.468227 106.674426 
+L 384.968227 111.674426 
+L 389.968227 111.674426 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 405.266787 112.078727 
+L 402.766787 117.078727 
+L 407.766787 117.078727 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 333.614626 145.259835 
+L 331.114626 150.259835 
+L 336.114626 150.259835 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 311.69209 122.091489 
+L 309.19209 127.091489 
+L 314.19209 127.091489 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 354.429229 137.80126 
+L 351.929229 142.80126 
+L 356.929229 142.80126 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 408.344471 107.511585 
+L 405.844471 112.511585 
+L 410.844471 112.511585 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 335.92493 146.673552 
+L 333.42493 151.673552 
+L 338.42493 151.673552 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 353.138981 149.594626 
+L 350.638981 154.594626 
+L 355.638981 154.594626 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_2">
+    <path d="M 410.59577 97.14058 
+L 413.09577 92.14058 
+L 408.09577 92.14058 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 399.340187 149.27636 
+L 401.840187 144.27636 
+L 396.840187 144.27636 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 289.451757 183.88163 
+L 291.951757 178.88163 
+L 286.951757 178.88163 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 361.57232 157.287157 
+L 364.07232 152.287157 
+L 359.07232 152.287157 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 315.284427 168.248291 
+L 317.784427 163.248291 
+L 312.784427 163.248291 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_3">
+    <path d="M 143.045385 151.547502 
+L 148.045385 151.547502 
+L 148.045385 146.547502 
+L 143.045385 146.547502 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 267.427401 186.179285 
+L 272.427401 186.179285 
+L 272.427401 181.179285 
+L 267.427401 181.179285 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 368.600554 168.429027 
+L 373.600554 168.429027 
+L 373.600554 163.429027 
+L 368.600554 163.429027 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 230.761606 182.782647 
+L 235.761606 182.782647 
+L 235.761606 177.782647 
+L 230.761606 177.782647 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 228.180725 128.564919 
+L 233.180725 128.564919 
+L 233.180725 123.564919 
+L 228.180725 123.564919 
+z
+" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_4">
+    <defs>
+     <path id="survey_fomw_vs_area-C0_0_8350611ef0" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_fomw_vs_area-C0_0_8350611ef0" x="159.930016" y="166.585509" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C0_0_8350611ef0" x="295.025071" y="94.322651" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C0_0_8350611ef0" x="412.755154" y="115.730779" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C0_0_8350611ef0" x="276.43698" y="135.727207" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C0_0_8350611ef0" x="286.543336" y="146.928401" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C0_0_8350611ef0" x="197.840517" y="145.060206" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C0_0_8350611ef0" x="215.463045" y="157.373133" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C0_0_8350611ef0" x="260.283035" y="145.959639" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C0_0_8350611ef0" x="286.543336" y="135.213974" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C0_0_8350611ef0" x="188.441616" y="203.027318" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C0_0_8350611ef0" x="284.191946" y="161.380481" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_5">
+    <defs>
+     <path id="survey_fomw_vs_area-C1_0_757ff4a84e" d="M -0.833333 2.5 
+L 0.833333 2.5 
+L 0.833333 0.833333 
+L 2.5 0.833333 
+L 2.5 -0.833333 
+L 0.833333 -0.833333 
+L 0.833333 -2.5 
+L -0.833333 -2.5 
+L -0.833333 -0.833333 
+L -2.5 -0.833333 
+L -2.5 0.833333 
+L -0.833333 0.833333 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_fomw_vs_area-C1_0_757ff4a84e" x="176.08396" y="150.752544" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C1_0_757ff4a84e" x="59.240068" y="145.609561" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_6">
+    <defs>
+     <path id="survey_fomw_vs_area-m2057362b93" d="M 0 -2.5 
+L -2.165064 -1.25 
+L -2.165064 1.25 
+L -0 2.5 
+L 2.165064 1.25 
+L 2.165064 -1.25 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    </defs>
+    <g>
+     <use xlink:href="#survey_fomw_vs_area-m2057362b93" x="267.34652" y="120.935532" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    </g>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_7">
+    <defs>
+     <path id="survey_fomw_vs_area-C2_0_8350611ef0" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_fomw_vs_area-C2_0_8350611ef0" x="215.463045" y="165.142128" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C2_0_8350611ef0" x="276.43698" y="190.274677" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C2_0_8350611ef0" x="200.245365" y="140.767046" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C2_0_8350611ef0" x="260.283035" y="204.564417" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_8">
+    <path d="M 322.960431 187.913236 
+L 327.960431 187.913236 
+L 327.960431 182.913236 
+L 322.960431 182.913236 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 309.19209 210.752591 
+L 314.19209 210.752591 
+L 314.19209 205.752591 
+L 309.19209 205.752591 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 334.76418 158.898583 
+L 339.76418 158.898583 
+L 339.76418 153.898583 
+L 334.76418 153.898583 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_9">
+    <path d="M 315.816065 83.234007 
+L 319.351599 79.698473 
+L 315.816065 76.162939 
+L 312.280531 79.698473 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 290.954019 137.092198 
+L 294.489553 133.556664 
+L 290.954019 130.02113 
+L 287.418486 133.556664 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_10">
+    <path d="M 364.28561 109.514282 
+L 361.78561 114.514282 
+L 366.78561 114.514282 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 337.26418 120.419843 
+L 334.76418 125.419843 
+L 339.76418 125.419843 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 322.0465 129.256526 
+L 319.5465 134.256526 
+L 324.5465 134.256526 
+z
+" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_11">
+    <path d="M 352.48186 134.928028 
+L 349.98186 139.928028 
+L 354.98186 139.928028 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 412.755154 107.403272 
+L 410.255154 112.403272 
+L 415.255154 112.403272 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 355.688755 118.261419 
+L 353.188755 123.261419 
+L 358.188755 123.261419 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 337.26418 131.289173 
+L 334.76418 136.289173 
+L 339.76418 136.289173 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 276.43698 139.299478 
+L 273.93698 144.299478 
+L 278.93698 144.299478 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 357.523536 129.20572 
+L 355.023536 134.20572 
+L 360.023536 134.20572 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 279.15027 143.64564 
+L 276.65027 148.64564 
+L 281.65027 148.64564 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 342.305856 127.807114 
+L 339.805856 132.807114 
+L 344.805856 132.807114 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 364.28561 120.230521 
+L 361.78561 125.230521 
+L 366.78561 125.230521 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 290.954019 172.211611 
+L 288.454019 177.211611 
+L 293.454019 177.211611 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 288.794635 138.35707 
+L 286.294635 143.35707 
+L 291.294635 143.35707 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 346.908546 142.26166 
+L 344.408546 147.26166 
+L 349.408546 147.26166 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 288.794635 114.515709 
+L 286.294635 119.515709 
+L 291.294635 119.515709 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 385.733725 94.199117 
+L 383.233725 99.199117 
+L 388.233725 99.199117 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 392.35455 124.65952 
+L 389.85455 129.65952 
+L 394.85455 129.65952 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 364.28561 116.289334 
+L 361.78561 121.289334 
+L 366.78561 121.289334 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 369.327286 136.147631 
+L 366.827286 141.147631 
+L 371.827286 141.147631 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 286.543336 135.853202 
+L 284.043336 140.853202 
+L 289.043336 140.853202 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_12">
+    <defs>
+     <path id="survey_fomw_vs_area-C3_0_8350611ef0" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_fomw_vs_area-C3_0_8350611ef0" x="142.131455" y="132.263685" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C3_0_8350611ef0" x="197.840517" y="139.705009" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C3_0_8350611ef0" x="396.540721" y="91.72993" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C3_0_8350611ef0" x="204.750006" y="177.640569" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C3_0_8350611ef0" x="279.15027" y="134.855069" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C3_0_8350611ef0" x="236.91116" y="167.608844" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C3_0_8350611ef0" x="240.873257" y="145.466222" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C3_0_8350611ef0" x="298.805076" y="143.806767" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C3_0_8350611ef0" x="358.712295" y="157.620689" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C3_0_8350611ef0" x="263.93259" y="159.069619" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C3_0_8350611ef0" x="194.01493" y="122.066072" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C3_0_8350611ef0" x="364.28561" y="125.943376" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C3_0_8350611ef0" x="365.849198" y="138.390766" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C3_0_8350611ef0" x="157.349135" y="150.574642" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C3_0_8350611ef0" x="186.951445" y="136.574208" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_13">
+    <defs>
+     <path id="survey_fomw_vs_area-C4_0_d9915a4bd6" d="M -2.5 2.5 
+L 2.5 2.5 
+L 2.5 -2.5 
+L -2.5 -2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_fomw_vs_area-C4_0_d9915a4bd6" x="380.899704" y="160.100501" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C4_0_d9915a4bd6" x="349.76857" y="114.239573" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C4_0_d9915a4bd6" x="362.674392" y="157.329318" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C4_0_d9915a4bd6" x="237.49567" y="165.580162" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C4_0_d9915a4bd6" x="267.34652" y="173.636474" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C4_0_d9915a4bd6" x="273.576956" y="202.445146" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C4_0_d9915a4bd6" x="295.025071" y="179.204672" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C4_0_d9915a4bd6" x="256.362904" y="207.50748" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C4_0_d9915a4bd6" x="194.01493" y="189.506504" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C4_0_d9915a4bd6" x="327.619815" y="173.436544" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C4_0_d9915a4bd6" x="267.34652" y="164.417216" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C4_0_d9915a4bd6" x="315.816065" y="162.368037" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C4_0_d9915a4bd6" x="310.242751" y="159.780523" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C4_0_d9915a4bd6" x="267.34652" y="175.736472" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C4_0_d9915a4bd6" x="247.526151" y="184.583519" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C4_0_d9915a4bd6" x="305.640061" y="160.905601" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C4_0_d9915a4bd6" x="360.332916" y="145.35344" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C4_0_d9915a4bd6" x="273.576956" y="171.338142" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C4_0_d9915a4bd6" x="379.767118" y="139.529992" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C4_0_d9915a4bd6" x="325.460431" y="178.428257" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C4_0_d9915a4bd6" x="279.15027" y="158.504034" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C4_0_d9915a4bd6" x="344.657246" y="177.75143" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C4_0_d9915a4bd6" x="300.598385" y="167.412848" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_14">
+    <path d="M 408.344471 94.305271 
+L 410.844471 89.305271 
+L 405.844471 89.305271 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 214.57399 151.6057 
+L 217.07399 146.6057 
+L 212.07399 146.6057 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 306.82882 154.441967 
+L 309.32882 149.441967 
+L 304.32882 149.441967 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 410.59577 133.041552 
+L 413.09577 128.041552 
+L 408.09577 128.041552 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 315.816065 155.366373 
+L 318.316065 150.366373 
+L 313.316065 150.366373 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 283.950954 174.379785 
+L 286.450954 169.379785 
+L 281.450954 169.379785 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 236.91116 145.817589 
+L 239.41116 140.817589 
+L 234.41116 140.817589 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 369.327286 162.916278 
+L 371.827286 157.916278 
+L 366.827286 157.916278 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 263.93259 146.193982 
+L 266.43259 141.193982 
+L 261.43259 141.193982 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 380.861051 130.929367 
+L 383.361051 125.929367 
+L 378.361051 125.929367 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 381.552532 154.169622 
+L 384.052532 149.169622 
+L 379.052532 149.169622 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 304.012315 151.581317 
+L 306.512315 146.581317 
+L 301.512315 146.581317 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 383.574341 117.277525 
+L 386.074341 112.277525 
+L 381.074341 112.277525 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_15">
+    <defs>
+     <path id="survey_fomw_vs_area-mb30aa17617" d="M -1.25 2.5 
+L 0 1.25 
+L 1.25 2.5 
+L 2.5 1.25 
+L 1.25 0 
+L 2.5 -1.25 
+L 1.25 -2.5 
+L 0 -1.25 
+L -1.25 -2.5 
+L -2.5 -1.25 
+L -1.25 0 
+L -2.5 1.25 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    </defs>
+    <g>
+     <use xlink:href="#survey_fomw_vs_area-mb30aa17617" x="202.545622" y="198.732582" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    </g>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_16">
+    <path d="M 266.091974 68.376646 
+L 269.627508 64.841112 
+L 266.091974 61.305578 
+L 262.55644 64.841112 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 293.028699 155.091046 
+L 296.564233 151.555512 
+L 293.028699 148.019978 
+L 289.493166 151.555512 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 307.21921 171.515241 
+L 310.754744 167.979707 
+L 307.21921 164.444173 
+L 303.683676 167.979707 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 326.551141 166.096222 
+L 330.086675 162.560688 
+L 326.551141 159.025154 
+L 323.015607 162.560688 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 378.164039 61.35104 
+L 381.699573 57.815506 
+L 378.164039 54.279972 
+L 374.628505 57.815506 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 358.712295 73.059781 
+L 362.247829 69.524247 
+L 358.712295 65.988713 
+L 355.176761 69.524247 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 329.694495 146.4649 
+L 333.230029 142.929366 
+L 329.694495 139.393832 
+L 326.158961 142.929366 
+z
+" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_17">
+    <defs>
+     <path id="survey_fomw_vs_area-C5_0_757ff4a84e" d="M -0.833333 2.5 
+L 0.833333 2.5 
+L 0.833333 0.833333 
+L 2.5 0.833333 
+L 2.5 -0.833333 
+L 0.833333 -0.833333 
+L 0.833333 -2.5 
+L -0.833333 -2.5 
+L -0.833333 -0.833333 
+L -2.5 -0.833333 
+L -2.5 0.833333 
+L -0.833333 0.833333 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_fomw_vs_area-C5_0_757ff4a84e" x="286.543336" y="134.907582" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C5_0_757ff4a84e" x="178.79725" y="106.586654" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C5_0_757ff4a84e" x="286.543336" y="127.02361" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C5_0_757ff4a84e" x="194.01493" y="146.230214" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C5_0_757ff4a84e" x="304.012315" y="133.681789" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_18">
+    <defs>
+     <path id="survey_fomw_vs_area-C6_0_8623584da7" d="M 0 -2.5 
+L -2.165064 -1.25 
+L -2.165064 1.25 
+L -0 2.5 
+L 2.165064 1.25 
+L 2.165064 -1.25 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_fomw_vs_area-C6_0_8623584da7" x="273.576956" y="173.294744" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C6_0_8623584da7" x="182.21118" y="189.545649" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C6_0_8623584da7" x="288.794635" y="164.066169" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C6_0_8623584da7" x="385.733725" y="131.897493" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C6_0_8623584da7" x="351.14261" y="180.221783" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_19">
+    <defs>
+     <path id="survey_fomw_vs_area-m3241ceab86" d="M -0 2.5 
+L 2.5 -2.5 
+L -2.5 -2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    </defs>
+    <g>
+     <use xlink:href="#survey_fomw_vs_area-m3241ceab86" x="342.305856" y="156.563079" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    </g>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_20">
+    <defs>
+     <path id="survey_fomw_vs_area-C7_0_8350611ef0" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_fomw_vs_area-C7_0_8350611ef0" x="352.23332" y="89.315993" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C7_0_8350611ef0" x="313.102775" y="127.655708" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C7_0_8350611ef0" x="341.498244" y="227.288255" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C7_0_8350611ef0" x="343.494615" y="179.190914" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C7_0_8350611ef0" x="334.55089" y="134.90841" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C7_0_8350611ef0" x="288.794635" y="165.78442" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C7_0_8350611ef0" x="337.26418" y="123.220887" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C7_0_8350611ef0" x="311.69209" y="173.797973" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C7_0_8350611ef0" x="205.81868" y="175.156489" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C7_0_8350611ef0" x="361.012552" y="148.55578" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C7_0_8350611ef0" x="211.813491" y="127.555999" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C7_0_8350611ef0" x="248.479286" y="176.76781" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C7_0_8350611ef0" x="213.669736" y="150.372249" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C7_0_8350611ef0" x="337.26418" y="168.568004" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C7_0_8350611ef0" x="300.598385" y="145.0162" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C7_0_8350611ef0" x="315.816065" y="132.653687" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C7_0_8350611ef0" x="260.283035" y="220.771201" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C7_0_8350611ef0" x="347.638179" y="148.912993" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C7_0_8350611ef0" x="147.173131" y="140.038579" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C7_0_8350611ef0" x="295.025071" y="138.826656" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C7_0_8350611ef0" x="273.576956" y="121.981239" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C7_0_8350611ef0" x="336.375125" y="172.320894" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_21">
+    <path d="M 239.984475 189.78321 
+L 244.984475 189.78321 
+L 244.984475 184.78321 
+L 239.984475 184.78321 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 331.114626 189.076842 
+L 336.114626 189.076842 
+L 336.114626 184.076842 
+L 331.114626 184.076842 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 315.896946 147.551927 
+L 320.896946 147.551927 
+L 320.896946 142.551927 
+L 315.896946 142.551927 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 341.385005 178.714944 
+L 346.385005 178.714944 
+L 346.385005 173.714944 
+L 341.385005 173.714944 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 335.63854 161.024713 
+L 340.63854 161.024713 
+L 340.63854 156.024713 
+L 335.63854 156.024713 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 290.528699 150.005606 
+L 295.528699 150.005606 
+L 295.528699 145.005606 
+L 290.528699 145.005606 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 310.602775 171.274783 
+L 315.602775 171.274783 
+L 315.602775 166.274783 
+L 310.602775 166.274783 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_22">
+    <path d="M 334.55089 148.561387 
+L 332.05089 153.561387 
+L 337.05089 153.561387 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 403.532285 91.177281 
+L 401.032285 96.177281 
+L 406.032285 96.177281 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 355.688755 98.813267 
+L 353.188755 103.813267 
+L 358.188755 103.813267 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 328.667325 119.832231 
+L 326.167325 124.832231 
+L 331.167325 124.832231 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 358.712295 100.352666 
+L 356.212295 105.352666 
+L 361.212295 105.352666 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 277.539052 127.958572 
+L 275.039052 132.958572 
+L 280.039052 132.958572 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 296.94883 143.515796 
+L 294.44883 148.515796 
+L 299.44883 148.515796 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 298.805076 147.295761 
+L 296.305076 152.295761 
+L 301.305076 152.295761 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_23">
+    <path d="M 398.238115 107.551177 
+L 401.773649 104.015643 
+L 398.238115 100.480109 
+L 394.702581 104.015643 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 315.816065 63.307717 
+L 319.351599 59.772183 
+L 315.816065 56.236649 
+L 312.280531 59.772183 
+z
+" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_24">
+    <defs>
+     <path id="survey_fomw_vs_area-C8_0_8350611ef0" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_fomw_vs_area-C8_0_8350611ef0" x="295.995695" y="184.701349" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C8_0_8350611ef0" x="314.476815" y="135.636289" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C8_0_8350611ef0" x="292.208566" y="143.46233" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C8_0_8350611ef0" x="288.794635" y="100.282136" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C8_0_8350611ef0" x="323.438622" y="130.822803" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C8_0_8350611ef0" x="315.816065" y="174.026157" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C8_0_8350611ef0" x="349.06793" y="163.167387" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C8_0_8350611ef0" x="311.977252" y="197.227025" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C8_0_8350611ef0" x="319.641652" y="145.629339" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C8_0_8350611ef0" x="395.378091" y="111.44022" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C8_0_8350611ef0" x="256.362904" y="132.22055" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C8_0_8350611ef0" x="253.435019" y="153.458" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C8_0_8350611ef0" x="315.816065" y="249.921905" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C8_0_8350611ef0" x="315.816065" y="141.470122" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C8_0_8350611ef0" x="300.598385" y="148.496708" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C8_0_8350611ef0" x="346.908546" y="160.64592" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C8_0_8350611ef0" x="300.598385" y="138.153314" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_25">
+    <path d="M 345.418375 119.227461 
+L 347.918375 114.227461 
+L 342.918375 114.227461 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 398.238115 126.607792 
+L 400.738115 121.607792 
+L 395.738115 121.607792 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 364.28561 126.786316 
+L 366.78561 121.786316 
+L 361.78561 121.786316 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 373.929975 20.578587 
+L 376.429975 15.578587 
+L 371.429975 15.578587 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 376.089359 74.50643 
+L 378.589359 69.50643 
+L 373.589359 69.50643 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 407.18184 107.703845 
+L 409.68184 102.703845 
+L 404.68184 102.703845 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 323.209131 127.265903 
+L 325.709131 122.265903 
+L 320.709131 122.265903 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 395.378091 115.516159 
+L 397.878091 110.516159 
+L 392.878091 110.516159 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_26">
+    <path d="M 387.125846 71.705808 
+L 384.625846 76.705808 
+L 389.625846 76.705808 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 400.951405 67.025279 
+L 398.451405 72.025279 
+L 403.451405 72.025279 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 389.147655 115.999768 
+L 386.647655 120.999768 
+L 391.647655 120.999768 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 412.755154 92.564397 
+L 410.255154 97.564397 
+L 415.255154 97.564397 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 295.025071 139.078882 
+L 292.525071 144.078882 
+L 297.525071 144.078882 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 395.378091 44.877965 
+L 392.878091 49.877965 
+L 397.878091 49.877965 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 346.168708 121.503398 
+L 343.668708 126.503398 
+L 348.668708 126.503398 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 412.755154 73.135811 
+L 410.255154 78.135811 
+L 415.255154 78.135811 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 256.362904 135.139457 
+L 253.862904 140.139457 
+L 258.862904 140.139457 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 345.418375 116.519219 
+L 342.918375 121.519219 
+L 347.918375 121.519219 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_27">
+    <path d="M 333.42493 110.16702 
+L 338.42493 110.16702 
+L 338.42493 105.16702 
+L 333.42493 105.16702 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 325.119815 175.488981 
+L 330.119815 175.488981 
+L 330.119815 170.488981 
+L 325.119815 170.488981 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 349.98186 154.998802 
+L 354.98186 154.998802 
+L 354.98186 149.998802 
+L 349.98186 149.998802 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 328.202098 216.664434 
+L 333.202098 216.664434 
+L 333.202098 211.664434 
+L 328.202098 211.664434 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 294.44883 141.575749 
+L 299.44883 141.575749 
+L 299.44883 136.575749 
+L 294.44883 136.575749 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 386.647655 123.773634 
+L 391.647655 123.773634 
+L 391.647655 118.773634 
+L 386.647655 118.773634 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 324.051141 177.996213 
+L 329.051141 177.996213 
+L 329.051141 172.996213 
+L 324.051141 172.996213 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 397.112155 186.707495 
+L 402.112155 186.707495 
+L 402.112155 181.707495 
+L 397.112155 181.707495 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_28">
+    <path d="M 361.57232 114.361375 
+L 359.407256 115.611375 
+L 359.407256 118.111375 
+L 361.57232 119.361375 
+L 363.737383 118.111375 
+L 363.737383 115.611375 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 400.951405 84.470389 
+L 398.786341 85.720389 
+L 398.786341 88.220389 
+L 400.951405 89.470389 
+L 403.116468 88.220389 
+L 403.116468 85.720389 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 352.48186 97.414611 
+L 350.316797 98.664611 
+L 350.316797 101.164611 
+L 352.48186 102.414611 
+L 354.646924 101.164611 
+L 354.646924 98.664611 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_29">
+    <defs>
+     <path id="survey_fomw_vs_area-C9_0_757ff4a84e" d="M -0.833333 2.5 
+L 0.833333 2.5 
+L 0.833333 0.833333 
+L 2.5 0.833333 
+L 2.5 -0.833333 
+L 0.833333 -0.833333 
+L 0.833333 -2.5 
+L -0.833333 -2.5 
+L -0.833333 -0.833333 
+L -2.5 -0.833333 
+L -2.5 0.833333 
+L -0.833333 0.833333 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_fomw_vs_area-C9_0_757ff4a84e" x="279.15027" y="94.423641" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C9_0_757ff4a84e" x="349.06793" y="86.273454" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C9_0_757ff4a84e" x="223.61724" y="150.5315" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-C9_0_757ff4a84e" x="405.993081" y="106.781356" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_30">
+    <path d="M 260.283035 138.261503 
+L 263.818569 134.725969 
+L 260.283035 131.190435 
+L 256.747501 134.725969 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 370.750624 138.08848 
+L 374.286158 134.552946 
+L 370.750624 131.017412 
+L 367.21509 134.552946 
+z
+" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_31">
+    <defs>
+     <path id="survey_fomw_vs_area-Ca_0_8350611ef0" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 -0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_fomw_vs_area-Ca_0_8350611ef0" x="352.48186" y="38.03141" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-Ca_0_8350611ef0" x="352.48186" y="108.244728" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-Ca_0_8350611ef0" x="358.829715" y="120.079141" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-Ca_0_8350611ef0" x="410.59577" y="119.51339" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-Ca_0_8350611ef0" x="336.375125" y="130.445257" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-Ca_0_8350611ef0" x="345.418375" y="134.225884" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-Ca_0_8350611ef0" x="324.346757" y="175.001345" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-Ca_0_8350611ef0" x="362.674392" y="130.624937" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-Ca_0_8350611ef0" x="318.396946" y="200.960942" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-Ca_0_8350611ef0" x="336.375125" y="236.012312" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-Ca_0_8350611ef0" x="296.94883" y="102.284158" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-Ca_0_8350611ef0" x="349.06793" y="136.885552" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-Ca_0_8350611ef0" x="376.089359" y="133.313141" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-Ca_0_8350611ef0" x="356.307447" y="159.877576" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-Ca_0_8350611ef0" x="296.94883" y="140.38321" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-Ca_0_8350611ef0" x="332.661491" y="145.072098" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-Ca_0_8350611ef0" x="300.598385" y="193.213507" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-Ca_0_8350611ef0" x="315.816065" y="204.934891" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-Ca_0_8350611ef0" x="373.929975" y="174.279587" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-Ca_0_8350611ef0" x="308.75258" y="244.128801" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_32">
+    <path d="M 400.951405 18.865148 
+L 404.486939 15.329615 
+L 400.951405 11.794081 
+L 397.415871 15.329615 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 375.020685 28.275453 
+L 378.556219 24.739919 
+L 375.020685 21.204385 
+L 371.485151 24.739919 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 400.951405 70.688838 
+L 404.486939 67.153304 
+L 400.951405 63.61777 
+L 397.415871 67.153304 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_33">
+    <path d="M 373.929975 37.142697 
+L 371.429975 42.142697 
+L 376.429975 42.142697 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 385.733725 94.871486 
+L 383.233725 99.871486 
+L 388.233725 99.871486 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 408.344471 105.18788 
+L 405.844471 110.18788 
+L 410.844471 110.18788 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 373.929975 110.040881 
+L 371.429975 115.040881 
+L 376.429975 115.040881 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 392.35455 122.752769 
+L 389.85455 127.752769 
+L 394.85455 127.752769 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 396.827429 38.257938 
+L 394.327429 43.257938 
+L 399.327429 43.257938 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 373.929975 94.047016 
+L 371.429975 99.047016 
+L 376.429975 99.047016 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 352.48186 109.000171 
+L 349.98186 114.000171 
+L 354.98186 114.000171 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_34">
+    <defs>
+     <path id="survey_fomw_vs_area-Cb_0_8623584da7" d="M 0 -2.5 
+L -2.165064 -1.25 
+L -2.165064 1.25 
+L -0 2.5 
+L 2.165064 1.25 
+L 2.165064 -1.25 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_fomw_vs_area-Cb_0_8623584da7" x="400.951405" y="29.165634" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-Cb_0_8623584da7" x="358.712295" y="48.627772" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-Cb_0_8623584da7" x="339.423564" y="161.4952" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-Cb_0_8623584da7" x="337.26418" y="105.156577" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_35">
+    <path d="M 385.733725 53.421431 
+L 388.233725 48.421431 
+L 383.233725 48.421431 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 400.951405 64.945228 
+L 403.451405 59.945228 
+L 398.451405 59.945228 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 327.619815 65.126268 
+L 330.119815 60.126268 
+L 325.119815 60.126268 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 334.736171 104.080201 
+L 337.236171 99.080201 
+L 332.236171 99.080201 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 410.59577 136.782089 
+L 413.09577 131.782089 
+L 408.09577 131.782089 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 398.238115 67.331417 
+L 400.738115 62.331417 
+L 395.738115 62.331417 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <path d="M 375.236154 97.177845 
+L 377.736154 92.177845 
+L 372.736154 92.177845 
+z
+" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_36">
+    <defs>
+     <path id="survey_fomw_vs_area-Cc_0_dae193a8a8" d="M -1.25 2.5 
+L 0 1.25 
+L 1.25 2.5 
+L 2.5 1.25 
+L 1.25 -0 
+L 2.5 -1.25 
+L 1.25 -2.5 
+L 0 -1.25 
+L -1.25 -2.5 
+L -2.5 -1.25 
+L -1.25 0 
+L -2.5 1.25 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_fomw_vs_area-Cc_0_dae193a8a8" x="242.484475" y="103.932362" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-Cc_0_dae193a8a8" x="286.543336" y="93.764311" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_37">
+    <defs>
+     <path id="survey_fomw_vs_area-Cd_0_757ff4a84e" d="M -0.833333 2.5 
+L 0.833333 2.5 
+L 0.833333 0.833333 
+L 2.5 0.833333 
+L 2.5 -0.833333 
+L 0.833333 -0.833333 
+L 0.833333 -2.5 
+L -0.833333 -2.5 
+L -0.833333 -0.833333 
+L -2.5 -0.833333 
+L -2.5 0.833333 
+L -0.833333 0.833333 
+z
+"/>
+    </defs>
+    <use xlink:href="#survey_fomw_vs_area-Cd_0_757ff4a84e" x="364.28561" y="70.925794" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    <use xlink:href="#survey_fomw_vs_area-Cd_0_757ff4a84e" x="389.147655" y="103.987384" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_38">
+    <defs>
+     <path id="survey_fomw_vs_area-m9687b9e1cf" d="M -2.5 2.5 
+L 2.5 2.5 
+L 2.5 -2.5 
+L -2.5 -2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    </defs>
+    <g>
+     <use xlink:href="#survey_fomw_vs_area-m9687b9e1cf" x="409.930384" y="167.855617" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.45"/>
+    </g>
+   </g>
+   <g id="survey_fomw_vs_area-legend_1">
+    <g id="survey_fomw_vs_area-patch_7">
+     <path d="M 352.09702 95.792 
+L 416.79952 95.792 
+Q 418.39952 95.792 418.39952 94.192 
+L 418.39952 9.2 
+Q 418.39952 7.6 416.79952 7.6 
+L 352.09702 7.6 
+Q 350.49702 7.6 350.49702 9.2 
+L 350.49702 94.192 
+Q 350.49702 95.792 352.09702 95.792 
+z
+" style="fill: Canvas; opacity: 0.85"/>
+    </g>
+    <g id="survey_fomw_vs_area-text_10">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="361.67202" y="17.248" transform="rotate(-0 361.67202 17.248)">Process node</text>
+    </g>
+    <g id="survey_fomw_vs_area-line2d_135">
+     <defs>
+      <path id="survey_fomw_vs_area-m26a21c13b1" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_fomw_vs_area-m26a21c13b1" x="361.69702" y="26.448" style="fill: var(--s1, #3584e4); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-text_11">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="376.09702" y="29.248" transform="rotate(-0 376.09702 29.248)">≤ 16 nm</text>
+    </g>
+    <g id="survey_fomw_vs_area-line2d_136">
+     <defs>
+      <path id="survey_fomw_vs_area-maab9c47bf4" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_fomw_vs_area-maab9c47bf4" x="361.69702" y="38.448" style="fill: var(--s2, #e01b24); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-text_12">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="376.09702" y="41.248" transform="rotate(-0 376.09702 41.248)">20 / 22 nm</text>
+    </g>
+    <g id="survey_fomw_vs_area-line2d_137">
+     <defs>
+      <path id="survey_fomw_vs_area-m6629de1fba" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_fomw_vs_area-m6629de1fba" x="361.69702" y="50.896" style="fill: var(--s3, #2ec27e); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-text_13">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="376.09702" y="53.696" transform="rotate(-0 376.09702 53.696)">28 / 32 nm</text>
+    </g>
+    <g id="survey_fomw_vs_area-line2d_138">
+     <defs>
+      <path id="survey_fomw_vs_area-m636b2c88f2" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_fomw_vs_area-m636b2c88f2" x="361.69702" y="63.344" style="fill: var(--s4, #ff7800); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-text_14">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="376.09702" y="66.144" transform="rotate(-0 376.09702 66.144)">40 / 45 nm</text>
+    </g>
+    <g id="survey_fomw_vs_area-line2d_139">
+     <defs>
+      <path id="survey_fomw_vs_area-m37e724d6ad" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_fomw_vs_area-m37e724d6ad" x="361.69702" y="75.792" style="fill: var(--s5, #9141ac); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-text_15">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="376.09702" y="78.592" transform="rotate(-0 376.09702 78.592)">55 / 65 nm</text>
+    </g>
+    <g id="survey_fomw_vs_area-line2d_140">
+     <defs>
+      <path id="survey_fomw_vs_area-m19a27bcd35" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_fomw_vs_area-m19a27bcd35" x="361.69702" y="88.24" style="fill: var(--s6, #986a44); stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-text_16">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="376.09702" y="91.04" transform="rotate(-0 376.09702 91.04)">≥ 90 nm</text>
+    </g>
+   </g>
+   <g id="survey_fomw_vs_area-legend_2">
+    <g id="survey_fomw_vs_area-patch_8">
+     <path d="M 41.148 119.345 
+L 134.8755 119.345 
+Q 136.4755 119.345 136.4755 117.745 
+L 136.4755 9.2 
+Q 136.4755 7.6 134.8755 7.6 
+L 41.148 7.6 
+Q 39.548 7.6 39.548 9.2 
+L 39.548 117.745 
+Q 39.548 119.345 41.148 119.345 
+z
+" style="fill: Canvas; opacity: 0.85"/>
+    </g>
+    <g id="survey_fomw_vs_area-text_17">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="66.2105" y="17.248" transform="rotate(-0 66.2105 17.248)">Architecture</text>
+    </g>
+    <g id="survey_fomw_vs_area-line2d_141">
+     <defs>
+      <path id="survey_fomw_vs_area-m9aeddba654" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_fomw_vs_area-m9aeddba654" x="50.748" y="26.448" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-text_18">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="65.148" y="29.248" transform="rotate(-0 65.148 29.248)">SAR</text>
+    </g>
+    <g id="survey_fomw_vs_area-line2d_142">
+     <defs>
+      <path id="survey_fomw_vs_area-m8de98547c3" d="M -2.5 2.5 
+L 2.5 2.5 
+L 2.5 -2.5 
+L -2.5 -2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_fomw_vs_area-m8de98547c3" x="50.748" y="38.448" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-text_19">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="65.148" y="41.248" transform="rotate(-0 65.148 41.248)">Pipeline SAR</text>
+    </g>
+    <g id="survey_fomw_vs_area-line2d_143">
+     <defs>
+      <path id="survey_fomw_vs_area-maa5ececd98" d="M -0 2.5 
+L 2.5 -2.5 
+L -2.5 -2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_fomw_vs_area-maa5ececd98" x="50.748" y="50.4485" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-text_20">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="65.148" y="53.2485" transform="rotate(-0 65.148 53.2485)">Pipeline</text>
+    </g>
+    <g id="survey_fomw_vs_area-line2d_144">
+     <defs>
+      <path id="survey_fomw_vs_area-m1e73532e70" d="M 0 -2.5 
+L -2.5 2.5 
+L 2.5 2.5 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_fomw_vs_area-m1e73532e70" x="50.748" y="62.449" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-text_21">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="65.148" y="65.249" transform="rotate(-0 65.148 65.249)">CT ΔΣ</text>
+    </g>
+    <g id="survey_fomw_vs_area-line2d_145">
+     <defs>
+      <path id="survey_fomw_vs_area-m3e5eefcd2d" d="M -0 3.535534 
+L 3.535534 0 
+L 0 -3.535534 
+L -3.535534 -0 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_fomw_vs_area-m3e5eefcd2d" x="50.748" y="74.449" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-text_22">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="65.148" y="77.249" transform="rotate(-0 65.148 77.249)">DT / incrmntl. ΔΣ</text>
+    </g>
+    <g id="survey_fomw_vs_area-line2d_146">
+     <defs>
+      <path id="survey_fomw_vs_area-mc62192ee66" d="M -1.25 2.5 
+L 0 1.25 
+L 1.25 2.5 
+L 2.5 1.25 
+L 1.25 0 
+L 2.5 -1.25 
+L 1.25 -2.5 
+L 0 -1.25 
+L -1.25 -2.5 
+L -2.5 -1.25 
+L -1.25 0 
+L -2.5 1.25 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_fomw_vs_area-mc62192ee66" x="50.748" y="86.897" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-text_23">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="65.148" y="89.697" transform="rotate(-0 65.148 89.697)">Slope / ramp</text>
+    </g>
+    <g id="survey_fomw_vs_area-line2d_147">
+     <defs>
+      <path id="survey_fomw_vs_area-mfe0f135e77" d="M -0.833333 2.5 
+L 0.833333 2.5 
+L 0.833333 0.833333 
+L 2.5 0.833333 
+L 2.5 -0.833333 
+L 0.833333 -0.833333 
+L 0.833333 -2.5 
+L -0.833333 -2.5 
+L -0.833333 -0.833333 
+L -2.5 -0.833333 
+L -2.5 0.833333 
+L -0.833333 0.833333 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_fomw_vs_area-mfe0f135e77" x="50.748" y="99.345" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-text_24">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="65.148" y="102.145" transform="rotate(-0 65.148 102.145)">VCO / time-based</text>
+    </g>
+    <g id="survey_fomw_vs_area-line2d_148">
+     <defs>
+      <path id="survey_fomw_vs_area-m3ce8c1d18d" d="M 0 -2.5 
+L -2.165064 -1.25 
+L -2.165064 1.25 
+L -0 2.5 
+L 2.165064 1.25 
+L 2.165064 -1.25 
+z
+" style="stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#survey_fomw_vs_area-m3ce8c1d18d" x="50.748" y="111.793" style="fill: Canvas; stroke: var(--guide, #5e5c64); stroke-width: 0.6; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="survey_fomw_vs_area-text_25">
+     <text style="font-size: 8px; text-anchor: start; fill: var(--ink, currentColor)" x="65.148" y="114.593" transform="rotate(-0 65.148 114.593)">Other</text>
+    </g>
+   </g>
+   <g id="survey_fomw_vs_area-PathCollection_39">
+    <defs>
+     <path id="survey_fomw_vs_area-m3d244cbb8d" d="M 0 5.5 
+C 1.458617 5.5 2.857689 4.920485 3.889087 3.889087 
+C 4.920485 2.857689 5.5 1.458617 5.5 0 
+C 5.5 -1.458617 4.920485 -2.857689 3.889087 -3.889087 
+C 2.857689 -4.920485 1.458617 -5.5 0 -5.5 
+C -1.458617 -5.5 -2.857689 -4.920485 -3.889087 -3.889087 
+C -4.920485 -2.857689 -5.5 -1.458617 -5.5 0 
+C -5.5 1.458617 -4.920485 2.857689 -3.889087 3.889087 
+C -2.857689 4.920485 -1.458617 5.5 0 5.5 
+z
+" style="stroke: var(--ink, currentColor); stroke-width: 1.2"/>
+    </defs>
+    <g>
+     <use xlink:href="#survey_fomw_vs_area-m3d244cbb8d" x="188.441616" y="182.196139" style="fill: var(--s5, #9141ac); stroke: var(--ink, currentColor); stroke-width: 1.2"/>
+    </g>
+   </g>
+   <g id="survey_fomw_vs_area-text_26">
+    <g id="survey_fomw_vs_area-patch_9">
+     <path d="M 170.777006 174.596139 
+L 206.106225 174.596139 
+Q 207.506225 174.596139 207.506225 173.196139 
+L 207.506225 166.112577 
+Q 207.506225 164.712577 206.106225 164.712577 
+L 170.777006 164.712577 
+Q 169.377006 164.712577 169.377006 166.112577 
+L 169.377006 173.196139 
+Q 169.377006 174.596139 170.777006 174.596139 
+z
+" style="fill: Canvas; opacity: 0.85"/>
+    </g>
+    <text style="font-size: 7px; text-anchor: middle; fill: var(--ink, currentColor)" x="188.441616" y="171.754577" transform="rotate(-0 188.441616 171.754577)">Design goal</text>
+   </g>
+  </g>
+ </g>
+</svg>
